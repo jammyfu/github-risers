@@ -399,7 +399,9 @@
         "hook": {
           "en": "Tool to inspect, deploy, and manage system runtimes",
           "ja": "各種ランタイムの確認・導入・管理を行うツール",
-          "ko": "런타임 점검, 배포 및 관리를 위한 도구"
+          "ko": "런타임 점검, 배포 및 관리를 위한 도구",
+          "zh-Hans": "各类系统运行库检查部署与管理工具",
+          "zh-Hant": "各類系統執行庫檢查部署與管理工具"
         }
       }
     },
@@ -1886,7 +1888,9 @@
         "hook": {
           "en": "Browser automation and visual QA testing tool with MCP",
           "ja": "ブラウザ自動化と視覚的QAを行うMCPツール",
-          "ko": "브라우저 자동화 및 시각적 QA 지원 MCP 도구"
+          "ko": "브라우저 자동화 및 시각적 QA 지원 MCP 도구",
+          "zh-Hans": "视觉质检与浏览器自动化Pursr测试工具",
+          "zh-Hant": "視覺質檢與瀏覽器自動化Pursr測試工具"
         }
       }
     },
@@ -4273,7 +4277,9 @@
         "hook": {
           "en": "A.W. Strategies Indicator intraday futures indicator",
           "ja": "A.W. Strategies Indicator先物取引戦略インジケーター",
-          "ko": "A.W. Strategies Indicator 일중 선물 전략 지표"
+          "ko": "A.W. Strategies Indicator 일중 선물 전략 지표",
+          "zh-Hans": "基于期权数据的期货日内策略指标",
+          "zh-Hant": "基於選擇權數據的期貨當沖策略指標"
         }
       }
     },
@@ -4660,7 +4666,9 @@
         "hook": {
           "en": "Jet Reports Skill for NAV and Business Central workbook XLSX",
           "ja": "NAVとBusiness Central向けJet Reportsスキル",
-          "ko": "NAV 및 Business Central용 Jet Reports 스킬"
+          "ko": "NAV 및 Business Central용 Jet Reports 스킬",
+          "zh-Hans": "根据需求生成即用工作簿的技能",
+          "zh-Hant": "依需求生成即用活頁簿的技能"
         }
       }
     },
@@ -6713,7 +6721,10 @@
         "ko": "Whalefeed Utility: 간소화된 워크플로 자동화를 위한 크로스 플랫폼 데스크톱 툴킷",
         "hook": {
           "en": "Whalefeed Utility cross-platform desktop automation toolkit",
-          "ko": "Whalefeed Utility 데스크톱 워크플로 자동화 툴킷"
+          "ko": "Whalefeed Utility 데스크톱 워크플로 자동화 툴킷",
+          "zh-Hans": "跨平台桌面工作流自动化工具包",
+          "zh-Hant": "跨平台桌面工作流程自動化工具",
+          "ja": "デスクトップ向けワークフロー自動化ツール"
         }
       }
     },
@@ -6776,7 +6787,9 @@
         "hook": {
           "en": "Bunny Hopping Mod shared physics modification",
           "ja": "Bunny Hopping Mod挙動変更モッド",
-          "ko": "Bunny Hopping Mod 점프 물리 변경 모드"
+          "ko": "Bunny Hopping Mod 점프 물리 변경 모드",
+          "zh-Hans": "连跳物理效果共享模组",
+          "zh-Hant": "連跳物理效果共享模組"
         }
       }
     },
@@ -7172,7 +7185,9 @@
         "hook": {
           "en": "Fast lightweight micro-VMs on Apple Silicon and Linux",
           "ja": "AppleシリコンとLinuxで動く軽量な仮想マシン",
-          "ko": "Apple Silicon과 Linux에서 빠르게 띄우는 가벼운 가상머신"
+          "ko": "Apple Silicon과 Linux에서 빠르게 띄우는 가벼운 가상머신",
+          "zh-Hans": "嫌虚拟机太重？轻快运行 macOS",
+          "zh-Hant": "嫌虛擬機太重？輕快運行 macOS"
         },
         "seen": "2026-11-29"
       }
@@ -7188,7 +7203,9 @@
         "hook": {
           "en": "Helm Charts to deploy WoW Classic, TBC and WotLK realms",
           "ja": "WoW Classic、TBC、WotLK配信用Helm Charts",
-          "ko": "WoW Classic, TBC, WotLK 배포용 Helm Charts"
+          "ko": "WoW Classic, TBC, WotLK 배포용 Helm Charts",
+          "zh-Hans": "部署 WoW 各版本服务器的 Helm 图表",
+          "zh-Hant": "部署 WoW 各版本伺服器的 Helm 圖表"
         }
       }
     },
@@ -7827,7 +7844,10 @@
         "ko": "Supoclip Gateway Whisper: 데스크톱 게이트웨이 및 Whisper 전사 엔진",
         "hook": {
           "en": "Supoclip Gateway Whisper desktop gateway and Whisper engine",
-          "ko": "Supoclip Gateway Whisper 데스크톱 게이트웨이 및 Whisper 엔진"
+          "ko": "Supoclip Gateway Whisper 데스크톱 게이트웨이 및 Whisper 엔진",
+          "zh-Hans": "桌面网关与 Whisper 转录引擎",
+          "zh-Hant": "桌面閘道與 Whisper 轉錄引擎",
+          "ja": "デスクトップゲートウェイとWhisper文字起こし"
         }
       }
     },
@@ -8751,7 +8771,9 @@
         "hook": {
           "en": "Python SDK for Seedance and Flash video generation",
           "ja": "SeedanceとFlash対応のPython SDK",
-          "ko": "Seedance 및 Flash용 Python SDK"
+          "ko": "Seedance 및 Flash용 Python SDK",
+          "zh-Hans": "Seedance与Flash视频Python开发工具包",
+          "zh-Hant": "Seedance與Flash影片Python開發工具包"
         }
       }
     },
@@ -9237,7 +9259,8 @@
           "en": "EasyWinget Web GUI Windows Package Manager tool",
           "zh-Hans": "EasyWinget Web GUI Windows包管理工具",
           "ja": "EasyWinget Web GUI Windowsパッケージ管理ツール",
-          "ko": "EasyWinget Web GUI Windows 패키지 관리 도구"
+          "ko": "EasyWinget Web GUI Windows 패키지 관리 도구",
+          "zh-Hant": "Windows套件管理員的網頁介面管理工具"
         }
       }
     },
@@ -9720,9 +9743,15 @@
         "hook": {
           "en": "Accelerate your Antigravity 2.0 workflow in one place",
           "ja": "Antigravity 2.0のワークフローを一括加速",
-          "ko": "Antigravity 2.0 워크플로를 한곳에서 가속"
+          "ko": "Antigravity 2.0 워크플로를 한곳에서 가속",
+          "zh-Hans": "工作流太散，一个工作台帮你加速搞定",
+          "zh-Hant": "工作流程太散，一個工作台幫你加速搞定"
         },
-        "seen": "2026-11-29"
+        "seen": "2026-11-29",
+        "zh-Hans": "Antigravity Max (agy-max)：适用于 Google Antigravity 2.0 的一体化旗舰工作台 - 内置 agy-fast 加速器、Codex 风格的 search/Git/goals 工作流、Pri…",
+        "zh-Hant": "Antigravity Max (agy-max)：適用於 Google Antigravity 2.0 的一體化旗艦工作台 - 內建 agy-fast 加速器、Codex 風格的 search/Git/goals 工作流程、Pri…",
+        "ja": "Antigravity Max (agy-max)：Google Antigravity 2.0 向けのオールインワン旗艦ワークベンチ - 内蔵 agy-fast アクセラレータ、Codex スタイルの search/Git/goals ワークフロー、Pri…",
+        "ko": "Antigravity Max (agy-max): Google Antigravity 2.0을 위한 올인원 플래그십 워크벤치 - 내장 agy-fast 액셀러레이터, Codex 스타일의 search/Git/goals 워크플로, Pri…"
       }
     },
     "wanghao-SunSky/cs329z-chinese": {

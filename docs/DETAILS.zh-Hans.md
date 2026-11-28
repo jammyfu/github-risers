@@ -133,13 +133,13 @@
 | [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | 让 Claude Code 自动完成渗透测试 | 面向 Claude Code 的自主渗透测试平台。65 个 MCP 工具、双图架构、多实例协同、Web UI、录制代理与证据… |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 让 AI 智能体掌握靠证据推进研究的技能 | 用于证据驱动型研究、实验和有界优化的便携式智能体技能 |
 | [blotato/contentskills](https://github.com/blotato/contentskills) | 让AI智能体包办做视频写脚本 | 适用于 AI 智能体的 Content Skills：创建视频、编辑视频、完整视频编辑器、编写脚本、100+ 主题 &amp; 特效、发布到社交媒体，以及创建私信自动… |
-| [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) |  | 适用于 Seedance 和 Flash 的 Python SDK：文/图生视频、参考、编辑、扩展、原生 4K |
+| [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | Seedance与Flash视频Python开发工具包 | 适用于 Seedance 和 Flash 的 Python SDK：文/图生视频、参考、编辑、扩展、原生 4K |
 | [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大模型接口结构化数据集 | Pro LLM API Hub：大模型接口结构化数据集 |
 | [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 轻量级开放式路由工具 | OmniRoute Explorer：轻量级开放获取路由工具 |
 | [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 交互式代码库架构导览与测试 | Grand Tour：交互式代码库架构导览与验证测验 |
-| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) |  | Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… |
-| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) |  | Pursr QA Tool：可视化 QA、浏览器自动化、无障碍审计、截图比对与 MCP 工具 |
-| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) |  | Runtime Forge：检查、部署、刷新或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |
+| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | 工作流太散，一个工作台帮你加速搞定 | Antigravity Max (agy-max)：适用于 Google Antigravity 2.0 的一体化旗舰工作台 - 内置 agy-fast 加速器、Codex 风格的 search/Git/goals 工作流、Pri… |
+| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 视觉质检与浏览器自动化Pursr测试工具 | Pursr QA Tool：可视化 QA、浏览器自动化、无障碍审计、截图比对与 MCP 工具 |
+| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各类系统运行库检查部署与管理工具 | Runtime Forge：检查、部署、刷新或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |
 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | EasyWinget Web GUI Windows包管理工具 | EasyWinget Web GUI：Windows Package Manager 的精简软件管理 |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 不运行模型也能排查恶意代码与投毒模板 | 无需运行即可检查 LLM 模型文件中的隐藏恶意软件和投毒聊天模板，并构建 GGUF 文件的干净副本。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 排查代码安全，精准检测密钥与污点 | 高精度 Semgrep 安全规则——适用于 Python、JavaScript、Java、PHP 的 146 条污点追踪和机密检测规则，覆盖 75 个提供商。由 Robusta Studi… |
@@ -150,17 +150,17 @@
 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 远程在多台电脑上搜索和读写受信任文件 | 从任何地方将 Muse 远程连接到多个 Windows、Linux 和 macOS 设备：按名称指定任意计算机以搜索、读取和写入授权文件，以及… |
 | [matheusmongarde/central](https://github.com/matheusmongarde/central) |  | 由 AI 代理团队运营您的企业：社交媒体、销售、策略和运营。7 位主管、38 项葡萄牙语技能、Buffer、Google Maps 和 API p… |
 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 开源彻底清理软件残留，支持随时恢复 | 开源 Windows 卸载器：清除程序及其残留、显示发现每个残留的原因，并可恢复其删除的任何内容。Rust + Tauri。 |
-| [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) |  | Bunny Hopping Mod: 适用于每位跳跃者的共享物理机制 |
-| [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) |  | A.W. Strategies Indicator: 带有期权数据流水线的基于规则的日内期货策略 |
+| [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | 连跳物理效果共享模组 | Bunny Hopping Mod: 适用于每位跳跃者的共享物理机制 |
+| [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | 基于期权数据的期货日内策略指标 | A.W. Strategies Indicator: 带有期权数据流水线的基于规则的日内期货策略 |
 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI论文系统与智能写作平台源码 | 💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 用于滚动动效网页的 Claude 技能 | 用于随滚动而动态变化的网站的免费 Claude 技能：滚动影片、分层视差、自绘制路径。基于 Scrolltide 构建的真实源代码构建 a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | 把每个容器直接放进浏览器标签页里运行 | 一个在浏览器标签页中运行每个容器的 OCI 运行时。 |
-| [kido-sh/kido](https://github.com/kido-sh/kido) |  | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
+| [kido-sh/kido](https://github.com/kido-sh/kido) | 嫌虚拟机太重？轻快运行 macOS | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | 自托管的 AI 家庭伴侣，支持流式语音 | 自托管 AI 家庭伴侣核心 (Rust + Vue 3)：自适应完整版/--slim 构建、流式语音、多房间网格、直接 Hermes Master Brain &amp; LAN 自动发… |
-| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) |  | Supoclip Gateway Whisper: 桌面网关和 Whisper 转录引擎 |
-| [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) |  | Jet Reports 技能：描述工作簿需求，为 NAV 和 Business C 生成立即可运行的 XLSX |
-| [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) |  | Helm Charts: 部署 WoW Classic、TBC 和 WotLK 服务器 |
+| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | 桌面网关与 Whisper 转录引擎 | Supoclip Gateway Whisper: 桌面网关和 Whisper 转录引擎 |
+| [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | 根据需求生成即用工作簿的技能 | Jet Reports 技能：描述工作簿需求，为 NAV 和 Business C 生成立即可运行的 XLSX |
+| [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | 部署 WoW 各版本服务器的 Helm 图表 | Helm Charts: 部署 WoW Classic、TBC 和 WotLK 服务器 |
 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 亲手体验交互 UI 与动效设计的画廊 | 交互式 UI 与动效的实操画廊 |
 | [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套图标，按你的设计风格画整套 | 绘制与你的设计系统相匹配的原创图标库的智能体技能（React、Vue、Svelte、React Native、SVG）。 |
 | [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | 在画布上画好界面直接变成前端代码 | 适用于 Claude Code、Codex 和 Cursor 的免费前端设计技能：在 UX Pilot 画布上设计您的 UI，然后在代码中构建它 |
-| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) |  | Whalefeed Utility: 用于简化工作流自动化的跨平台桌面工具包 |
+| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) | 跨平台桌面工作流自动化工具包 | Whalefeed Utility: 用于简化工作流自动化的跨平台桌面工具包 |

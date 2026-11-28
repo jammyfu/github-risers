@@ -137,7 +137,7 @@
 | [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 대규모 언어 모델 API 구조화 데이터셋 | Pro LLM API Hub: 대규모 언어 모델 인터페이스의 구조화된 데이터셋 |
 | [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 가벼운 오픈 액세스 라우팅 도구 | OmniRoute Explorer: 경량 오픈 액세스 라우팅 도구 |
 | [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 대화형 코드베이스 아키텍처 둘러보기 및 퀴즈 | Grand Tour: 대화형 코드베이스 아키텍처 워크스루 및 검증 퀴즈 |
-| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | Antigravity 2.0 워크플로를 한곳에서 가속 | Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… |
+| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | Antigravity 2.0 워크플로를 한곳에서 가속 | Antigravity Max (agy-max): Google Antigravity 2.0을 위한 올인원 플래그십 워크벤치 - 내장 agy-fast 액셀러레이터, Codex 스타일의 search/Git/goals 워크플로, Pri… |
 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 브라우저 자동화 및 시각적 QA 지원 MCP 도구 | Pursr QA Tool: 비주얼 QA, 브라우저 자동화, 접근성 감사, 스크린샷 비교 및 MCP 도구 |
 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 런타임 점검, 배포 및 관리를 위한 도구 | Runtime Forge: DirectX, VC++, .NET, Java, Python, Go, Rust, Git 검사, 배포, 새로고침 또는 제거, |
 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | EasyWinget Web GUI Windows 패키지 관리 도구 | EasyWinget Web GUI: Windows Package Manager를 위한 간소화된 소프트웨어 관리 |

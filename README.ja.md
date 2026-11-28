@@ -779,7 +779,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 | 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>コンテナをブラウザのタブ内で動かす | 2026-11-25<br><sub>2.7 日</sub> | 235 | 87.0 |
 | 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>AppleシリコンとLinuxで動く軽量な仮想マシン | 2026-11-23<br><sub>5.5 日</sub> | 195 | 35.7 |
 | 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>ストリーミング音声に対応したセルフホスト型AI | 2026-11-22<br><sub>6.2 日</sub> | 111 | 18.0 |
-| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン | 2026-11-27<br><sub>1.7 日</sub> | 211 | 127.0 |
+| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>デスクトップゲートウェイとWhisper文字起こし | 2026-11-27<br><sub>1.7 日</sub> | 211 | 127.0 |
 | 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>NAVとBusiness Central向けJet Reportsスキル | 2026-11-26<br><sub>1.7 日</sub> | 214 | 122.8 |
 | 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>WoW Classic、TBC、WotLK配信用Helm Charts | 2026-11-26<br><sub>1.8 日</sub> | 213 | 118.7 |
 
@@ -1103,7 +1103,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility: 合理化されたワークフロー自動化のためのクロスプラットフォームデスクトップツールキット | 2026-11-27<br><sub>1.6 日</sub> | 210 | 129.7 |
+| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>デスクトップ向けワークフロー自動化ツール | 2026-11-27<br><sub>1.6 日</sub> | 210 | 129.7 |
 
 <details>
 <summary>このランキングのスター推移</summary>

@@ -272,9 +272,9 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… | 2026-11-24<br><sub>4.0 天</sub> | 159 | 39.5 |
-| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>Pursr QA Tool：可视化 QA、浏览器自动化、无障碍审计、截图比对与 MCP 工具 | 2026-11-26<br><sub>1.7 天</sub> | 212 | 126.1 |
-| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>Runtime Forge：检查、部署、刷新或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, | 2026-11-26<br><sub>1.7 天</sub> | 210 | 125.5 |
+| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>工作流太散，一个工作台帮你加速搞定 | 2026-11-24<br><sub>4.0 天</sub> | 159 | 39.5 |
+| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>视觉质检与浏览器自动化Pursr测试工具 | 2026-11-26<br><sub>1.7 天</sub> | 212 | 126.1 |
+| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>各类系统运行库检查部署与管理工具 | 2026-11-26<br><sub>1.7 天</sub> | 210 | 125.5 |
 | 4 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui)<br>EasyWinget Web GUI Windows包管理工具 | 2026-11-26<br><sub>1.8 天</sub> | 212 | 119.9 |
 
 <details>
@@ -604,8 +604,8 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 | 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>由 AI 代理团队运营您的企业：社交媒体、销售、策略和运营。7 位主管、38 项葡萄牙语技能、Buffer、Google Maps 和 API p… | 2026-11-25<br><sub>2.7 天</sub> | 102 | 38.1 |
 | 4 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)<br>开源彻底清理软件残留，支持随时恢复 | 2026-11-23<br><sub>5.6 天</sub> | 174 | 31.2 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>4.8 天</sub> | 128 | 26.9 |
-| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod: 适用于每位跳跃者的共享物理机制 | 2026-11-26<br><sub>1.8 天</sub> | 211 | 117.2 |
-| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>A.W. Strategies Indicator: 带有期权数据流水线的基于规则的日内期货策略 | 2026-11-26<br><sub>1.8 天</sub> | 211 | 115.0 |
+| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>连跳物理效果共享模组 | 2026-11-26<br><sub>1.8 天</sub> | 211 | 117.2 |
+| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>基于期权数据的期货日内策略指标 | 2026-11-26<br><sub>1.8 天</sub> | 211 | 115.0 |
 | 8 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform)<br>AI论文系统与智能写作平台源码 | 2026-11-25<br><sub>3.1 天</sub> | 111 | 35.9 |
 | 9 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)<br>用于滚动动效网页的 Claude 技能 | 2026-11-23<br><sub>5.0 天</sub> | 120 | 23.9 |
 
@@ -777,11 +777,11 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
 | 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>把每个容器直接放进浏览器标签页里运行 | 2026-11-25<br><sub>2.7 天</sub> | 235 | 87.0 |
-| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux | 2026-11-23<br><sub>5.5 天</sub> | 195 | 35.7 |
+| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>嫌虚拟机太重？轻快运行 macOS | 2026-11-23<br><sub>5.5 天</sub> | 195 | 35.7 |
 | 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>自托管的 AI 家庭伴侣，支持流式语音 | 2026-11-22<br><sub>6.2 天</sub> | 111 | 18.0 |
-| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper: 桌面网关和 Whisper 转录引擎 | 2026-11-27<br><sub>1.7 天</sub> | 211 | 127.0 |
-| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>Jet Reports 技能：描述工作簿需求，为 NAV 和 Business C 生成立即可运行的 XLSX | 2026-11-26<br><sub>1.7 天</sub> | 214 | 122.8 |
-| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>Helm Charts: 部署 WoW Classic、TBC 和 WotLK 服务器 | 2026-11-26<br><sub>1.8 天</sub> | 213 | 118.7 |
+| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>桌面网关与 Whisper 转录引擎 | 2026-11-27<br><sub>1.7 天</sub> | 211 | 127.0 |
+| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>根据需求生成即用工作簿的技能 | 2026-11-26<br><sub>1.7 天</sub> | 214 | 122.8 |
+| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>部署 WoW 各版本服务器的 Helm 图表 | 2026-11-26<br><sub>1.8 天</sub> | 213 | 118.7 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -1103,7 +1103,7 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility: 用于简化工作流自动化的跨平台桌面工具包 | 2026-11-27<br><sub>1.6 天</sub> | 210 | 129.7 |
+| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>跨平台桌面工作流自动化工具包 | 2026-11-27<br><sub>1.6 天</sub> | 210 | 129.7 |
 
 <details>
 <summary>本榜星标历史曲线</summary>

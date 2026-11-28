@@ -137,7 +137,7 @@
 | [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大規模言語モデルAPIの構造化データセット | Pro LLM API Hub: 大規模言語モデルインターフェースの構造化データセット |
 | [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 軽量でオープンアクセスのルーティングツール | OmniRoute Explorer: 軽量でオープンアクセスのルーティングツール |
 | [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 対話型のコードベース解説と確認クイズ | Grand Tour: インタラクティブなコードベースアーキテクチャのウォークスルーおよび検証クイズ |
-| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | Antigravity 2.0のワークフローを一括加速 | Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… |
+| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | Antigravity 2.0のワークフローを一括加速 | Antigravity Max (agy-max)：Google Antigravity 2.0 向けのオールインワン旗艦ワークベンチ - 内蔵 agy-fast アクセラレータ、Codex スタイルの search/Git/goals ワークフロー、Pri… |
 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | ブラウザ自動化と視覚的QAを行うMCPツール | Pursr QA Tool: ビジュアルQA、ブラウザ自動化、アクセシビリティ監査、スクリーンショット差分比較、およびMCPツール |
 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各種ランタイムの確認・導入・管理を行うツール | Runtime Forge: DirectX、VC++、.NET、Java、Python、Go、Rust、Gitの検査、デプロイ、更新、または削除、 |
 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | EasyWinget Web GUI Windowsパッケージ管理ツール | EasyWinget Web GUI: Windows Package Manager 向けの合理化されたソフトウェア管理 |
@@ -157,10 +157,10 @@
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | コンテナをブラウザのタブ内で動かす | 各コンテナをブラウザタブで実行する OCI ランタイム。 |
 | [kido-sh/kido](https://github.com/kido-sh/kido) | AppleシリコンとLinuxで動く軽量な仮想マシン | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | ストリーミング音声に対応したセルフホスト型AI | セルフホスト型 AI ホームコンパニオンコア (Rust + Vue 3)：適応型フル/--slim ビルド、ストリーミング音声、マルチルームメッシュ、直接 Hermes Master Brain &amp; LAN 自動検… |
-| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) |  | Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン |
+| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | デスクトップゲートウェイとWhisper文字起こし | Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | NAVとBusiness Central向けJet Reportsスキル | Jet Reports スキル：ワークブックの要件を記述し、NAV および Business C 向けのすぐに実行可能な XLSX を生成 |
 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | WoW Classic、TBC、WotLK配信用Helm Charts | Helm Charts: WoW Classic、TBC、および WotLK レルムのデプロイ |
 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 実際に触って試せるUIとモーション集 | インタラクティブな UI とモーションの体験型ギャラリー |
 | [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | デザインシステムに合わせた独自アイコン一式を描画 | デザインシステムに一致する独自のアイコンライブラリを描画するエージェントスキル（React、Vue、Svelte、React Native、SVG）。 |
 | [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | キャンバスでUIを描いてそのままコードに変換するスキル | Claude Code、Codex、Cursor 向けの無料フロントエンド設計スキル: UX Pilot キャンバス上で UI をデザインし、コード内でそれを構築します |
-| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) |  | Whalefeed Utility: 合理化されたワークフロー自動化のためのクロスプラットフォームデスクトップツールキット |
+| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) | デスクトップ向けワークフロー自動化ツール | Whalefeed Utility: 合理化されたワークフロー自動化のためのクロスプラットフォームデスクトップツールキット |
