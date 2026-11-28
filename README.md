@@ -70,7 +70,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 | 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>Run and train an LLM directly in pure assembly | 2026-11-25<br><sub>3.4 d</sub> | 2,626 | 784.0 |
 | 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>Stop data brokers by sending deletion requests for you | 2026-11-26<br><sub>1.9 d</sub> | 1,144 | 597.0 |
 | 4 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>Turn your prompts into formally verified production code | 2026-11-23<br><sub>5.2 d</sub> | 1,544 | 297.0 |
-| 5 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | 2026-11-26<br><sub>1.9 d</sub> | 430 | 222.4 |
+| 5 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>Download and organize media locally for your AI | 2026-11-26<br><sub>1.9 d</sub> | 430 | 222.4 |
 | 6 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>Draw interactive 3D explainers like engineering blueprints | 2026-11-25<br><sub>3.3 d</sub> | 557 | 170.4 |
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>Keep a live native desktop pet on your screen | 2026-11-23<br><sub>5.6 d</sub> | 809 | 144.1 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>Find vulnerabilities before anyone else does | 2026-11-22<br><sub>6.0 d</sub> | 847 | 142.0 |
@@ -272,10 +272,10 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… | 2026-11-24<br><sub>4.0 d</sub> | 159 | 39.5 |
-| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool | 2026-11-26<br><sub>1.7 d</sub> | 212 | 126.1 |
-| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>Runtime Forge: Inspect, deploy, refresh, or remove DirectX, VC++,.NET, Java, Python, Go, Rust, Git, | 2026-11-26<br><sub>1.7 d</sub> | 210 | 125.5 |
-| 4 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui)<br>EasyWinget Web GUI: Streamlined Software Management for Windows Package Manager | 2026-11-26<br><sub>1.8 d</sub> | 212 | 119.9 |
+| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Accelerate your Antigravity 2.0 workflow in one place | 2026-11-24<br><sub>4.0 d</sub> | 159 | 39.5 |
+| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>Browser automation and visual QA testing tool with MCP | 2026-11-26<br><sub>1.7 d</sub> | 212 | 126.1 |
+| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>Tool to inspect, deploy, and manage system runtimes | 2026-11-26<br><sub>1.7 d</sub> | 210 | 125.5 |
+| 4 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui)<br>EasyWinget Web GUI Windows Package Manager tool | 2026-11-26<br><sub>1.8 d</sub> | 212 | 119.9 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -434,11 +434,11 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)<br>Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files. | 2026-11-27<br><sub>1.0 d</sub> | 107 | 107.0 |
+| 1 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)<br>Find hidden malware in model files without running them | 2026-11-27<br><sub>1.0 d</sub> | 107 | 107.0 |
 | 2 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec)<br>Spot leaks and security flaws across your code with Semgrep | 2026-11-25<br><sub>3.2 d</sub> | 169 | 52.9 |
 | 3 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend)<br>Run a full security audit across your apps in one command | 2026-11-23<br><sub>5.0 d</sub> | 139 | 27.7 |
 | 4 | [Venky7514/Stalker-Search](https://github.com/Venky7514/Stalker-Search)<br>Locally find and remove your exposed privacy data | 2026-11-22<br><sub>6.4 d</sub> | 112 | 17.6 |
-| 5 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer)<br>Rust DMA Spoofer: Level Game Enhancement | 2026-11-26<br><sub>1.8 d</sub> | 210 | 117.6 |
+| 5 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer)<br>Rust DMA Spoofer game enhancement tool | 2026-11-26<br><sub>1.8 d</sub> | 210 | 117.6 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -600,13 +600,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>Learn circuits with hands-on interactive simulations | 2026-11-24<br><sub>4.5 d</sub> | 605 | 136.0 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to multiple Windows, Linux, and macOS devices from anywhere: target any computer by name to search, read, and write authorized files, and… | 2026-11-24<br><sub>4.5 d</sub> | 269 | 60.0 |
-| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API p… | 2026-11-25<br><sub>2.7 d</sub> | 102 | 38.1 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely find, read, and write files across computers | 2026-11-24<br><sub>4.5 d</sub> | 269 | 60.0 |
+| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>Run company sales and ops with a team of AI agents | 2026-11-25<br><sub>2.7 d</sub> | 102 | 38.1 |
 | 4 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)<br>Open-source uninstaller to clean leftovers and restore | 2026-11-23<br><sub>5.6 d</sub> | 174 | 31.2 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>4.8 d</sub> | 128 | 26.9 |
-| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod: Shared Physics for Every Hopper | 2026-11-26<br><sub>1.8 d</sub> | 211 | 117.2 |
-| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>A.W. Strategies Indicator: Rules-Based Intraday Futures Strategy with Options-Data Pipeline | 2026-11-26<br><sub>1.8 d</sub> | 211 | 115.0 |
-| 8 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform)<br>💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 | 2026-11-25<br><sub>3.1 d</sub> | 111 | 35.9 |
+| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod shared physics modification | 2026-11-26<br><sub>1.8 d</sub> | 211 | 117.2 |
+| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>A.W. Strategies Indicator intraday futures indicator | 2026-11-26<br><sub>1.8 d</sub> | 211 | 115.0 |
+| 8 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform)<br>AI thesis writing platform source code | 2026-11-25<br><sub>3.1 d</sub> | 111 | 35.9 |
 | 9 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)<br>Claude skill for scroll-driven website effects | 2026-11-23<br><sub>5.0 d</sub> | 120 | 23.9 |
 
 <details>
@@ -776,12 +776,12 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>An OCI runtime that runs each container in a browser tab. | 2026-11-25<br><sub>2.7 d</sub> | 235 | 87.0 |
-| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux | 2026-11-23<br><sub>5.5 d</sub> | 195 | 35.7 |
-| 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain &amp; LAN auto-dis… | 2026-11-22<br><sub>6.2 d</sub> | 111 | 18.0 |
-| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine | 2026-11-27<br><sub>1.7 d</sub> | 211 | 127.0 |
-| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>Jet Reports Skill: Describe Workbook Requirements, Generate Ready-to-Run XLSX for NAV and Business C | 2026-11-26<br><sub>1.7 d</sub> | 214 | 122.8 |
-| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>Helm Charts: Deploy WoW Classic, TBC and WotLK Realms | 2026-11-26<br><sub>1.8 d</sub> | 213 | 118.7 |
+| 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>Run each of your containers inside a browser tab | 2026-11-25<br><sub>2.7 d</sub> | 235 | 87.0 |
+| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>Fast lightweight micro-VMs on Apple Silicon and Linux | 2026-11-23<br><sub>5.5 d</sub> | 195 | 35.7 |
+| 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>Set up a self-hosted AI companion with streaming voice | 2026-11-22<br><sub>6.2 d</sub> | 111 | 18.0 |
+| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper desktop gateway and Whisper engine | 2026-11-27<br><sub>1.7 d</sub> | 211 | 127.0 |
+| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>Jet Reports Skill for NAV and Business Central workbook XLSX | 2026-11-26<br><sub>1.7 d</sub> | 214 | 122.8 |
+| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>Helm Charts to deploy WoW Classic, TBC and WotLK realms | 2026-11-26<br><sub>1.8 d</sub> | 213 | 118.7 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -1103,7 +1103,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility: Cross-Platform Desktop Toolkit for Streamlined Workflow Automation | 2026-11-27<br><sub>1.6 d</sub> | 210 | 129.7 |
+| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility cross-platform desktop automation toolkit | 2026-11-27<br><sub>1.6 d</sub> | 210 | 129.7 |
 
 <details>
 <summary>Star history charts for this board</summary>

@@ -70,7 +70,7 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 | 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>순수 어셈블리로 LLM을 직접 실행하고 학습 | 2026-11-25<br><sub>3.4일</sub> | 2,626 | 784.0 |
 | 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>데이터 브로커에게 개인정보 삭제 요청을 대신 발송 | 2026-11-26<br><sub>1.9일</sub> | 1,144 | 597.0 |
 | 4 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>프롬프트를 정식 검증된 상용 수준 코드로 완성하는 스킬 | 2026-11-23<br><sub>5.2일</sub> | 1,544 | 297.0 |
-| 5 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | 2026-11-26<br><sub>1.9일</sub> | 430 | 222.4 |
+| 5 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>미디어를 로컬에 저장하고 AI로 연결 | 2026-11-26<br><sub>1.9일</sub> | 430 | 222.4 |
 | 6 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>설계도처럼 움직이는 3D 설명 페이지를 그리는 스킬 | 2026-11-25<br><sub>3.3일</sub> | 557 | 170.4 |
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>화면에 띄워두고 함께하는 데스크톱 고양이 | 2026-11-23<br><sub>5.6일</sub> | 809 | 144.1 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>남들이 찾기 전에 취약점을 빠르게 찾아내기 | 2026-11-22<br><sub>6.0일</sub> | 847 | 142.0 |
@@ -272,10 +272,10 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
-| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… | 2026-11-24<br><sub>4.0일</sub> | 159 | 39.5 |
-| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool | 2026-11-26<br><sub>1.7일</sub> | 212 | 126.1 |
-| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>Runtime Forge: Inspect, deploy, refresh, or remove DirectX, VC++,.NET, Java, Python, Go, Rust, Git, | 2026-11-26<br><sub>1.7일</sub> | 210 | 125.5 |
-| 4 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui)<br>EasyWinget Web GUI: Streamlined Software Management for Windows Package Manager | 2026-11-26<br><sub>1.8일</sub> | 212 | 119.9 |
+| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity 2.0 워크플로를 한곳에서 가속 | 2026-11-24<br><sub>4.0일</sub> | 159 | 39.5 |
+| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>브라우저 자동화 및 시각적 QA 지원 MCP 도구 | 2026-11-26<br><sub>1.7일</sub> | 212 | 126.1 |
+| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>런타임 점검, 배포 및 관리를 위한 도구 | 2026-11-26<br><sub>1.7일</sub> | 210 | 125.5 |
+| 4 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui)<br>EasyWinget Web GUI Windows 패키지 관리 도구 | 2026-11-26<br><sub>1.8일</sub> | 212 | 119.9 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>
@@ -434,11 +434,11 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
-| 1 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)<br>Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files. | 2026-11-27<br><sub>1.0일</sub> | 107 | 107.0 |
+| 1 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)<br>모델을 실행하지 않고 숨은 악성코드를 검사 | 2026-11-27<br><sub>1.0일</sub> | 107 | 107.0 |
 | 2 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec)<br>Semgrep으로 코드 속 보안 취약점과 비밀 유출 탐지 | 2026-11-25<br><sub>3.2일</sub> | 169 | 52.9 |
 | 3 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend)<br>명령어 하나로 끝내는 오픈 소스 앱 보안 감사 | 2026-11-23<br><sub>5.0일</sub> | 139 | 27.7 |
 | 4 | [Venky7514/Stalker-Search](https://github.com/Venky7514/Stalker-Search)<br>유출된 개인정보를 로컬에서 찾아 안전하게 삭제 | 2026-11-22<br><sub>6.4일</sub> | 112 | 17.6 |
-| 5 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer)<br>Rust DMA Spoofer: Level Game Enhancement | 2026-11-26<br><sub>1.8일</sub> | 210 | 117.6 |
+| 5 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer)<br>Rust DMA Spoofer 게임 변조 도구 | 2026-11-26<br><sub>1.8일</sub> | 210 | 117.6 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>
@@ -600,13 +600,13 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>직접 만져보는 시뮬레이션으로 배우는 전자 회로 | 2026-11-24<br><sub>4.5일</sub> | 605 | 136.0 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to multiple Windows, Linux, and macOS devices from anywhere: target any computer by name to search, read, and write authorized files, and… | 2026-11-24<br><sub>4.5일</sub> | 269 | 60.0 |
-| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API p… | 2026-11-25<br><sub>2.7일</sub> | 102 | 38.1 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>원격으로 여러 컴퓨터의 파일을 찾고 읽고 쓰기 | 2026-11-24<br><sub>4.5일</sub> | 269 | 60.0 |
+| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>AI 에이전트 팀에 회사의 영업과 운영을 맡기기 | 2026-11-25<br><sub>2.7일</sub> | 102 | 38.1 |
 | 4 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)<br>잔여 파일을 지우고 복구하는 오픈 소스 프로그램 | 2026-11-23<br><sub>5.6일</sub> | 174 | 31.2 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>4.8일</sub> | 128 | 26.9 |
-| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod: Shared Physics for Every Hopper | 2026-11-26<br><sub>1.8일</sub> | 211 | 117.2 |
-| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>A.W. Strategies Indicator: Rules-Based Intraday Futures Strategy with Options-Data Pipeline | 2026-11-26<br><sub>1.8일</sub> | 211 | 115.0 |
-| 8 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform)<br>💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 | 2026-11-25<br><sub>3.1일</sub> | 111 | 35.9 |
+| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod 점프 물리 변경 모드 | 2026-11-26<br><sub>1.8일</sub> | 211 | 117.2 |
+| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>A.W. Strategies Indicator 일중 선물 전략 지표 | 2026-11-26<br><sub>1.8일</sub> | 211 | 115.0 |
+| 8 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform)<br>AI 논문 작성 플랫폼 소스 코드 | 2026-11-25<br><sub>3.1일</sub> | 111 | 35.9 |
 | 9 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)<br>스크롤 인터랙션 웹용 Claude 스킬 | 2026-11-23<br><sub>5.0일</sub> | 120 | 23.9 |
 
 <details>
@@ -776,12 +776,12 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
-| 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>An OCI runtime that runs each container in a browser tab. | 2026-11-25<br><sub>2.7일</sub> | 235 | 87.0 |
-| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux | 2026-11-23<br><sub>5.5일</sub> | 195 | 35.7 |
-| 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain &amp; LAN auto-dis… | 2026-11-22<br><sub>6.2일</sub> | 111 | 18.0 |
-| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine | 2026-11-27<br><sub>1.7일</sub> | 211 | 127.0 |
-| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>Jet Reports Skill: Describe Workbook Requirements, Generate Ready-to-Run XLSX for NAV and Business C | 2026-11-26<br><sub>1.7일</sub> | 214 | 122.8 |
-| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>Helm Charts: Deploy WoW Classic, TBC and WotLK Realms | 2026-11-26<br><sub>1.8일</sub> | 213 | 118.7 |
+| 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>컨테이너를 브라우저 탭 안에서 바로 실행하기 | 2026-11-25<br><sub>2.7일</sub> | 235 | 87.0 |
+| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>Apple Silicon과 Linux에서 빠르게 띄우는 가벼운 가상머신 | 2026-11-23<br><sub>5.5일</sub> | 195 | 35.7 |
+| 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>스트리밍 음성을 지원하는 셀프 호스팅 AI 홈 동반자 | 2026-11-22<br><sub>6.2일</sub> | 111 | 18.0 |
+| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper 데스크톱 게이트웨이 및 Whisper 엔진 | 2026-11-27<br><sub>1.7일</sub> | 211 | 127.0 |
+| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>NAV 및 Business Central용 Jet Reports 스킬 | 2026-11-26<br><sub>1.7일</sub> | 214 | 122.8 |
+| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>WoW Classic, TBC, WotLK 배포용 Helm Charts | 2026-11-26<br><sub>1.8일</sub> | 213 | 118.7 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>
@@ -1103,7 +1103,7 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
-| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility: Cross-Platform Desktop Toolkit for Streamlined Workflow Automation | 2026-11-27<br><sub>1.6일</sub> | 210 | 129.7 |
+| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility 데스크톱 워크플로 자동화 툴킷 | 2026-11-27<br><sub>1.6일</sub> | 210 | 129.7 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>

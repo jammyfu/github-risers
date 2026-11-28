@@ -288,6 +288,21 @@
           "ko": "Muse를 승인된 로컬 파일과 안전하게 연결"
         }
       },
+      "cf2cc84b1e14": {
+        "src": "Remotely connect Muse to multiple Windows, Linux, and macOS devices from anywhere: target any computer by name to search, read, and write authorized files, and…",
+        "zh-Hans": "从任何地方将 Muse 远程连接到多个 Windows、Linux 和 macOS 设备：按名称指定任意计算机以搜索、读取和写入授权文件，以及…",
+        "seen": "2026-11-29",
+        "zh-Hant": "從任何地方將 Muse 遠端連接到多個 Windows、Linux 和 macOS 裝置：依名稱指定任意電腦以搜尋、讀取和寫入授權檔案，以及…",
+        "ja": "どこからでも Muse を複数の Windows、Linux、macOS デバイスにリモート接続：名前で任意のコンピューターを指定して、承認されたファイルを検索、読み取り、書き込み、そして…",
+        "ko": "어디서나 Muse를 여러 Windows, Linux 및 macOS 기기에 원격으로 연결: 컴퓨터 이름으로 지정하여 승인된 파일을 검색, 읽기 및 쓰기하고…",
+        "hook": {
+          "en": "Remotely find, read, and write files across computers",
+          "zh-Hans": "远程在多台电脑上搜索和读写受信任文件",
+          "zh-Hant": "遠端在多部電腦上搜尋和讀寫信任檔案",
+          "ja": "離れた場所からPCのファイルを探して読み書き",
+          "ko": "원격으로 여러 컴퓨터의 파일을 찾고 읽고 쓰기"
+        }
+      },
       "e3e0dad971f2": {
         "src": "MuseLink connects Muse to authorized Windows files and optional sandboxed local commands, with guided setup, per-workspace ACL isolation, local approval dialog…",
         "zh-Hans": "MuseLink 将 Muse 连接到授权的 Windows 文件和可选的沙盒本地命令，具有向导式设置、按工作区 ACL 隔离、本地审批对话框…",
@@ -370,6 +385,21 @@
           "zh-Hant": "由攝影機與音訊驅動的即時偶動畫",
           "ja": "カメラと音声によるリアルタイムパペットアニメーション",
           "ko": "웹캠과 오디오 기반 실시간 인형 애니메이션"
+        }
+      }
+    },
+    "Ankur12321/runtime-forge": {
+      "9f667654e432": {
+        "src": "Runtime Forge: Inspect, deploy, refresh, or remove DirectX, VC++,.NET, Java, Python, Go, Rust, Git,",
+        "zh-Hans": "Runtime Forge：检查、部署、刷新或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git,",
+        "seen": "2026-11-29",
+        "zh-Hant": "Runtime Forge：檢查、部署、重新整理或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git,",
+        "ja": "Runtime Forge: DirectX、VC++、.NET、Java、Python、Go、Rust、Gitの検査、デプロイ、更新、または削除、",
+        "ko": "Runtime Forge: DirectX, VC++, .NET, Java, Python, Go, Rust, Git 검사, 배포, 새로고침 또는 제거,",
+        "hook": {
+          "en": "Tool to inspect, deploy, and manage system runtimes",
+          "ja": "各種ランタイムの確認・導入・管理を行うツール",
+          "ko": "런타임 점검, 배포 및 관리를 위한 도구"
         }
       }
     },
@@ -1845,6 +1875,21 @@
         }
       }
     },
+    "Godswill1234-ux/pursr-qa-tool": {
+      "2d6595f626f5": {
+        "src": "Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool",
+        "zh-Hans": "Pursr QA Tool：可视化 QA、浏览器自动化、无障碍审计、截图比对与 MCP 工具",
+        "seen": "2026-11-29",
+        "zh-Hant": "Pursr QA Tool：視覺化 QA、瀏覽器自動化、無障礙稽核、螢幕截圖比對與 MCP 工具",
+        "ja": "Pursr QA Tool: ビジュアルQA、ブラウザ自動化、アクセシビリティ監査、スクリーンショット差分比較、およびMCPツール",
+        "ko": "Pursr QA Tool: 비주얼 QA, 브라우저 자동화, 접근성 감사, 스크린샷 비교 및 MCP 도구",
+        "hook": {
+          "en": "Browser automation and visual QA testing tool with MCP",
+          "ja": "ブラウザ自動化と視覚的QAを行うMCPツール",
+          "ko": "브라우저 자동화 및 시각적 QA 지원 MCP 도구"
+        }
+      }
+    },
     "GravityHazeWay13/DxO-PhotoLab-10": {
       "0b34d9268225": {
         "src": "Ready-to-run Dxo Photolab 10 desktop installation build, fully activated and ready for professional photo processing.",
@@ -2735,6 +2780,23 @@
         }
       }
     },
+    "Ndarrr07/pro-llm-api-hub": {
+      "4c0e5561d789": {
+        "src": "Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+        "zh-Hans": "Pro LLM API Hub：大模型接口结构化数据集",
+        "seen": "2026-11-29",
+        "zh-Hant": "Pro LLM API Hub：大型語言模型介面結構化資料集",
+        "ja": "Pro LLM API Hub: 大規模言語モデルインターフェースの構造化データセット",
+        "ko": "Pro LLM API Hub: 대규모 언어 모델 인터페이스의 구조화된 데이터셋",
+        "hook": {
+          "en": "Structured dataset of large language model APIs",
+          "zh-Hans": "大模型接口结构化数据集",
+          "zh-Hant": "大型語言模型介面結構化資料集",
+          "ja": "大規模言語モデルAPIの構造化データセット",
+          "ko": "대규모 언어 모델 API 구조화 데이터셋"
+        }
+      }
+    },
     "NiazMorshed2007/reanimate": {
       "52b096492bb2": {
         "src": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
@@ -3286,6 +3348,23 @@
           "ko": "데스크톱에서 쓰는 MetaTrader 5 봇",
           "zh-Hans": "桌面开箱即用的 MetaTrader 5 机器人",
           "zh-Hant": "桌面隨開即用的 MetaTrader 5 機器人"
+        }
+      }
+    },
+    "Root0ne/gguf-radar": {
+      "fff8a03083bf": {
+        "src": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+        "zh-Hans": "无需运行即可检查 LLM 模型文件中的隐藏恶意软件和投毒聊天模板，并构建 GGUF 文件的干净副本。",
+        "seen": "2026-11-29",
+        "zh-Hant": "無需運行即可檢查 LLM 模型檔案中的隱藏惡意軟體和投毒聊天範本，並構建 GGUF 檔案的乾淨副本。",
+        "ja": "LLM モデルファイルを実行せずに隠れたマルウェアや毒されたチャットテンプレートを検査し、クリーンな GGUF ファイルのコピーを構築します。",
+        "ko": "LLM 모델 파일을 실행하지 않고 숨겨진 악성코드 및 오염된 채팅 템플릿을 검사하며, 깨끗한 GGUF 파일 복사본을 빌드합니다.",
+        "hook": {
+          "en": "Find hidden malware in model files without running them",
+          "zh-Hans": "不运行模型也能排查恶意代码与投毒模板",
+          "zh-Hant": "不執行模型也能排查惡意程式與投毒範本",
+          "ja": "モデルを実行せずに潜む不正コードを検査",
+          "ko": "모델을 실행하지 않고 숨은 악성코드를 검사"
         }
       }
     },
@@ -4183,6 +4262,21 @@
         }
       }
     },
+    "Viomh42/a-w-strategies-indicator": {
+      "0a1763dce888": {
+        "src": "A.W. Strategies Indicator: Rules-Based Intraday Futures Strategy with Options-Data Pipeline",
+        "zh-Hans": "A.W. Strategies Indicator: 带有期权数据流水线的基于规则的日内期货策略",
+        "seen": "2026-11-29",
+        "zh-Hant": "A.W. Strategies Indicator: 帶有選擇權資料管線的基於規則的日內期貨策略",
+        "ja": "A.W. Strategies Indicator: オプションデータパイプラインを備えたルールベースのデイトレード先物戦略",
+        "ko": "A.W. Strategies Indicator: 옵션 데이터 파이프라인을 갖춘 규칙 기반 당일 선물 전략",
+        "hook": {
+          "en": "A.W. Strategies Indicator intraday futures indicator",
+          "ja": "A.W. Strategies Indicator先物取引戦略インジケーター",
+          "ko": "A.W. Strategies Indicator 일중 선물 전략 지표"
+        }
+      }
+    },
     "VirtualEchoWorkshop/ultra-iso": {
       "21b0484e2f4d": {
         "src": "Ultra Iso 3.5, a robust disk imaging utility, offers pre-configured environment for seamless local workstation deployment in enterprise settings.",
@@ -4486,6 +4580,23 @@
         }
       }
     },
+    "abhinavsaini1/grand-tour-codebase-walkthrough": {
+      "adf425ee1ffd": {
+        "src": "Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz",
+        "zh-Hans": "Grand Tour：交互式代码库架构导览与验证测验",
+        "seen": "2026-11-29",
+        "zh-Hant": "Grand Tour：互動式程式碼庫架構導覽與驗證測驗",
+        "ja": "Grand Tour: インタラクティブなコードベースアーキテクチャのウォークスルーおよび検証クイズ",
+        "ko": "Grand Tour: 대화형 코드베이스 아키텍처 워크스루 및 검증 퀴즈",
+        "hook": {
+          "en": "Interactive codebase walkthrough and quiz",
+          "zh-Hans": "交互式代码库架构导览与测试",
+          "zh-Hant": "互動式程式庫架構導覽與測驗",
+          "ja": "対話型のコードベース解説と確認クイズ",
+          "ko": "대화형 코드베이스 아키텍처 둘러보기 및 퀴즈"
+        }
+      }
+    },
     "abj-a11y/landr-plugin-bundle": {
       "1facab40a7ef": {
         "src": "Landr Plugin Bundle: Complete Config, Opinionated and",
@@ -4535,6 +4646,21 @@
           "zh-Hant": "找鳥類貼紙太難？集齊 11,064 種鳥",
           "ja": "鳥の素材が見つからない？11,064種の鳥を網羅",
           "ko": "새 스티커가 필요할 때, 11,064종의 조류 모음"
+        }
+      }
+    },
+    "alemarrulli-svg/jet-reports-skill": {
+      "6e1fdc0d56bd": {
+        "src": "Jet Reports Skill: Describe Workbook Requirements, Generate Ready-to-Run XLSX for NAV and Business C",
+        "zh-Hans": "Jet Reports 技能：描述工作簿需求，为 NAV 和 Business C 生成立即可运行的 XLSX",
+        "seen": "2026-11-29",
+        "zh-Hant": "Jet Reports 技能：描述活頁簿需求，為 NAV 和 Business C 產生立即可執行的 XLSX",
+        "ja": "Jet Reports スキル：ワークブックの要件を記述し、NAV および Business C 向けのすぐに実行可能な XLSX を生成",
+        "ko": "Jet Reports 스킬: 통합 문서 요구 사항을 설명하고 NAV 및 Business C용 바로 실행 가능한 XLSX 생성",
+        "hook": {
+          "en": "Jet Reports Skill for NAV and Business Central workbook XLSX",
+          "ja": "NAVとBusiness Central向けJet Reportsスキル",
+          "ko": "NAV 및 Business Central용 Jet Reports 스킬"
         }
       }
     },
@@ -5025,6 +5151,24 @@
           "ja": "レイヤーワークフローによるリアルタイム3D描画",
           "ko": "레이어 워크플로 기반 실시간 3D 텍스처 페인팅",
           "zh-Hant": "即時3D紋理繪製與圖層材質工作流程"
+        }
+      }
+    },
+    "blanka-alt/-ai-thesis-writing-platform": {
+      "28c5423dbd18": {
+        "src": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
+        "zh-Hans": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
+        "seen": "2026-11-29",
+        "zh-Hant": "💥AI論文系統 / AI論文寫作平台源碼：AI論文、畢業論文、AI寫作、智慧寫作、寫作系統、論文系統源碼。Vue+SpringBoot+Django；支援OEM白標/商戶加盟。",
+        "ja": "💥AI論文システム / AI論文執筆プラットフォームソースコード：AI論文、卒業論文、AI執筆、スマートライティング、執筆システム、論文システムソースコード。Vue+SpringBoot+Django；OEMホワイトレーベル/加盟店募集に対応。",
+        "ko": "💥AI 논문 시스템 / AI 논문 작성 플랫폼 소스 코드: AI 논문, 졸업 논문, AI 글쓰기, 스마트 글쓰기, 글쓰기 시스템, 논문 시스템 소스 코드. Vue+SpringBoot+Django; OEM 화이트 라벨/가맹점 모집 지원.",
+        "en": "💥AI Thesis System / AI Thesis Writing Platform Source Code: AI thesis, graduation thesis, AI writing, intelligent writing, writing system, thesis system source code. Vue+SpringBoot+Django; supports OEM white-label / merchant franchising.",
+        "hook": {
+          "en": "AI thesis writing platform source code",
+          "zh-Hans": "AI论文系统与智能写作平台源码",
+          "zh-Hant": "AI論文系統與智慧寫作平台原始碼",
+          "ja": "AI論文作成プラットフォームのソースコード",
+          "ko": "AI 논문 작성 플랫폼 소스 코드"
         }
       }
     },
@@ -6127,6 +6271,23 @@
         }
       }
     },
+    "fzakaria/tabc": {
+      "e5a0294882f4": {
+        "src": "An OCI runtime that runs each container in a browser tab.",
+        "zh-Hans": "一个在浏览器标签页中运行每个容器的 OCI 运行时。",
+        "seen": "2026-11-29",
+        "zh-Hant": "一個在瀏覽器分頁中執行每個容器的 OCI 執行環境。",
+        "ja": "各コンテナをブラウザタブで実行する OCI ランタイム。",
+        "ko": "각 컨테이너를 브라우저 탭에서 실행하는 OCI 런타임.",
+        "hook": {
+          "en": "Run each of your containers inside a browser tab",
+          "zh-Hans": "把每个容器直接放进浏览器标签页里运行",
+          "zh-Hant": "把每個容器直接放進瀏覽器分頁裡運行",
+          "ja": "コンテナをブラウザのタブ内で動かす",
+          "ko": "컨테이너를 브라우저 탭 안에서 바로 실행하기"
+        }
+      }
+    },
     "gary23w/f-ck_data_brokers": {
       "a0732b2ea414": {
         "src": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
@@ -6542,6 +6703,20 @@
         }
       }
     },
+    "i40396379-dotcom/whalefeed-utility": {
+      "6d329f85225b": {
+        "src": "Whalefeed Utility: Cross-Platform Desktop Toolkit for Streamlined Workflow Automation",
+        "zh-Hans": "Whalefeed Utility: 用于简化工作流自动化的跨平台桌面工具包",
+        "seen": "2026-11-29",
+        "zh-Hant": "Whalefeed Utility: 用於簡化工作流程自動化的跨平台桌面工具包",
+        "ja": "Whalefeed Utility: 合理化されたワークフロー自動化のためのクロスプラットフォームデスクトップツールキット",
+        "ko": "Whalefeed Utility: 간소화된 워크플로 자동화를 위한 크로스 플랫폼 데스크톱 툴킷",
+        "hook": {
+          "en": "Whalefeed Utility cross-platform desktop automation toolkit",
+          "ko": "Whalefeed Utility 데스크톱 워크플로 자동화 툴킷"
+        }
+      }
+    },
     "iftikharcoder2023/alacritty-alrira": {
       "c997c628d927": {
         "src": "GPU-accelerated terminal emulator configuration layer for Alacritty, managing settings and profiles.",
@@ -6588,6 +6763,21 @@
           "ko": "계획과 코드 검토에서 메모를 달고 장애물 해결"
         },
         "seen": "2026-11-20"
+      }
+    },
+    "jaankdd6-rgb/bunny-hopping-mod": {
+      "0081cd779a42": {
+        "src": "Bunny Hopping Mod: Shared Physics for Every Hopper",
+        "zh-Hans": "Bunny Hopping Mod: 适用于每位跳跃者的共享物理机制",
+        "seen": "2026-11-29",
+        "zh-Hant": "Bunny Hopping Mod: 適用於每位跳躍者的共享物理機制",
+        "ja": "Bunny Hopping Mod: すべてのホッパーのための共有物理演算",
+        "ko": "Bunny Hopping Mod: 모든 호퍼를 위한 공유 물리 효과",
+        "hook": {
+          "en": "Bunny Hopping Mod shared physics modification",
+          "ja": "Bunny Hopping Mod挙動変更モッド",
+          "ko": "Bunny Hopping Mod 점프 물리 변경 모드"
+        }
       }
     },
     "jacke-pp/ai-wallet-binance": {
@@ -6973,6 +7163,32 @@
           "zh-Hant": "為 Claude Code 打造 3D 辦公空間",
           "ja": "Claude Code用の3Dオフィス空間",
           "ko": "Claude Code를 위한 3D 오피스 공간"
+        }
+      }
+    },
+    "kido-sh/kido": {
+      "e931d4bc273f": {
+        "src": "Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux",
+        "hook": {
+          "en": "Fast lightweight micro-VMs on Apple Silicon and Linux",
+          "ja": "AppleシリコンとLinuxで動く軽量な仮想マシン",
+          "ko": "Apple Silicon과 Linux에서 빠르게 띄우는 가벼운 가상머신"
+        },
+        "seen": "2026-11-29"
+      }
+    },
+    "kimriverogacu15-png/cmangos-helm-charts": {
+      "8ae048f745a8": {
+        "src": "Helm Charts: Deploy WoW Classic, TBC and WotLK Realms",
+        "zh-Hans": "Helm Charts: 部署 WoW Classic、TBC 和 WotLK 服务器",
+        "seen": "2026-11-29",
+        "zh-Hant": "Helm Charts: 部署 WoW Classic、TBC 和 WotLK 伺服器",
+        "ja": "Helm Charts: WoW Classic、TBC、および WotLK レルムのデプロイ",
+        "ko": "Helm Charts: WoW Classic, TBC 및 WotLK 영역 배포",
+        "hook": {
+          "en": "Helm Charts to deploy WoW Classic, TBC and WotLK realms",
+          "ja": "WoW Classic、TBC、WotLK配信用Helm Charts",
+          "ko": "WoW Classic, TBC, WotLK 배포용 Helm Charts"
         }
       }
     },
@@ -7393,6 +7609,21 @@
         }
       }
     },
+    "matheusmongarde/central": {
+      "80c5d4fa844e": {
+        "src": "Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API p…",
+        "zh-Hans": "由 AI 代理团队运营您的企业：社交媒体、销售、策略和运营。7 位主管、38 项葡萄牙语技能、Buffer、Google Maps 和 API p…",
+        "seen": "2026-11-29",
+        "zh-Hant": "由 AI 代理團隊營運您的企業：社群媒體、銷售、策略和營運。7 位主管、38 項葡萄牙語技能、Buffer、Google Maps 和 API p…",
+        "ja": "AI エージェントのチームが運営するあなたの企業：ソーシャルメディア、営業、戦略、業務。7人のリーダー、ポルトガル語の38のスキル、Buffer、Google Maps、API p…",
+        "ko": "AI 에이전트 팀이 운영하는 귀하의 회사: 소셜 미디어, 영업, 전략 및 운영. 7명의 리더, 포르투갈어로 된 38개의 스킬, Buffer, Google Maps 및 API p…",
+        "hook": {
+          "en": "Run company sales and ops with a team of AI agents",
+          "ja": "AIエージェントのチームに会社の販売や業務を任せる",
+          "ko": "AI 에이전트 팀에 회사의 영업과 운영을 맡기기"
+        }
+      }
+    },
     "matheusmongarde/garimpo": {
       "3948e88e26d7": {
         "src": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado P…",
@@ -7583,6 +7814,20 @@
           "zh-Hant": "教 AI 寫出地道的 Rust",
           "ja": "AI に慣用的な Rust を書かせる",
           "ko": "AI에게 관용적인 Rust를 가르친다"
+        }
+      }
+    },
+    "mouhaa221/supoclip-gateway-whisper": {
+      "b56c954f21c8": {
+        "src": "Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine",
+        "zh-Hans": "Supoclip Gateway Whisper: 桌面网关和 Whisper 转录引擎",
+        "seen": "2026-11-29",
+        "zh-Hant": "Supoclip Gateway Whisper: 桌面閘道與 Whisper 轉錄引擎",
+        "ja": "Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン",
+        "ko": "Supoclip Gateway Whisper: 데스크톱 게이트웨이 및 Whisper 전사 엔진",
+        "hook": {
+          "en": "Supoclip Gateway Whisper desktop gateway and Whisper engine",
+          "ko": "Supoclip Gateway Whisper 데스크톱 게이트웨이 및 Whisper 엔진"
         }
       }
     },
@@ -8420,6 +8665,23 @@
         }
       }
     },
+    "rmskevin70-ship-it/dma-spoofer": {
+      "953dad8204c4": {
+        "src": "Rust DMA Spoofer: Level Game Enhancement",
+        "zh-Hans": "Rust DMA Spoofer: 级别游戏增强",
+        "seen": "2026-11-29",
+        "zh-Hant": "Rust DMA Spoofer: 等級遊戲增強",
+        "ja": "Rust DMA Spoofer: レベルゲーム強化",
+        "ko": "Rust DMA Spoofer: 레벨 게임 향상",
+        "hook": {
+          "en": "Rust DMA Spoofer game enhancement tool",
+          "zh-Hans": "Rust DMA Spoofer游戏修改工具",
+          "zh-Hant": "Rust DMA Spoofer遊戲修改工具",
+          "ja": "Rust DMA Spooferゲーム改変ツール",
+          "ko": "Rust DMA Spoofer 게임 변조 도구"
+        }
+      }
+    },
     "rohit3a/t3-clawd": {
       "d45e1a82919c": {
         "src": "A Claude-inspired theme for T3 Code. One file, no fork.",
@@ -8475,6 +8737,21 @@
           "zh-Hant": "像素級復刻任意網站，再改成自己的",
           "ja": "好きなサイトをピクセル単位で再現して改造する",
           "ko": "원하는 웹사이트를 픽셀 단위로 똑같이 복제하고 수정"
+        }
+      }
+    },
+    "runeBl4z3/seedance-2-5-api-sdk": {
+      "4e839d5ece34": {
+        "src": "Python SDK for Seedance and Flash: text/image-to-video, references, edit, extend, native 4K",
+        "zh-Hans": "适用于 Seedance 和 Flash 的 Python SDK：文/图生视频、参考、编辑、扩展、原生 4K",
+        "seen": "2026-11-29",
+        "zh-Hant": "適用於 Seedance 與 Flash 的 Python SDK：文/圖生影片、參考、編輯、延伸、原生 4K",
+        "ja": "SeedanceおよびFlash用Python SDK：テキスト/画像から動画生成、リファレンス、編集、延長、ネイティブ4K",
+        "ko": "Seedance 및 Flash용 Python SDK: 텍스트/이미지-비디오 변환, 참조, 편집, 확장, 네이티브 4K",
+        "hook": {
+          "en": "Python SDK for Seedance and Flash video generation",
+          "ja": "SeedanceとFlash対応のPython SDK",
+          "ko": "Seedance 및 Flash용 Python SDK"
         }
       }
     },
@@ -8830,6 +9107,23 @@
         }
       }
     },
+    "sol1560/Captae": {
+      "dacee07dc01b": {
+        "src": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "zh-Hans": "适用于 macOS、Windows 和 Linux 的本地媒体下载器和媒体库，配有浏览器扩展和用于 AI 助手的 MCP 服务器",
+        "seen": "2026-11-29",
+        "zh-Hant": "適用於 macOS、Windows 與 Linux 的本機媒體下載器和媒體庫，配有瀏覽器擴充功能以及用於 AI 助手的 MCP 伺服器",
+        "ja": "macOS、Windows、Linux向けのローカルメディアダウンローダーおよびライブラリ。ブラウザ拡張機能とAIアシスタント用MCPサーバーを搭載",
+        "ko": "브라우저 확장 프로그램과 AI 어시스턴트용 MCP 서버를 갖춘 macOS, Windows 및 Linux용 로컬 미디어 다운로더 겸 라이브러리",
+        "hook": {
+          "en": "Download and organize media locally for your AI",
+          "zh-Hans": "把媒体下载到本地管理，随时连上 AI",
+          "zh-Hant": "把媒體下載到本機管理，隨時連上 AI",
+          "ja": "メディアをローカルで管理しAIと連携",
+          "ko": "미디어를 로컬에 저장하고 AI로 연결"
+        }
+      }
+    },
     "solderdatabraid29/aegis-vaultgrid": {
       "27d15dbb20e2": {
         "src": "Aegis VaultGrid: pairs a CS2 inventory vault with a fee-aware order planner. Local JSON state, no account needed to browse.",
@@ -8928,6 +9222,22 @@
           "en": "Discord Quest Completer 2026 setup, listed as activated",
           "ja": "全機能有効化済みとされる 2026 導入版",
           "ko": "모든 기능이 활성화된 2026 단독 설치본"
+        }
+      }
+    },
+    "starxz-commit/easywinget-web-gui": {
+      "165e2a8f5d57": {
+        "src": "EasyWinget Web GUI: Streamlined Software Management for Windows Package Manager",
+        "zh-Hans": "EasyWinget Web GUI：Windows Package Manager 的精简软件管理",
+        "seen": "2026-11-29",
+        "zh-Hant": "EasyWinget Web GUI：Windows Package Manager 的精簡軟體管理",
+        "ja": "EasyWinget Web GUI: Windows Package Manager 向けの合理化されたソフトウェア管理",
+        "ko": "EasyWinget Web GUI: Windows Package Manager를 위한 간소화된 소프트웨어 관리",
+        "hook": {
+          "en": "EasyWinget Web GUI Windows Package Manager tool",
+          "zh-Hans": "EasyWinget Web GUI Windows包管理工具",
+          "ja": "EasyWinget Web GUI Windowsパッケージ管理ツール",
+          "ko": "EasyWinget Web GUI Windows 패키지 관리 도구"
         }
       }
     },
@@ -9220,6 +9530,23 @@
         }
       }
     },
+    "titisseptian-SS/omniroute-explorer": {
+      "7025c6649aca": {
+        "src": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+        "zh-Hans": "OmniRoute Explorer：轻量级开放获取路由工具",
+        "seen": "2026-11-29",
+        "zh-Hant": "OmniRoute Explorer：輕量級開放存取路由工具",
+        "ja": "OmniRoute Explorer: 軽量でオープンアクセスのルーティングツール",
+        "ko": "OmniRoute Explorer: 경량 오픈 액세스 라우팅 도구",
+        "hook": {
+          "en": "Lightweight and open-access routing tool",
+          "zh-Hans": "轻量级开放式路由工具",
+          "zh-Hant": "輕量級開放式路由工具",
+          "ja": "軽量でオープンアクセスのルーティングツール",
+          "ko": "가벼운 오픈 액세스 라우팅 도구"
+        }
+      }
+    },
     "twilightstonerestore/Glary-Utilities-Pro": {
       "266bcb6f2e83": {
         "src": "Glary Utilities Pro 2026: Full working installer with all tools activated, ready for immediate use on your desktop.",
@@ -9387,6 +9714,17 @@
         }
       }
     },
+    "wangbingnan136/agy-max": {
+      "fe8741b81100": {
+        "src": "Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri…",
+        "hook": {
+          "en": "Accelerate your Antigravity 2.0 workflow in one place",
+          "ja": "Antigravity 2.0のワークフローを一括加速",
+          "ko": "Antigravity 2.0 워크플로를 한곳에서 가속"
+        },
+        "seen": "2026-11-29"
+      }
+    },
     "wanghao-SunSky/cs329z-chinese": {
       "74e5fab684ab": {
         "src": "斯坦福 Stanford CS329Z Engineering AI Agents 中文教程：面向 Python 开发者的 AI 智能体课程，19 讲与 4 项实践，涵盖 LLM、RAG、工具调用、记忆、多智能体、评测与安全。完整 Markdown、在线与离线 HTML。Chinese course notes.",
@@ -9509,6 +9847,23 @@
           "zh-Hant": "按即時菜單和營養搭麥當勞套餐",
           "ja": "マクドナルドの最新メニューと栄養で賢くセット選び",
           "ko": "맥도날드 실시간 메뉴·영양으로 조합 추천"
+        }
+      }
+    },
+    "yes999zc/home-mate": {
+      "de3e9fa6e90b": {
+        "src": "Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain &amp; LAN auto-dis…",
+        "zh-Hans": "自托管 AI 家庭伴侣核心 (Rust + Vue 3)：自适应完整版/--slim 构建、流式语音、多房间网格、直接 Hermes Master Brain &amp; LAN 自动发…",
+        "seen": "2026-11-29",
+        "zh-Hant": "自行架設 AI 家庭伴侶核心 (Rust + Vue 3)：自適應完整版/--slim 建置、串流語音、多房間網格、直接 Hermes Master Brain &amp; LAN 自動發…",
+        "ja": "セルフホスト型 AI ホームコンパニオンコア (Rust + Vue 3)：適応型フル/--slim ビルド、ストリーミング音声、マルチルームメッシュ、直接 Hermes Master Brain &amp; LAN 自動検…",
+        "ko": "셀프 호스팅 AI 홈 컴패니언 코어 (Rust + Vue 3): 적응형 전체/--slim 빌드, 스트리밍 음성, 다중 방 메시, 직접 Hermes Master Brain &amp; LAN 자동 발…",
+        "hook": {
+          "en": "Set up a self-hosted AI companion with streaming voice",
+          "zh-Hans": "自托管的 AI 家庭伴侣，支持流式语音",
+          "zh-Hant": "自行架設的 AI 家庭伴侶，支援串流語音",
+          "ja": "ストリーミング音声に対応したセルフホスト型AI",
+          "ko": "스트리밍 음성을 지원하는 셀프 호스팅 AI 홈 동반자"
         }
       }
     },

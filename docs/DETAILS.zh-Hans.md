@@ -121,7 +121,7 @@
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 用纯汇编直接运行和训练大模型 | 基于 100% 纯 x86-64 NASM 汇编的 Qwen3-0.6B 推理 (12 KB)、裸机可引导 OS (22 KB)，以及带有实时盲文 TUI 的从零开始 Mini-GPT 训练器 (32 KB)… |
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 自动帮向数据贩子发删除请求，保护隐私 | fck_data_brokers.py 是一个免费的开源 Python 脚本，代表你向数据经纪商发送退出和删除请求。 |
 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 写好的提示词，直接变成可用正式代码 | 100x 是由前 Cursor 工程师制作的技能，可将提示词转化为经过形式化验证、可用于生产环境的代码 |
-| [sol1560/Captae](https://github.com/sol1560/Captae) |  | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants |
+| [sol1560/Captae](https://github.com/sol1560/Captae) | 把媒体下载到本地管理，随时连上 AI | 适用于 macOS、Windows 和 Linux 的本地媒体下载器和媒体库，配有浏览器扩展和用于 AI 助手的 MCP 服务器 |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 像工程图纸一样画出交互式3D说明页 | Inkworks：一个用于生成类似工程图纸风格的交互式 3D 原理展示页面的智能体技能。 |
 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 在桌面养一只随时互动的小萌猫 | KuroCat — 免费开源原生桌面猫咪宠物 &amp; OBS 叠加层（Bongo Cat 替代品，Swift/C++，802 KB）｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 /… |
 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 赶在别人发现前，快速找出系统漏洞 | 在别人之前找出漏洞。一款快速且 100% Rust 编写的漏洞扫描器：支持 XSS、SQL 注入、泄露的密钥、依赖 CVE 以及 AI 智能体配置。 |
@@ -133,34 +133,34 @@
 | [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | 让 Claude Code 自动完成渗透测试 | 面向 Claude Code 的自主渗透测试平台。65 个 MCP 工具、双图架构、多实例协同、Web UI、录制代理与证据… |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 让 AI 智能体掌握靠证据推进研究的技能 | 用于证据驱动型研究、实验和有界优化的便携式智能体技能 |
 | [blotato/contentskills](https://github.com/blotato/contentskills) | 让AI智能体包办做视频写脚本 | 适用于 AI 智能体的 Content Skills：创建视频、编辑视频、完整视频编辑器、编写脚本、100+ 主题 &amp; 特效、发布到社交媒体，以及创建私信自动… |
-| [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) |  | Python SDK for Seedance and Flash: text/image-to-video, references, edit, extend, native 4K |
-| [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) |  | Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces |
-| [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) |  | OmniRoute Explorer: Lightweight, Open-Access Routing Tool |
-| [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) |  | Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz |
+| [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) |  | 适用于 Seedance 和 Flash 的 Python SDK：文/图生视频、参考、编辑、扩展、原生 4K |
+| [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大模型接口结构化数据集 | Pro LLM API Hub：大模型接口结构化数据集 |
+| [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 轻量级开放式路由工具 | OmniRoute Explorer：轻量级开放获取路由工具 |
+| [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 交互式代码库架构导览与测试 | Grand Tour：交互式代码库架构导览与验证测验 |
 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) |  | Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… |
-| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) |  | Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool |
-| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) |  | Runtime Forge: Inspect, deploy, refresh, or remove DirectX, VC++,.NET, Java, Python, Go, Rust, Git, |
-| [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) |  | EasyWinget Web GUI: Streamlined Software Management for Windows Package Manager |
-| [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) |  | Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files. |
+| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) |  | Pursr QA Tool：可视化 QA、浏览器自动化、无障碍审计、截图比对与 MCP 工具 |
+| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) |  | Runtime Forge：检查、部署、刷新或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |
+| [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | EasyWinget Web GUI Windows包管理工具 | EasyWinget Web GUI：Windows Package Manager 的精简软件管理 |
+| [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 不运行模型也能排查恶意代码与投毒模板 | 无需运行即可检查 LLM 模型文件中的隐藏恶意软件和投毒聊天模板，并构建 GGUF 文件的干净副本。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 排查代码安全，精准检测密钥与污点 | 高精度 Semgrep 安全规则——适用于 Python、JavaScript、Java、PHP 的 146 条污点追踪和机密检测规则，覆盖 75 个提供商。由 Robusta Studi… |
 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | 一条命令搞定全套开源应用安全审计 | 智能体式 ASPM，开源 Snyk 替代品。一条命令完成全面安全审计 |
 | [Venky7514/Stalker-Search](https://github.com/Venky7514/Stalker-Search) | 本地扫描并清理网上泄露的个人隐私 | 本地 OSINT 隐私扫描器，用于在跟踪者发现之前，查找并清除你在网上暴露的个人数据、文档和联系方式泄露。 |
-| [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) |  | Rust DMA Spoofer: Level Game Enhancement |
+| [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) | Rust DMA Spoofer游戏修改工具 | Rust DMA Spoofer: 级别游戏增强 |
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 动手拨弄仿真，轻松搞懂电子电路 | 交互式电子电路学堂：用可以动手拨弄的仿真学电路 |
-| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) |  | Remotely connect Muse to multiple Windows, Linux, and macOS devices from anywhere: target any computer by name to search, read, and write authorized files, and… |
-| [matheusmongarde/central](https://github.com/matheusmongarde/central) |  | Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API p… |
+| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 远程在多台电脑上搜索和读写受信任文件 | 从任何地方将 Muse 远程连接到多个 Windows、Linux 和 macOS 设备：按名称指定任意计算机以搜索、读取和写入授权文件，以及… |
+| [matheusmongarde/central](https://github.com/matheusmongarde/central) |  | 由 AI 代理团队运营您的企业：社交媒体、销售、策略和运营。7 位主管、38 项葡萄牙语技能、Buffer、Google Maps 和 API p… |
 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 开源彻底清理软件残留，支持随时恢复 | 开源 Windows 卸载器：清除程序及其残留、显示发现每个残留的原因，并可恢复其删除的任何内容。Rust + Tauri。 |
-| [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) |  | Bunny Hopping Mod: Shared Physics for Every Hopper |
-| [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) |  | A.W. Strategies Indicator: Rules-Based Intraday Futures Strategy with Options-Data Pipeline |
-| [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) |  | 💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 |
+| [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) |  | Bunny Hopping Mod: 适用于每位跳跃者的共享物理机制 |
+| [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) |  | A.W. Strategies Indicator: 带有期权数据流水线的基于规则的日内期货策略 |
+| [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI论文系统与智能写作平台源码 | 💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 用于滚动动效网页的 Claude 技能 | 用于随滚动而动态变化的网站的免费 Claude 技能：滚动影片、分层视差、自绘制路径。基于 Scrolltide 构建的真实源代码构建 a… |
-| [fzakaria/tabc](https://github.com/fzakaria/tabc) |  | An OCI runtime that runs each container in a browser tab. |
+| [fzakaria/tabc](https://github.com/fzakaria/tabc) | 把每个容器直接放进浏览器标签页里运行 | 一个在浏览器标签页中运行每个容器的 OCI 运行时。 |
 | [kido-sh/kido](https://github.com/kido-sh/kido) |  | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
-| [yes999zc/home-mate](https://github.com/yes999zc/home-mate) |  | Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain &amp; LAN auto-dis… |
-| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) |  | Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine |
-| [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) |  | Jet Reports Skill: Describe Workbook Requirements, Generate Ready-to-Run XLSX for NAV and Business C |
-| [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) |  | Helm Charts: Deploy WoW Classic, TBC and WotLK Realms |
+| [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | 自托管的 AI 家庭伴侣，支持流式语音 | 自托管 AI 家庭伴侣核心 (Rust + Vue 3)：自适应完整版/--slim 构建、流式语音、多房间网格、直接 Hermes Master Brain &amp; LAN 自动发… |
+| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) |  | Supoclip Gateway Whisper: 桌面网关和 Whisper 转录引擎 |
+| [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) |  | Jet Reports 技能：描述工作簿需求，为 NAV 和 Business C 生成立即可运行的 XLSX |
+| [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) |  | Helm Charts: 部署 WoW Classic、TBC 和 WotLK 服务器 |
 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 亲手体验交互 UI 与动效设计的画廊 | 交互式 UI 与动效的实操画廊 |
 | [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套图标，按你的设计风格画整套 | 绘制与你的设计系统相匹配的原创图标库的智能体技能（React、Vue、Svelte、React Native、SVG）。 |
 | [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | 在画布上画好界面直接变成前端代码 | 适用于 Claude Code、Codex 和 Cursor 的免费前端设计技能：在 UX Pilot 画布上设计您的 UI，然后在代码中构建它 |
-| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) |  | Whalefeed Utility: Cross-Platform Desktop Toolkit for Streamlined Workflow Automation |
+| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) |  | Whalefeed Utility: 用于简化工作流自动化的跨平台桌面工具包 |

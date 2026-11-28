@@ -70,7 +70,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 | 2 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>純粋なアセンブリでLLMを直接動かして学習 | 2026-11-25<br><sub>3.4 日</sub> | 2,626 | 784.0 |
 | 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>データ業者への個人情報削除申請を自動で代行 | 2026-11-26<br><sub>1.9 日</sub> | 1,144 | 597.0 |
 | 4 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>プロンプトを検証済みの本番向けコードに変換するスキル | 2026-11-23<br><sub>5.2 日</sub> | 1,544 | 297.0 |
-| 5 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants | 2026-11-26<br><sub>1.9 日</sub> | 430 | 222.4 |
+| 5 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>メディアをローカルで管理しAIと連携 | 2026-11-26<br><sub>1.9 日</sub> | 430 | 222.4 |
 | 6 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>設計図のように動く3D解説ページを描くスキル | 2026-11-25<br><sub>3.3 日</sub> | 557 | 170.4 |
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>画面上に常駐するデスクトップペット猫 | 2026-11-23<br><sub>5.6 日</sub> | 809 | 144.1 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>誰かに突かれる前に、脆弱性をすばやく見つける | 2026-11-22<br><sub>6.0 日</sub> | 847 | 142.0 |
@@ -272,10 +272,10 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… | 2026-11-24<br><sub>4.0 日</sub> | 159 | 39.5 |
-| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool | 2026-11-26<br><sub>1.7 日</sub> | 212 | 126.1 |
-| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>Runtime Forge: Inspect, deploy, refresh, or remove DirectX, VC++,.NET, Java, Python, Go, Rust, Git, | 2026-11-26<br><sub>1.7 日</sub> | 210 | 125.5 |
-| 4 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui)<br>EasyWinget Web GUI: Streamlined Software Management for Windows Package Manager | 2026-11-26<br><sub>1.8 日</sub> | 212 | 119.9 |
+| 1 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity 2.0のワークフローを一括加速 | 2026-11-24<br><sub>4.0 日</sub> | 159 | 39.5 |
+| 2 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>ブラウザ自動化と視覚的QAを行うMCPツール | 2026-11-26<br><sub>1.7 日</sub> | 212 | 126.1 |
+| 3 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>各種ランタイムの確認・導入・管理を行うツール | 2026-11-26<br><sub>1.7 日</sub> | 210 | 125.5 |
+| 4 | [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui)<br>EasyWinget Web GUI Windowsパッケージ管理ツール | 2026-11-26<br><sub>1.8 日</sub> | 212 | 119.9 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -434,11 +434,11 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)<br>Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files. | 2026-11-27<br><sub>1.0 日</sub> | 107 | 107.0 |
+| 1 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar)<br>モデルを実行せずに潜む不正コードを検査 | 2026-11-27<br><sub>1.0 日</sub> | 107 | 107.0 |
 | 2 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec)<br>Semgrepでコード内の資安リスクや機密漏洩を検知 | 2026-11-25<br><sub>3.2 日</sub> | 169 | 52.9 |
 | 3 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend)<br>コマンド一発でアプリのオープンソースセキュリティ監査 | 2026-11-23<br><sub>5.0 日</sub> | 139 | 27.7 |
 | 4 | [Venky7514/Stalker-Search](https://github.com/Venky7514/Stalker-Search)<br>流出した個人プライバシーをローカルで削除 | 2026-11-22<br><sub>6.4 日</sub> | 112 | 17.6 |
-| 5 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer)<br>Rust DMA Spoofer: Level Game Enhancement | 2026-11-26<br><sub>1.8 日</sub> | 210 | 117.6 |
+| 5 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer)<br>Rust DMA Spooferゲーム改変ツール | 2026-11-26<br><sub>1.8 日</sub> | 210 | 117.6 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -600,13 +600,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>いじって学べるシミュレーション電子回路 | 2026-11-24<br><sub>4.5 日</sub> | 605 | 136.0 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to multiple Windows, Linux, and macOS devices from anywhere: target any computer by name to search, read, and write authorized files, and… | 2026-11-24<br><sub>4.5 日</sub> | 269 | 60.0 |
-| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API p… | 2026-11-25<br><sub>2.7 日</sub> | 102 | 38.1 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>離れた場所からPCのファイルを探して読み書き | 2026-11-24<br><sub>4.5 日</sub> | 269 | 60.0 |
+| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>AIエージェントのチームに会社の販売や業務を任せる | 2026-11-25<br><sub>2.7 日</sub> | 102 | 38.1 |
 | 4 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)<br>削除残しも消せて復元できるオープンソースツール | 2026-11-23<br><sub>5.6 日</sub> | 174 | 31.2 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>4.8 日</sub> | 128 | 26.9 |
-| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod: Shared Physics for Every Hopper | 2026-11-26<br><sub>1.8 日</sub> | 211 | 117.2 |
-| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>A.W. Strategies Indicator: Rules-Based Intraday Futures Strategy with Options-Data Pipeline | 2026-11-26<br><sub>1.8 日</sub> | 211 | 115.0 |
-| 8 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform)<br>💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 | 2026-11-25<br><sub>3.1 日</sub> | 111 | 35.9 |
+| 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod挙動変更モッド | 2026-11-26<br><sub>1.8 日</sub> | 211 | 117.2 |
+| 7 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator)<br>A.W. Strategies Indicator先物取引戦略インジケーター | 2026-11-26<br><sub>1.8 日</sub> | 211 | 115.0 |
+| 8 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform)<br>AI論文作成プラットフォームのソースコード | 2026-11-25<br><sub>3.1 日</sub> | 111 | 35.9 |
 | 9 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)<br>スクロール演出Web向けClaudeスキル | 2026-11-23<br><sub>5.0 日</sub> | 120 | 23.9 |
 
 <details>
@@ -776,12 +776,12 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>An OCI runtime that runs each container in a browser tab. | 2026-11-25<br><sub>2.7 日</sub> | 235 | 87.0 |
-| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux | 2026-11-23<br><sub>5.5 日</sub> | 195 | 35.7 |
-| 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain &amp; LAN auto-dis… | 2026-11-22<br><sub>6.2 日</sub> | 111 | 18.0 |
-| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine | 2026-11-27<br><sub>1.7 日</sub> | 211 | 127.0 |
-| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>Jet Reports Skill: Describe Workbook Requirements, Generate Ready-to-Run XLSX for NAV and Business C | 2026-11-26<br><sub>1.7 日</sub> | 214 | 122.8 |
-| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>Helm Charts: Deploy WoW Classic, TBC and WotLK Realms | 2026-11-26<br><sub>1.8 日</sub> | 213 | 118.7 |
+| 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>コンテナをブラウザのタブ内で動かす | 2026-11-25<br><sub>2.7 日</sub> | 235 | 87.0 |
+| 2 | [kido-sh/kido](https://github.com/kido-sh/kido)<br>AppleシリコンとLinuxで動く軽量な仮想マシン | 2026-11-23<br><sub>5.5 日</sub> | 195 | 35.7 |
+| 3 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate)<br>ストリーミング音声に対応したセルフホスト型AI | 2026-11-22<br><sub>6.2 日</sub> | 111 | 18.0 |
+| 4 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン | 2026-11-27<br><sub>1.7 日</sub> | 211 | 127.0 |
+| 5 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>NAVとBusiness Central向けJet Reportsスキル | 2026-11-26<br><sub>1.7 日</sub> | 214 | 122.8 |
+| 6 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>WoW Classic、TBC、WotLK配信用Helm Charts | 2026-11-26<br><sub>1.8 日</sub> | 213 | 118.7 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -1103,7 +1103,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility: Cross-Platform Desktop Toolkit for Streamlined Workflow Automation | 2026-11-27<br><sub>1.6 日</sub> | 210 | 129.7 |
+| 1 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility)<br>Whalefeed Utility: 合理化されたワークフロー自動化のためのクロスプラットフォームデスクトップツールキット | 2026-11-27<br><sub>1.6 日</sub> | 210 | 129.7 |
 
 <details>
 <summary>このランキングのスター推移</summary>
