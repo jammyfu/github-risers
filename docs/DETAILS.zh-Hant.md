@@ -119,57 +119,48 @@
 |---|---|---|
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 讓程式碼代理直接幫你做遊戲 | 超級遊戲代理 —— 面向 AI 代理的 Unity &amp; Unreal，擁有 100+ 款可二創的熱門遊戲。將 20+ 個編程代理 (Claude Code, Codex, DeepSeek, etc.) 轉變為… |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 在裸機上用純組合語言跑模型推理 | 基於 100% 純 x86-64 NASM 組合語言的 Qwen3-0.6B 推論 (12 KB)、裸機可開機 OS (22 KB)，以及帶有即時點字 TUI 的從零開始 Mini-GPT 訓練器 (32 KB)… |
-| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 程式太慢？讓代理只重寫最慢的5% | 不要用 Rust 重寫。重寫慢的 5%：分析 Python、Node 或 Ruby 應用程式的效能，用你的編程代理移植熱點函式，證明它們的行為相… |
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 受夠個資被倒賣，自動幫你寄信刪除 | fck_data_brokers.py 是一個免費的開源 Python 指令碼，代表你向資料經紀商傳送選擇退出和刪除請求。 |
-| [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | 寫程式時，讓開源桌面貓咪在螢幕上陪你 | KuroCat — 免費開源 3D/2D 桌面打字貓 &amp; AI 程式設計伴侶（Bongo Cat 替代品 · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/… |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 寫好的提示詞，直接變成可用正式程式碼 | 100x 是由前 Cursor 工程師製作的技能，可將提示詞轉換為經過形式化驗證、可用於生產環境的程式碼 |
+| [sol1560/Captae](https://github.com/sol1560/Captae) |  | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 像工程圖紙一樣畫出互動式3D說明頁 | Inkworks：一個用於生成類似工程圖紙風格的互動式 3D 原理展示頁面的代理技能。 |
+| [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 在桌面養一隻隨時互動的小萌貓 | KuroCat — 免費開源原生桌面貓咪寵物 &amp; OBS 疊加層（Bongo Cat 替代品，Swift/C++，802 KB）｜開源免費原生桌面萌貓（全平台 macOS·Win·Linux·UOS / 2.5D轉頭捕獵 /… |
 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 趕在別人發現前，快速找出系統漏洞 | 在別人之前找出漏洞。一款快速且 100% Rust 編寫的漏洞掃描器：支援 XSS、SQL 注入、外洩的密鑰、依賴項 CVE 以及 AI 代理設定。 |
 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | 把任何遊戲逆向移植並保證每幀手感一致 | 逆向工程任何遊戲，在任何引擎中重建它（web、Rust、Godot），並逐幀證明重建版本具有相同的玩法。在公開的 GAME.md… 中提供行為規範 |
-| [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 在桌面養一隻隨時互動的小萌貓 | KuroCat — 免費開源原生桌面貓咪寵物 &amp; OBS 疊加層（Bongo Cat 替代品，Swift/C++，802 KB）｜開源免費原生桌面萌貓（全平台 macOS·Win·Linux·UOS / 2.5D轉頭捕獵 /… |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 寫好的提示詞，直接變成可用正式程式碼 | 100x 是由前 Cursor 工程師製作的技能，可將提示詞轉換為經過形式化驗證、可用於生產環境的程式碼 |
-| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套圖示，按你的設計風格畫整套 | 繪製與你的設計系統相符合的自創圖示庫的代理技能（React、Vue、Svelte、React Native、SVG）。 |
 | [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) | 在 Linux 上為 AI 代理運行 iOS 模擬器 | 適用於 Linux 上 AI 代理的 iOS 模擬器。x86Sim 的代理層。 |
-| [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) | 在桌面運行開源的本機AI代理團隊 | 適用於桌面的開源、本機優先 AI 代理團隊：多代理群聊、電腦使用、瀏覽器、MCP、例程與審批。macOS、Windows、Linux + A… |
-| [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | 在畫布上畫好介面直接變成前端程式碼 | 適用於 Claude Code、Codex 和 Cursor 的免費前端設計技能：在 UX Pilot 畫布上設計您的 UI，然後在程式碼中構建它 |
 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 刪掉多餘程式碼，測試通過才保留 | 程式碼更少，測試照樣通過：刪除任何程式碼庫中的無用程式碼、檔案、依賴項與資源，且僅在自身測試依然通過時保留每次刪減。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 找不到客戶？開源從地圖搜店到談單收款 | 從 Google Maps 到 Pix 的開源客戶開拓：在 Maps 上尋找商家，為每家生成帶名稱的預覽網站，在 WhatsApp 上溝通並透過 Pix、Mercado P… 收款 |
-| [langchain-samples/Persistent-Agent](https://github.com/langchain-samples/Persistent-Agent) | 常時在線的企業代理，主動幫你緊盯目標 | Persistent Agent 是一個主動的、始終在線的、以目標為導向的代理。類似 Muse 或 Instinct，但面向企業。配備記憶、瀏覽器使用、數百種工… |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 用類腦神經訊號引導代理玩生存遊戲 | 面向 LLM 代理的生物訊號引導強化學習：在 Godot 生存遊戲中將離線類器官神經記錄作為策略輸入，並進行配對評估。 |
+| [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | 讓 Claude Code 自動完成滲透測試 | 面向 Claude Code 的自主滲透測試平台。65 個 MCP 工具、雙圖架構、多實例協同、Web UI、錄製代理與證據… |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 讓 AI 代理掌握依據證據推進研究的技能 | 用於證據驅動型研究、實驗和有界最佳化的便攜式代理技能 |
-| [pritamux/gridlines](https://github.com/pritamux/gridlines) | 介面沒對齊？畫參考線修正內邊距 | 用於對齊調整的代理技能：在介面上繪製參考線，找出每一個偏離參考線的元素，修復內邊距。 |
-| [Adabi0304/studioonepro7-release](https://github.com/Adabi0304/studioonepro7-release) | Studioonepro7發布，含全功能桌面套件 | Studioonepro7 Release：包含所有功能的完整桌面套件 |
-| [cr4zyp4ul/quicken-deluxe](https://github.com/cr4zyp4ul/quicken-deluxe) | Quicken Deluxe桌面財務管理發布版 | Quicken Deluxe：具有預算和報告功能的綜合桌面財務管理 |
-| [Daax116/startall-back-utility](https://github.com/Daax116/startall-back-utility) | Startall Back 介面自訂桌面工具 | Startall Back Utility：具有介面自訂功能的桌面管理器 |
-| [hariachayan5-dotcom/sp-flash-tool](https://github.com/hariachayan5-dotcom/sp-flash-tool) | MediaTek 裝置命令列設定工具 | SP Flash Tool：適用於受支援 MediaTek 裝置的命令列設定和配置實用工具 |
-| [jomicat1989-dotcom/rust-external-trainer-tool](https://github.com/jomicat1989-dotcom/rust-external-trainer-tool) | Rust 外部修改工具，標為遊戲增強 | Rust External Trainer Tool：自信的遊戲增強 |
-| [jshami391-bit/scrcpy-screen-mirroring](https://github.com/jshami391-bit/scrcpy-screen-mirroring) | Android 低延遲投螢與輸入控制 | Scrcpy Screen Mirroring: 低延遲 Android 顯示複製與輸入控制 |
-| [official00shivansh-eng/ultra-iso](https://github.com/official00shivansh-eng/ultra-iso) | Ultra ISO 桌面光碟映像製作與轉換工具 | Ultra ISO: 桌面光碟映像製作、掛載與轉換工具組 |
-| [dongarenikhilit047-star/portfolio-rebalancer](https://github.com/dongarenikhilit047-star/portfolio-rebalancer) | 桌面投資組合配置與分配管理工具 | Portfolio Rebalancer：桌面投資組合的配置與分配管理 |
-| [ayux777/metatrader-5-bot](https://github.com/ayux777/metatrader-5-bot) | MetaTrader 5 桌面機器人 | 面向 Discord 和 Telegram 的社群驅動型 MetaTrader 5 bot，包含對 deskto 友好 |
-| [jorgezaltoo-design/microsoft-visio](https://github.com/jorgezaltoo-design/microsoft-visio) | Microsoft Visio 桌面圖表軟體安裝檔 | Microsoft Visio：圖表繪製與向量圖形桌面應用程式 |
-| [23080960124/ibm-spss-statistics](https://github.com/23080960124/ibm-spss-statistics) | IBM SPSS Statistics 數據分析功能集 | IBM SPSS Statistics：用於進階資料分析的功能集 |
-| [jbondoc02/ios-unlocker-pro](https://github.com/jbondoc02/ios-unlocker-pro) | iOS裝置存取管理的桌面端安裝程式 | iOS Unlocker Pro：用於裝置存取管理的桌面設定 |
-| [juniordroid/better-discord-client](https://github.com/juniordroid/better-discord-client) | 針對模組開發者的重製桌面體驗 | Better Discord Client: 面向 Mod 製作者的重製桌面體驗 |
-| [Urvee003/bloxshade-for-roblox](https://github.com/Urvee003/bloxshade-for-roblox) | Roblox 桌面著色器控制增強套件 | 適用於 Roblox 的 BloxShade：帶有著色器控制項的桌面增強套件 |
-| [Yummy2288/fonetrans-desktop-utility](https://github.com/Yummy2288/fonetrans-desktop-utility) | FoneTrans 桌面資料傳輸與裝置管理套件 | FoneTrans Desktop Utility: 完整的資料傳輸與裝置管理套件 |
-| [CertificateVerfication/chimera-utility](https://github.com/CertificateVerfication/chimera-utility) | 系統管理與工作流程的統一桌面工具鏈 | Chimera Utility: 用於系統管理與工作流程的統一桌面工具鏈 |
-| [drillryte/easy-worship](https://github.com/drillryte/easy-worship) | Easy Worship 桌面簡報與儀式規劃軟體 | Easy Worship Desktop: 精簡的簡報與禮拜規劃軟體 |
-| [yrf15gamin-pixel/ashampoo-winoptimizer-pro](https://github.com/yrf15gamin-pixel/ashampoo-winoptimizer-pro) | Ashampoo WinOptimizer Pro 調校工具 | Ashampoo WinOptimizer Pro：進階 Windows 調校與系統最佳化套件 |
-| [Redwannn/avid-media-composer](https://github.com/Redwannn/avid-media-composer) | 標為備用存取的桌面設定與運行配置 | Avid Media Composer 替代訪問工具 - 精簡的桌面設定和執行階段配置 |
-| [sadiqameen2005-pixel/display-fusion](https://github.com/sadiqameen2005-pixel/display-fusion) | Display Fusion 多螢幕桌面管理工具 | Display Fusion: 具備視窗貼齊與設定檔自動化的多螢幕桌面管理 |
-| [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | 部署資安防護，記錄設定與運作狀態 | 部署 Avast Premium Security Fadalan，然後記錄設定和執行狀態。 |
+| [blotato/contentskills](https://github.com/blotato/contentskills) | 讓代理學會全套影片剪輯與社群發布技能 | 適用於 AI 代理的 Content Skills：建立影片、編輯影片、完整影片編輯器、撰寫腳本、100+ 主題 &amp; 特效、發布到社群媒體，以及建立私訊自動… |
+| [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) |  | Python SDK for Seedance and Flash: text/image-to-video, references, edit, extend, native 4K |
+| [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) |  | Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces |
+| [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) |  | OmniRoute Explorer: Lightweight, Open-Access Routing Tool |
+| [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) |  | Grand Tour: Interactive Codebase Architecture Walkthrough and Verification Quiz |
+| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) |  | Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Pri… |
+| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) |  | Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool |
+| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) |  | Runtime Forge: Inspect, deploy, refresh, or remove DirectX, VC++,.NET, Java, Python, Go, Rust, Git, |
+| [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) |  | EasyWinget Web GUI: Streamlined Software Management for Windows Package Manager |
+| [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) |  | Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files. |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 排查程式資安，精準檢測金鑰與污點 | 高精度 Semgrep 資安規則——適用於 Python、JavaScript、Java、PHP 的 146 條污點追蹤和機密檢測規則，涵蓋 75 個提供者。由 Robusta Studi… |
 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | 一條指令完成開源應用程式資安稽核 | 代理式 ASPM，開源 Snyk 替代品。一條指令完成全面資安稽核 |
-| [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | 讓 Claude Code 自動完成滲透測試 | 面向 Claude Code 的自主滲透測試平台。65 個 MCP 工具、雙圖架構、多實例協同、Web UI、錄製代理與證據… |
 | [Venky7514/Stalker-Search](https://github.com/Venky7514/Stalker-Search) | 本機掃描並清理網上外洩的個人隱私 | 本機 OSINT 隱私掃描器，用於在跟踪者發現之前，尋找並移除你在網路上暴露的個人資料、文件和聯絡方式洩漏。 |
+| [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) |  | Rust DMA Spoofer: Level Game Enhancement |
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 動手撥弄模擬，輕鬆搞懂電子電路 | 互動式電子電路學堂：用可以動手撥弄的仿真學電路 |
-| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 將 Muse 安全連接到已授權的本機檔案 | MuseLink 可將 Muse 連接到 Windows、Linux 和 macOS 上授權的本機檔案（以及選用的 Windows 沙盒命令），具備引導式設定、本機核准、f… |
+| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) |  | Remotely connect Muse to multiple Windows, Linux, and macOS devices from anywhere: target any computer by name to search, read, and write authorized files, and… |
+| [matheusmongarde/central](https://github.com/matheusmongarde/central) |  | Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API p… |
 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 開源徹底清理軟體殘留，支援隨時還原 | 開源 Windows 解除安裝程式：清除程式及其殘留、顯示發現每個殘留的原因，並可還原其刪除的任何內容。Rust + Tauri。 |
+| [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) |  | Bunny Hopping Mod: Shared Physics for Every Hopper |
+| [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) |  | A.W. Strategies Indicator: Rules-Based Intraday Futures Strategy with Options-Data Pipeline |
+| [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) |  | 💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 用於滾動動效網頁的 Claude 技能 | 用於隨滾動而動態變化的網站的免費 Claude 技能：滾動膠卷、分層視差、自繪路徑。基於 Scrolltide 構建的真實原始碼構建 a… |
-| [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio) | 精選數位繪畫與插畫的 Krita 工作區 | Krita Dadelan Art Studio：專為數位繪畫和插畫精心打造的工作區。 |
+| [fzakaria/tabc](https://github.com/fzakaria/tabc) |  | An OCI runtime that runs each container in a browser tab. |
+| [kido-sh/kido](https://github.com/kido-sh/kido) |  | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
+| [yes999zc/home-mate](https://github.com/yes999zc/home-mate) |  | Self-hosted AI home companion core (Rust + Vue 3): adaptive full/--slim builds, streaming voice, multi-room mesh, direct Hermes Master Brain &amp; LAN auto-dis… |
+| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) |  | Supoclip Gateway Whisper: Desktop Gateway and Whisper Transcription Engine |
+| [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) |  | Jet Reports Skill: Describe Workbook Requirements, Generate Ready-to-Run XLSX for NAV and Business C |
+| [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) |  | Helm Charts: Deploy WoW Classic, TBC and WotLK Realms |
 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 親手體驗互動 UI 與動態設計的畫廊 | 互動式 UI 與動態效果的實操展示廊 |
-| [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design) | After Effects 模組化節點動效工作流程 | 在 After Effects 中透過結構化的節點式合成建構模組化動態設計工作流程。 |
-| [Marvin-poma/illustrator-pro-2026-jasaren](https://github.com/Marvin-poma/illustrator-pro-2026-jasaren) | 適用於精密工作流程的向量設計工具 | 專為高精度工作流程精煉的向量設計工具 - 旨在加速複雜插畫創作 |
-| [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | 基於Illustrator的Kalin向量圖工作流程 | 使用 Kalin 設計向量插畫，這是一個用於結構化藝術作品的 Illustrator 工作流程。 |
-| [praseesh369/youtube-ai-video-editing-system](https://github.com/praseesh369/youtube-ai-video-editing-system) | YouTube的AI影片剪輯工作流程 | 分鏡、擷取與動效製作：面向 YouTube 的 AI 剪輯工作流程 |
-| [bientoel-ctrl/substance-3d-painter-tacelan](https://github.com/bientoel-ctrl/substance-3d-painter-tacelan) | 即時3D紋理繪製與圖層材質工作流程 | 基於圖層的材質工作流程實現即時 3D 紋理繪製。 |
+| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套圖示，按你的設計風格畫整套 | 繪製與你的設計系統相符合的自創圖示庫的代理技能（React、Vue、Svelte、React Native、SVG）。 |
+| [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | 在畫布上畫好介面直接變成前端程式碼 | 適用於 Claude Code、Codex 和 Cursor 的免費前端設計技能：在 UX Pilot 畫布上設計您的 UI，然後在程式碼中構建它 |
+| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) |  | Whalefeed Utility: Cross-Platform Desktop Toolkit for Streamlined Workflow Automation |
