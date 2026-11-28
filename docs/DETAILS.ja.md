@@ -155,7 +155,7 @@
 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI論文作成プラットフォームのソースコード | 💥AI論文システム / AI論文執筆プラットフォームソースコード：AI論文、卒業論文、AI執筆、スマートライティング、執筆システム、論文システムソースコード。Vue+SpringBoot+Django；OEMホワイトレーベル/加盟店募集に対応。 |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | スクロール演出Web向けClaudeスキル | スクロールに合わせて動くウェブサイトのための無料 Claude スキル：スクロールフィルム、レイヤード視差効果、自己描画パス。Scrolltide ビルドの実際のソースから構築され a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | コンテナをブラウザのタブ内で動かす | 各コンテナをブラウザタブで実行する OCI ランタイム。 |
-| [kido-sh/kido](https://github.com/kido-sh/kido) | AppleシリコンとLinuxで動く軽量な仮想マシン | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
+| [kido-sh/kido](https://github.com/kido-sh/kido) | AppleシリコンとLinuxで動く軽量な仮想マシン | Apple Silicon および ARM64 Linux 向けの高速で軽量な macOS micro-VM |
 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | ストリーミング音声に対応したセルフホスト型AI | セルフホスト型 AI ホームコンパニオンコア (Rust + Vue 3)：適応型フル/--slim ビルド、ストリーミング音声、マルチルームメッシュ、直接 Hermes Master Brain &amp; LAN 自動検… |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | デスクトップゲートウェイとWhisper文字起こし | Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | NAVとBusiness Central向けJet Reportsスキル | Jet Reports スキル：ワークブックの要件を記述し、NAV および Business C 向けのすぐに実行可能な XLSX を生成 |

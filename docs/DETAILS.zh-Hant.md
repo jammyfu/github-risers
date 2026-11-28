@@ -148,14 +148,14 @@
 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) | Rust DMA Spoofer遊戲修改工具 | Rust DMA Spoofer: 等級遊戲增強 |
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 動手撥弄模擬，輕鬆搞懂電子電路 | 互動式電子電路學堂：用可以動手撥弄的仿真學電路 |
 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 遠端在多部電腦上搜尋和讀寫信任檔案 | 從任何地方將 Muse 遠端連接到多個 Windows、Linux 和 macOS 裝置：依名稱指定任意電腦以搜尋、讀取和寫入授權檔案，以及… |
-| [matheusmongarde/central](https://github.com/matheusmongarde/central) |  | 由 AI 代理團隊營運您的企業：社群媒體、銷售、策略和營運。7 位主管、38 項葡萄牙語技能、Buffer、Google Maps 和 API p… |
+| [matheusmongarde/central](https://github.com/matheusmongarde/central) | 業務管不過來，交給 AI 團隊替你打理 | 由 AI 代理團隊營運您的企業：社群媒體、銷售、策略和營運。7 位主管、38 項葡萄牙語技能、Buffer、Google Maps 和 API p… |
 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 開源徹底清理軟體殘留，支援隨時還原 | 開源 Windows 解除安裝程式：清除程式及其殘留、顯示發現每個殘留的原因，並可還原其刪除的任何內容。Rust + Tauri。 |
 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | 連跳物理效果共享模組 | Bunny Hopping Mod: 適用於每位跳躍者的共享物理機制 |
 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | 基於選擇權數據的期貨當沖策略指標 | A.W. Strategies Indicator: 帶有選擇權資料管線的基於規則的日內期貨策略 |
 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI論文系統與智慧寫作平台原始碼 | 💥AI論文系統 / AI論文寫作平台源碼：AI論文、畢業論文、AI寫作、智慧寫作、寫作系統、論文系統源碼。Vue+SpringBoot+Django；支援OEM白標/商戶加盟。 |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 用於滾動動效網頁的 Claude 技能 | 用於隨滾動而動態變化的網站的免費 Claude 技能：滾動膠卷、分層視差、自繪路徑。基於 Scrolltide 構建的真實原始碼構建 a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | 把每個容器直接放進瀏覽器分頁裡運行 | 一個在瀏覽器分頁中執行每個容器的 OCI 執行環境。 |
-| [kido-sh/kido](https://github.com/kido-sh/kido) | 嫌虛擬機太重？輕快運行 macOS | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
+| [kido-sh/kido](https://github.com/kido-sh/kido) | 嫌虛擬機太重？輕快運行 macOS | Apple Silicon 與 ARM64 Linux 上的快速、輕量級 macOS micro-VM |
 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | 自行架設的 AI 家庭伴侶，支援串流語音 | 自行架設 AI 家庭伴侶核心 (Rust + Vue 3)：自適應完整版/--slim 建置、串流語音、多房間網格、直接 Hermes Master Brain &amp; LAN 自動發… |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | 桌面閘道與 Whisper 轉錄引擎 | Supoclip Gateway Whisper: 桌面閘道與 Whisper 轉錄引擎 |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | 依需求生成即用活頁簿的技能 | Jet Reports 技能：描述活頁簿需求，為 NAV 和 Business C 產生立即可執行的 XLSX |

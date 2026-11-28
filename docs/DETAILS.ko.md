@@ -155,7 +155,7 @@
 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI 논문 작성 플랫폼 소스 코드 | 💥AI 논문 시스템 / AI 논문 작성 플랫폼 소스 코드: AI 논문, 졸업 논문, AI 글쓰기, 스마트 글쓰기, 글쓰기 시스템, 논문 시스템 소스 코드. Vue+SpringBoot+Django; OEM 화이트 라벨/가맹점 모집 지원. |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 스크롤 인터랙션 웹용 Claude 스킬 | 스크롤할 때 움직이는 웹사이트를 위한 무료 Claude 스킬: 스크롤 필름, 레이어드 시차, 자체 드로잉 경로. Scrolltide 빌드의 실제 소스로 제작되어 a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | 컨테이너를 브라우저 탭 안에서 바로 실행하기 | 각 컨테이너를 브라우저 탭에서 실행하는 OCI 런타임. |
-| [kido-sh/kido](https://github.com/kido-sh/kido) | Apple Silicon과 Linux에서 빠르게 띄우는 가벼운 가상머신 | Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux |
+| [kido-sh/kido](https://github.com/kido-sh/kido) | Apple Silicon과 Linux에서 빠르게 띄우는 가벼운 가상머신 | Apple Silicon 및 ARM64 Linux 기반의 빠르고 가벼운 macOS micro-VM |
 | [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | 스트리밍 음성을 지원하는 셀프 호스팅 AI 홈 동반자 | 셀프 호스팅 AI 홈 컴패니언 코어 (Rust + Vue 3): 적응형 전체/--slim 빌드, 스트리밍 음성, 다중 방 메시, 직접 Hermes Master Brain &amp; LAN 자동 발… |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | Supoclip Gateway Whisper 데스크톱 게이트웨이 및 Whisper 엔진 | Supoclip Gateway Whisper: 데스크톱 게이트웨이 및 Whisper 전사 엔진 |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | NAV 및 Business Central용 Jet Reports 스킬 | Jet Reports 스킬: 통합 문서 요구 사항을 설명하고 NAV 및 Business C용 바로 실행 가능한 XLSX 생성 |

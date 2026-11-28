@@ -7189,7 +7189,11 @@
           "zh-Hans": "嫌虚拟机太重？轻快运行 macOS",
           "zh-Hant": "嫌虛擬機太重？輕快運行 macOS"
         },
-        "seen": "2026-11-29"
+        "seen": "2026-11-29",
+        "zh-Hans": "Apple Silicon 和 ARM64 Linux 上的快速、轻量级 macOS micro-VM",
+        "zh-Hant": "Apple Silicon 與 ARM64 Linux 上的快速、輕量級 macOS micro-VM",
+        "ja": "Apple Silicon および ARM64 Linux 向けの高速で軽量な macOS micro-VM",
+        "ko": "Apple Silicon 및 ARM64 Linux 기반의 빠르고 가벼운 macOS micro-VM"
       }
     },
     "kimriverogacu15-png/cmangos-helm-charts": {
@@ -7637,7 +7641,9 @@
         "hook": {
           "en": "Run company sales and ops with a team of AI agents",
           "ja": "AIエージェントのチームに会社の販売や業務を任せる",
-          "ko": "AI 에이전트 팀에 회사의 영업과 운영을 맡기기"
+          "ko": "AI 에이전트 팀에 회사의 영업과 운영을 맡기기",
+          "zh-Hans": "业务管不过来，交给 AI 团队替你打理",
+          "zh-Hant": "業務管不過來，交給 AI 團隊替你打理"
         }
       }
     },

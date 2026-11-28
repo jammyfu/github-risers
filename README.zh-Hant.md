@@ -601,7 +601,7 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>動手撥弄模擬，輕鬆搞懂電子電路 | 2026-11-24<br><sub>4.5 天</sub> | 605 | 136.0 |
 | 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>遠端在多部電腦上搜尋和讀寫信任檔案 | 2026-11-24<br><sub>4.5 天</sub> | 269 | 60.0 |
-| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>由 AI 代理團隊營運您的企業：社群媒體、銷售、策略和營運。7 位主管、38 項葡萄牙語技能、Buffer、Google Maps 和 API p… | 2026-11-25<br><sub>2.7 天</sub> | 102 | 38.1 |
+| 3 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>業務管不過來，交給 AI 團隊替你打理 | 2026-11-25<br><sub>2.7 天</sub> | 102 | 38.1 |
 | 4 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)<br>開源徹底清理軟體殘留，支援隨時還原 | 2026-11-23<br><sub>5.6 天</sub> | 174 | 31.2 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>4.8 天</sub> | 128 | 26.9 |
 | 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>連跳物理效果共享模組 | 2026-11-26<br><sub>1.8 天</sub> | 211 | 117.2 |
