@@ -6,6 +6,7 @@
 
 | 日期 | 时段 | 获取时间（UTC） | 新仓库第 1 名（7 天） | 本周第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-11-29 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-11-29T15:54:25Z | alesha-pro/llm.asm (802/天) | stablyai/orca (1,730/天) | morluto/rea (2,520/天) | deepseek-ai/deepseek-harness (2,671/天) | [2026-11-29/pt-0000](2026-11-29/pt-0000/rankings.zh-Hans.md) · [json](2026-11-29/pt-0000/stats.json) |
 | 2026-11-28 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-11-28T15:52:24Z | nexu-io/opengame (870/天) | stablyai/orca (1,696/天) | morluto/rea (2,652/天) | deepseek-ai/deepseek-harness (2,693/天) | [2026-11-28/pt-0000](2026-11-28/pt-0000/rankings.zh-Hans.md) · [json](2026-11-28/pt-0000/stats.json) |
 | 2026-11-27 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-11-27T17:01:41Z | nexu-io/opengame (885/天) | stablyai/orca (1,607/天) | morluto/rea (2,790/天) | deepseek-ai/deepseek-harness (2,715/天) | [2026-11-27/pt-0000](2026-11-27/pt-0000/rankings.zh-Hans.md) · [json](2026-11-27/pt-0000/stats.json) |
 | 2026-11-26 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-11-26T17:23:08Z | alesha-pro/llm.asm (890/天) | morluto/rea (1,504/天) | morluto/rea (2,928/天) | deepseek-ai/deepseek-harness (2,736/天) | [2026-11-26/pt-0000](2026-11-26/pt-0000/rankings.zh-Hans.md) · [json](2026-11-26/pt-0000/stats.json) |

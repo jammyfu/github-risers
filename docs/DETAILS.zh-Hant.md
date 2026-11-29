@@ -117,26 +117,27 @@
 
 | 專案 | 表裡的一句話 | 完整介紹 |
 |---|---|---|
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 讓程式碼代理直接幫你做遊戲 | 超級遊戲代理 —— 面向 AI 代理的 Unity &amp; Unreal，擁有 100+ 款可二創的熱門遊戲。將 20+ 個編程代理 (Claude Code, Codex, DeepSeek, etc.) 轉變為… |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 在裸機上用純組合語言跑模型推理 | 基於 100% 純 x86-64 NASM 組合語言的 Qwen3-0.6B 推論 (12 KB)、裸機可開機 OS (22 KB)，以及帶有即時點字 TUI 的從零開始 Mini-GPT 訓練器 (32 KB)… |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 受夠個資被倒賣，自動幫你寄信刪除 | fck_data_brokers.py 是一個免費的開源 Python 指令碼，代表你向資料經紀商傳送選擇退出和刪除請求。 |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 寫好的提示詞，直接變成可用正式程式碼 | 100x 是由前 Cursor 工程師製作的技能，可將提示詞轉換為經過形式化驗證、可用於生產環境的程式碼 |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 讓程式碼代理直接幫你做遊戲 | 超級遊戲代理 —— 面向 AI 代理的 Unity &amp; Unreal，擁有 100+ 款可二創的熱門遊戲。將 20+ 個編程代理 (Claude Code, Codex, DeepSeek, etc.) 轉變為… |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |  | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | 把媒體下載到本機管理，隨時連上 AI | 適用於 macOS、Windows 與 Linux 的本機媒體下載器和媒體庫，配有瀏覽器擴充功能以及用於 AI 助手的 MCP 伺服器 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 寫好的提示詞，直接變成可用正式程式碼 | 100x 是由前 Cursor 工程師製作的技能，可將提示詞轉換為經過形式化驗證、可用於生產環境的程式碼 |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 像工程圖紙一樣畫出互動式3D說明頁 | Inkworks：一個用於生成類似工程圖紙風格的互動式 3D 原理展示頁面的代理技能。 |
 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 在桌面養一隻隨時互動的小萌貓 | KuroCat — 免費開源原生桌面貓咪寵物 &amp; OBS 疊加層（Bongo Cat 替代品，Swift/C++，802 KB）｜開源免費原生桌面萌貓（全平台 macOS·Win·Linux·UOS / 2.5D轉頭捕獵 /… |
 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 趕在別人發現前，快速找出系統漏洞 | 在別人之前找出漏洞。一款快速且 100% Rust 編寫的漏洞掃描器：支援 XSS、SQL 注入、外洩的密鑰、依賴項 CVE 以及 AI 代理設定。 |
 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | 把任何遊戲逆向移植並保證每幀手感一致 | 逆向工程任何遊戲，在任何引擎中重建它（web、Rust、Godot），並逐幀證明重建版本具有相同的玩法。在公開的 GAME.md… 中提供行為規範 |
-| [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) | 在 Linux 上為 AI 代理運行 iOS 模擬器 | 適用於 Linux 上 AI 代理的 iOS 模擬器。x86Sim 的代理層。 |
+| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) |  | Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console |
 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 刪掉多餘程式碼，測試通過才保留 | 程式碼更少，測試照樣通過：刪除任何程式碼庫中的無用程式碼、檔案、依賴項與資源，且僅在自身測試依然通過時保留每次刪減。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 找不到客戶？開源從地圖搜店到談單收款 | 從 Google Maps 到 Pix 的開源客戶開拓：在 Maps 上尋找商家，為每家生成帶名稱的預覽網站，在 WhatsApp 上溝通並透過 Pix、Mercado P… 收款 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 用類腦神經訊號引導代理玩生存遊戲 | 面向 LLM 代理的生物訊號引導強化學習：在 Godot 生存遊戲中將離線類器官神經記錄作為策略輸入，並進行配對評估。 |
-| [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | 讓 Claude Code 自動完成滲透測試 | 面向 Claude Code 的自主滲透測試平台。65 個 MCP 工具、雙圖架構、多實例協同、Web UI、錄製代理與證據… |
+| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) |  | SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys. |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 讓 AI 代理掌握依據證據推進研究的技能 | 用於證據驅動型研究、實驗和有界最佳化的便攜式代理技能 |
-| [blotato/contentskills](https://github.com/blotato/contentskills) | 讓代理學會全套影片剪輯與社群發布技能 | 適用於 AI 代理的 Content Skills：建立影片、編輯影片、完整影片編輯器、撰寫腳本、100+ 主題 &amp; 特效、發布到社群媒體，以及建立私訊自動… |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) |  | The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. |
 | [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | Seedance與Flash影片Python開發工具包 | 適用於 Seedance 與 Flash 的 Python SDK：文/圖生影片、參考、編輯、延伸、原生 4K |
 | [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大型語言模型介面結構化資料集 | Pro LLM API Hub：大型語言模型介面結構化資料集 |
 | [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 輕量級開放式路由工具 | OmniRoute Explorer：輕量級開放存取路由工具 |
 | [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 互動式程式庫架構導覽與測驗 | Grand Tour：互動式程式碼庫架構導覽與驗證測驗 |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) |  | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. |
 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | 工作流程太散，一個工作台幫你加速搞定 | Antigravity Max (agy-max)：適用於 Google Antigravity 2.0 的一體化旗艦工作台 - 內建 agy-fast 加速器、Codex 風格的 search/Git/goals 工作流程、Pri… |
 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 視覺質檢與瀏覽器自動化Pursr測試工具 | Pursr QA Tool：視覺化 QA、瀏覽器自動化、無障礙稽核、螢幕截圖比對與 MCP 工具 |
 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各類系統執行庫檢查部署與管理工具 | Runtime Forge：檢查、部署、重新整理或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |
@@ -144,19 +145,17 @@
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 不執行模型也能排查惡意程式與投毒範本 | 無需運行即可檢查 LLM 模型檔案中的隱藏惡意軟體和投毒聊天範本，並構建 GGUF 檔案的乾淨副本。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 排查程式資安，精準檢測金鑰與污點 | 高精度 Semgrep 資安規則——適用於 Python、JavaScript、Java、PHP 的 146 條污點追蹤和機密檢測規則，涵蓋 75 個提供者。由 Robusta Studi… |
 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | 一條指令完成開源應用程式資安稽核 | 代理式 ASPM，開源 Snyk 替代品。一條指令完成全面資安稽核 |
-| [Venky7514/Stalker-Search](https://github.com/Venky7514/Stalker-Search) | 本機掃描並清理網上外洩的個人隱私 | 本機 OSINT 隱私掃描器，用於在跟踪者發現之前，尋找並移除你在網路上暴露的個人資料、文件和聯絡方式洩漏。 |
 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) | Rust DMA Spoofer遊戲修改工具 | Rust DMA Spoofer: 等級遊戲增強 |
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 動手撥弄模擬，輕鬆搞懂電子電路 | 互動式電子電路學堂：用可以動手撥弄的仿真學電路 |
 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 遠端在多部電腦上搜尋和讀寫信任檔案 | 從任何地方將 Muse 遠端連接到多個 Windows、Linux 和 macOS 裝置：依名稱指定任意電腦以搜尋、讀取和寫入授權檔案，以及… |
-| [matheusmongarde/central](https://github.com/matheusmongarde/central) | 業務管不過來，交給 AI 團隊替你打理 | 由 AI 代理團隊營運您的企業：社群媒體、銷售、策略和營運。7 位主管、38 項葡萄牙語技能、Buffer、Google Maps 和 API p… |
 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 開源徹底清理軟體殘留，支援隨時還原 | 開源 Windows 解除安裝程式：清除程式及其殘留、顯示發現每個殘留的原因，並可還原其刪除的任何內容。Rust + Tauri。 |
+| [matheusmongarde/central](https://github.com/matheusmongarde/central) | 業務管不過來，交給 AI 團隊替你打理 | 由 AI 代理團隊營運您的企業：社群媒體、銷售、策略和營運。7 位主管、38 項葡萄牙語技能、Buffer、Google Maps 和 API p… |
 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | 連跳物理效果共享模組 | Bunny Hopping Mod: 適用於每位跳躍者的共享物理機制 |
 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | 基於選擇權數據的期貨當沖策略指標 | A.W. Strategies Indicator: 帶有選擇權資料管線的基於規則的日內期貨策略 |
 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI論文系統與智慧寫作平台原始碼 | 💥AI論文系統 / AI論文寫作平台源碼：AI論文、畢業論文、AI寫作、智慧寫作、寫作系統、論文系統源碼。Vue+SpringBoot+Django；支援OEM白標/商戶加盟。 |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 用於滾動動效網頁的 Claude 技能 | 用於隨滾動而動態變化的網站的免費 Claude 技能：滾動膠卷、分層視差、自繪路徑。基於 Scrolltide 構建的真實原始碼構建 a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | 把每個容器直接放進瀏覽器分頁裡運行 | 一個在瀏覽器分頁中執行每個容器的 OCI 執行環境。 |
 | [kido-sh/kido](https://github.com/kido-sh/kido) | 嫌虛擬機太重？輕快運行 macOS | Apple Silicon 與 ARM64 Linux 上的快速、輕量級 macOS micro-VM |
-| [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | 自行架設的 AI 家庭伴侶，支援串流語音 | 自行架設 AI 家庭伴侶核心 (Rust + Vue 3)：自適應完整版/--slim 建置、串流語音、多房間網格、直接 Hermes Master Brain &amp; LAN 自動發… |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | 桌面閘道與 Whisper 轉錄引擎 | Supoclip Gateway Whisper: 桌面閘道與 Whisper 轉錄引擎 |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | 依需求生成即用活頁簿的技能 | Jet Reports 技能：描述活頁簿需求，為 NAV 和 Business C 產生立即可執行的 XLSX |
 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | 部署 WoW 各版本伺服器的 Helm 圖表 | Helm Charts: 部署 WoW Classic、TBC 和 WotLK 伺服器 |

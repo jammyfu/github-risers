@@ -117,26 +117,27 @@
 
 | プロジェクト | 表の 1 行 | 完全な説明 |
 |---|---|---|
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | コーディングエージェントをゲーム開発者に変える | スーパーゲームエージェント — 100+ 以上のバイラルゲームをリミックスできる、AI エージェントのための Unity &amp; Unreal。20+ 以上のコーディングエージェント (Claude Code, Codex, DeepSeek, etc.) を… |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 純粋なアセンブリでLLMを直接動かして学習 | 100% 純粋な x86-64 NASM アセンブリによる Qwen3-0.6B 推論 (12 KB)、ベアメタル起動可能 OS (22 KB)、およびライブ点字 TUI を備えたゼロからの Mini-GPT トレーナー (32 KB)… |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | データ業者への個人情報削除申請を自動で代行 | fck_data_brokers.py は、あなたに代わってデータブローカーにオプトアウトおよび削除リクエストを送信する、無料のオープンソース Python スクリプトです。 |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | プロンプトを検証済みの本番向けコードに変換するスキル | 100x は元 Cursor エンジニアによるスキルで、プロンプトを形式検証済みの本番環境対応コードに変換します |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | コーディングエージェントをゲーム開発者に変える | スーパーゲームエージェント — 100+ 以上のバイラルゲームをリミックスできる、AI エージェントのための Unity &amp; Unreal。20+ 以上のコーディングエージェント (Claude Code, Codex, DeepSeek, etc.) を… |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |  | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | メディアをローカルで管理しAIと連携 | macOS、Windows、Linux向けのローカルメディアダウンローダーおよびライブラリ。ブラウザ拡張機能とAIアシスタント用MCPサーバーを搭載 |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | プロンプトを検証済みの本番向けコードに変換するスキル | 100x は元 Cursor エンジニアによるスキルで、プロンプトを形式検証済みの本番環境対応コードに変換します |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 設計図のように動く3D解説ページを描くスキル | Inkworks: 設計図のように描かれたインタラクティブな 3D 仕組み解説ページを作成するためのエージェントスキル。 |
 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 画面上に常駐するデスクトップペット猫 | KuroCat — 無料オープンソースネイティブデスクトップ猫ペット &amp; OBS オーバーレイ（Bongo Cat 代替、Swift/C++、802 KB）｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 /… |
 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 誰かに突かれる前に、脆弱性をすばやく見つける | 誰かに見つけられる前に脆弱性を発見。高速な 100% Rust 製の脆弱性スキャナー：XSS、SQLインジェクション、漏洩したシークレット、依存関係のCVE、AI エージェントの設定。 |
 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | あらゆるゲームを別エンジンに完全再現移植 | あらゆるゲームをリバースエンジニアリングし、任意のエンジン（web、Rust、Godot）で再構築して、再構築版がフレームごとに同じ挙動であることを証明。オープンな GAME.md… の動作仕様 |
-| [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) | Linux 上で AI エージェント用 iOS シミュレータを動かす | Linux 上の AI エージェント向け iOS シミュレーター。x86Sim のエージェントレイヤー。 |
+| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) |  | Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console |
 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | テストが通る範囲で不要なコードやファイルを安全に削除 | コードを減らし、同じテストを合格：あらゆるコードベースのデッドコード、ファイル、依存関係、アセットを削除し、自身のテストが合格し続ける場合のみ各削減を維持。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | マップから見込み客を探し自動提案して集金 | Google Maps から Pix までのオープンソース見込み顧客開拓：Maps でビジネスを見つけ、それぞれの名前でプレビューサイトを生成し、WhatsApp でチャットして Pix、Mercado P… で請求 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 脳オルガノイド信号で LLM エージェントを生息ゲームで誘導 | LLM エージェントのための生体信号誘導型強化学習：Godot サバイバルゲームにおいてオフラインのオルガノイド神経記録をポリシー入力として使用し、ペア評価を実施。 |
-| [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | Claude Codeで自律ペネトレーションテストを実行 | Claude Code 向けの自律型ペネトレーションテストプラットフォーム。65個の MCP ツール、デュアルグラフアーキテクチャ、マルチインスタンス協調、Web UI、記録プロキシ、および証拠… |
+| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) |  | SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys. |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | AI エージェントに根拠ある検証と研究を進めさせるスキル | 証拠に基づいた研究、実験、および有界最適化のためのポータブルエージェントスキル |
-| [blotato/contentskills](https://github.com/blotato/contentskills) | AIエージェントに動画制作と投稿スキルを追加 | AI エージェント向け Content Skills：動画の作成、動画の編集、完全な動画エディタ、スクリプトの作成、100+ のテーマ &amp; エフェクト、ソーシャルメディアへの投稿、DM 自動…の作成 |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) |  | The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. |
 | [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | SeedanceとFlash対応のPython SDK | SeedanceおよびFlash用Python SDK：テキスト/画像から動画生成、リファレンス、編集、延長、ネイティブ4K |
 | [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大規模言語モデルAPIの構造化データセット | Pro LLM API Hub: 大規模言語モデルインターフェースの構造化データセット |
 | [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 軽量でオープンアクセスのルーティングツール | OmniRoute Explorer: 軽量でオープンアクセスのルーティングツール |
 | [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 対話型のコードベース解説と確認クイズ | Grand Tour: インタラクティブなコードベースアーキテクチャのウォークスルーおよび検証クイズ |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) |  | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. |
 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | Antigravity 2.0のワークフローを一括加速 | Antigravity Max (agy-max)：Google Antigravity 2.0 向けのオールインワン旗艦ワークベンチ - 内蔵 agy-fast アクセラレータ、Codex スタイルの search/Git/goals ワークフロー、Pri… |
 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | ブラウザ自動化と視覚的QAを行うMCPツール | Pursr QA Tool: ビジュアルQA、ブラウザ自動化、アクセシビリティ監査、スクリーンショット差分比較、およびMCPツール |
 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各種ランタイムの確認・導入・管理を行うツール | Runtime Forge: DirectX、VC++、.NET、Java、Python、Go、Rust、Gitの検査、デプロイ、更新、または削除、 |
@@ -144,19 +145,17 @@
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | モデルを実行せずに潜む不正コードを検査 | LLM モデルファイルを実行せずに隠れたマルウェアや毒されたチャットテンプレートを検査し、クリーンな GGUF ファイルのコピーを構築します。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | Semgrepでコード内の資安リスクや機密漏洩を検知 | 高精度な Semgrep セキュリティルール — Python、JavaScript、Java、PHP 向けの 146 の汚染追跡およびシークレット検出ルールで、75 のプロバイダーをカバー。By Robusta Studi… |
 | [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | コマンド一発でアプリのオープンソースセキュリティ監査 | エージェント型 ASPM、オープンソースの Snyk 代替品。1つのコマンドで完全なセキュリティ監査を実行 |
-| [Venky7514/Stalker-Search](https://github.com/Venky7514/Stalker-Search) | 流出した個人プライバシーをローカルで削除 | ストーカーに見つかる前に、ネット上に流出した個人データ、ドキュメント、連絡先の漏洩を検出して削除するローカル OSINT プライバシー スキャナー。 |
 | [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) | Rust DMA Spooferゲーム改変ツール | Rust DMA Spoofer: レベルゲーム強化 |
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | いじって学べるシミュレーション電子回路 | インタラクティブな電子回路教室：実際に触って動かせるシミュレーションで回路を学ぶ |
 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 離れた場所からPCのファイルを探して読み書き | どこからでも Muse を複数の Windows、Linux、macOS デバイスにリモート接続：名前で任意のコンピューターを指定して、承認されたファイルを検索、読み取り、書き込み、そして… |
-| [matheusmongarde/central](https://github.com/matheusmongarde/central) | AIエージェントのチームに会社の販売や業務を任せる | AI エージェントのチームが運営するあなたの企業：ソーシャルメディア、営業、戦略、業務。7人のリーダー、ポルトガル語の38のスキル、Buffer、Google Maps、API p… |
 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 削除残しも消せて復元できるオープンソースツール | オープンソース の Windows アンインストーラー：残骸とともにプログラムを削除し、各残骸が検出された理由を表示し、削除したものをすべて復元できます。Rust + Tauri。 |
+| [matheusmongarde/central](https://github.com/matheusmongarde/central) | AIエージェントのチームに会社の販売や業務を任せる | AI エージェントのチームが運営するあなたの企業：ソーシャルメディア、営業、戦略、業務。7人のリーダー、ポルトガル語の38のスキル、Buffer、Google Maps、API p… |
 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | Bunny Hopping Mod挙動変更モッド | Bunny Hopping Mod: すべてのホッパーのための共有物理演算 |
 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | A.W. Strategies Indicator先物取引戦略インジケーター | A.W. Strategies Indicator: オプションデータパイプラインを備えたルールベースのデイトレード先物戦略 |
 | [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI論文作成プラットフォームのソースコード | 💥AI論文システム / AI論文執筆プラットフォームソースコード：AI論文、卒業論文、AI執筆、スマートライティング、執筆システム、論文システムソースコード。Vue+SpringBoot+Django；OEMホワイトレーベル/加盟店募集に対応。 |
 | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | スクロール演出Web向けClaudeスキル | スクロールに合わせて動くウェブサイトのための無料 Claude スキル：スクロールフィルム、レイヤード視差効果、自己描画パス。Scrolltide ビルドの実際のソースから構築され a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | コンテナをブラウザのタブ内で動かす | 各コンテナをブラウザタブで実行する OCI ランタイム。 |
 | [kido-sh/kido](https://github.com/kido-sh/kido) | AppleシリコンとLinuxで動く軽量な仮想マシン | Apple Silicon および ARM64 Linux 向けの高速で軽量な macOS micro-VM |
-| [yes999zc/home-mate](https://github.com/yes999zc/home-mate) | ストリーミング音声に対応したセルフホスト型AI | セルフホスト型 AI ホームコンパニオンコア (Rust + Vue 3)：適応型フル/--slim ビルド、ストリーミング音声、マルチルームメッシュ、直接 Hermes Master Brain &amp; LAN 自動検… |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | デスクトップゲートウェイとWhisper文字起こし | Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | NAVとBusiness Central向けJet Reportsスキル | Jet Reports スキル：ワークブックの要件を記述し、NAV および Business C 向けのすぐに実行可能な XLSX を生成 |
 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | WoW Classic、TBC、WotLK配信用Helm Charts | Helm Charts: WoW Classic、TBC、および WotLK レルムのデプロイ |

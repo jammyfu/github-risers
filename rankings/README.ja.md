@@ -6,6 +6,7 @@
 
 | 日付 | スロット | 取得日時（UTC） | 新着 1 位（7 日） | 今週 1 位 | 今月 1 位 | 今年 1 位 | スナップショット |
 |---|---|---|---|---|---|---|---|
+| 2026-11-29 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-11-29T15:54:25Z | alesha-pro/llm.asm (802/日) | stablyai/orca (1,730/日) | morluto/rea (2,520/日) | deepseek-ai/deepseek-harness (2,671/日) | [2026-11-29/pt-0000](2026-11-29/pt-0000/rankings.ja.md) · [json](2026-11-29/pt-0000/stats.json) |
 | 2026-11-28 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-11-28T15:52:24Z | nexu-io/opengame (870/日) | stablyai/orca (1,696/日) | morluto/rea (2,652/日) | deepseek-ai/deepseek-harness (2,693/日) | [2026-11-28/pt-0000](2026-11-28/pt-0000/rankings.ja.md) · [json](2026-11-28/pt-0000/stats.json) |
 | 2026-11-27 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-11-27T17:01:41Z | nexu-io/opengame (885/日) | stablyai/orca (1,607/日) | morluto/rea (2,790/日) | deepseek-ai/deepseek-harness (2,715/日) | [2026-11-27/pt-0000](2026-11-27/pt-0000/rankings.ja.md) · [json](2026-11-27/pt-0000/stats.json) |
 | 2026-11-26 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-11-26T17:23:08Z | alesha-pro/llm.asm (890/日) | morluto/rea (1,504/日) | morluto/rea (2,928/日) | deepseek-ai/deepseek-harness (2,736/日) | [2026-11-26/pt-0000](2026-11-26/pt-0000/rankings.ja.md) · [json](2026-11-26/pt-0000/stats.json) |
