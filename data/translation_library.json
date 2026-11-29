@@ -1193,7 +1193,9 @@
         "hook": {
           "en": "Run sandboxed Linux desktops for AI agents on your computer",
           "ja": "PC上でAIエージェント用Linuxデスクトップを実行",
-          "ko": "내 PC에서 AI 에이전트용 Linux 데스크톱 실행"
+          "ko": "내 PC에서 AI 에이전트용 Linux 데스크톱 실행",
+          "zh-Hans": "想跑多个智能体，在电脑分配沙箱桌面",
+          "zh-Hant": "想跑多個代理，在電腦分配沙箱桌面"
         }
       }
     },
@@ -5101,7 +5103,9 @@
         "hook": {
           "en": "Fast, resumable Telegram downloads and uploads",
           "ja": "中断再開に対応した高速Telegramダウンローダー",
-          "ko": "이어받기를 지원하는 빠른 Telegram 다운로더"
+          "ko": "이어받기를 지원하는 빠른 Telegram 다운로더",
+          "zh-Hans": "Telegram传文件怕中断，断点续传快速下",
+          "zh-Hant": "Telegram傳檔案怕中斷，斷點續傳快速載"
         }
       }
     },

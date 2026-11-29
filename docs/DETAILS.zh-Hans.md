@@ -126,7 +126,7 @@
 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 在桌面养一只随时互动的小萌猫 | KuroCat — 免费开源原生桌面猫咪宠物 &amp; OBS 叠加层（Bongo Cat 替代品，Swift/C++，802 KB）｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 /… |
 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 赶在别人发现前，快速找出系统漏洞 | 在别人之前找出漏洞。一款快速且 100% Rust 编写的漏洞扫描器：支持 XSS、SQL 注入、泄露的密钥、依赖 CVE 以及 AI 智能体配置。 |
 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | 把任何游戏逆向移植并保证每帧手感一致 | 逆向工程任何游戏，在任何引擎中重建它（web、Rust、Godot），并逐帧证明重建版本具有相同的玩法。在公开的 GAME.md… 中提供行为规范 |
-| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) |  | 在您自己的计算机上为 AI 智能体运行许多轻量级沙盒 Linux 桌面：microVM、MCP 工具和实时控制台 |
+| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) | 想跑多个智能体，在电脑分配沙箱桌面 | 在您自己的计算机上为 AI 智能体运行许多轻量级沙盒 Linux 桌面：microVM、MCP 工具和实时控制台 |
 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 删掉冗余代码，测试能通过才保留 | 代码更少，测试照样通过：删除任何代码库中的无用代码、文件、依赖项和资源，且仅在自身测试依然通过时保留每次删减。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 找不到客户？开源从地图搜店到聊单收款 | 从 Google Maps 到 Pix 的开源客户开拓：在 Maps 上寻找商家，为每家生成带名称的预览网站，在 WhatsApp 上沟通并通过 Pix、Mercado P… 收款 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 用类脑神经信号训练智能体打生存游戏 | 面向 LLM 智能体的生物信号引导强化学习：在 Godot 生存游戏中将离线类器官神经记录作为策略输入，并进行配对评估。 |
@@ -137,7 +137,7 @@
 | [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大模型接口结构化数据集 | Pro LLM API Hub：大模型接口结构化数据集 |
 | [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 轻量级开放式路由工具 | OmniRoute Explorer：轻量级开放获取路由工具 |
 | [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 交互式代码库架构导览与测试 | Grand Tour：交互式代码库架构导览与验证测验 |
-| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) |  | 一个快速、支持断点续传的 Telegram 下载器、上传器和导出器，使用 Rust 编写。命令行工具和全屏 TUI。 |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Telegram传文件怕中断，断点续传快速下 | 一个快速、支持断点续传的 Telegram 下载器、上传器和导出器，使用 Rust 编写。命令行工具和全屏 TUI。 |
 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | 工作流太散，一个工作台帮你加速搞定 | Antigravity Max (agy-max)：适用于 Google Antigravity 2.0 的一体化旗舰工作台 - 内置 agy-fast 加速器、Codex 风格的 search/Git/goals 工作流、Pri… |
 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 视觉质检与浏览器自动化Pursr测试工具 | Pursr QA Tool：可视化 QA、浏览器自动化、无障碍审计、截图比对与 MCP 工具 |
 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各类系统运行库检查部署与管理工具 | Runtime Forge：检查、部署、刷新或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |

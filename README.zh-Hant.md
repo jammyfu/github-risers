@@ -75,7 +75,7 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>在桌面養一隻隨時互動的小萌貓 | 2026-11-23<br><sub>6.6 天</sub> | 851 | 128.6 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>趕在別人發現前，快速找出系統漏洞 | 2026-11-22<br><sub>7.0 天</sub> | 862 | 123.8 |
 | 9 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)<br>把任何遊戲逆向移植並保證每幀手感一致 | 2026-11-25<br><sub>4.4 天</sub> | 515 | 117.5 |
-| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>在您自己的電腦上為 AI 代理運行許多輕量級沙盒 Linux 桌面：microVM、MCP 工具和即時主控台 | 2026-11-27<br><sub>2.1 天</sub> | 196 | 91.2 |
+| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>想跑多個代理，在電腦分配沙箱桌面 | 2026-11-27<br><sub>2.1 天</sub> | 196 | 91.2 |
 
 <details>
 <summary>本榜星號歷史曲線</summary>
@@ -272,7 +272,7 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 
 | # | 專案 | 建立時間（UTC） | 總星號 | 星號/天 |
 |---|---|---|---:|---:|
-| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>一個快速、支援續傳的 Telegram 下載器、上傳器和匯出器，使用 Rust 編寫。命令行工具和全螢幕 TUI。 | 2026-11-26<br><sub>3.0 天</sub> | 899 | 304.3 |
+| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>Telegram傳檔案怕中斷，斷點續傳快速載 | 2026-11-26<br><sub>3.0 天</sub> | 899 | 304.3 |
 | 2 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>工作流程太散，一個工作台幫你加速搞定 | 2026-11-24<br><sub>5.0 天</sub> | 176 | 35.0 |
 | 3 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>視覺質檢與瀏覽器自動化Pursr測試工具 | 2026-11-26<br><sub>2.7 天</sub> | 212 | 79.0 |
 | 4 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>各類系統執行庫檢查部署與管理工具 | 2026-11-26<br><sub>2.7 天</sub> | 210 | 78.5 |
