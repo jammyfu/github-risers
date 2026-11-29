@@ -68,14 +68,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 |---|---|---|---:|---:|
 | 1 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>純粋なアセンブリでLLMを直接動かして学習 | 2026-11-25<br><sub>4.3 日</sub> | 3,489 | 801.9 |
 | 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>コーディングエージェントをゲーム開発者に変える | 2026-11-25<br><sub>4.2 日</sub> | 3,311 | 784.4 |
-| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | 2026-11-26<br><sub>2.9 日</sub> | 1,613 | 552.9 |
+| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>データブローカーへ削除やオプトアウトの申請を代行 | 2026-11-26<br><sub>2.9 日</sub> | 1,613 | 552.9 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>メディアをローカルで管理しAIと連携 | 2026-11-26<br><sub>2.9 日</sub> | 1,079 | 367.7 |
 | 5 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>プロンプトを検証済みの本番向けコードに変換するスキル | 2026-11-23<br><sub>6.2 日</sub> | 2,170 | 350.0 |
 | 6 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>設計図のように動く3D解説ページを描くスキル | 2026-11-25<br><sub>4.3 日</sub> | 622 | 145.7 |
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>画面上に常駐するデスクトップペット猫 | 2026-11-23<br><sub>6.6 日</sub> | 851 | 128.6 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>誰かに突かれる前に、脆弱性をすばやく見つける | 2026-11-22<br><sub>7.0 日</sub> | 862 | 123.8 |
 | 9 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)<br>あらゆるゲームを別エンジンに完全再現移植 | 2026-11-25<br><sub>4.4 日</sub> | 515 | 117.5 |
-| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console | 2026-11-27<br><sub>2.1 日</sub> | 196 | 91.2 |
+| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>PC上でAIエージェント用Linuxデスクトップを実行 | 2026-11-27<br><sub>2.1 日</sub> | 196 | 91.2 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -272,7 +272,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | 2026-11-26<br><sub>3.0 日</sub> | 899 | 304.3 |
+| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>中断再開に対応した高速Telegramダウンローダー | 2026-11-26<br><sub>3.0 日</sub> | 899 | 304.3 |
 | 2 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity 2.0のワークフローを一括加速 | 2026-11-24<br><sub>5.0 日</sub> | 176 | 35.0 |
 | 3 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>ブラウザ自動化と視覚的QAを行うMCPツール | 2026-11-26<br><sub>2.7 日</sub> | 212 | 79.0 |
 | 4 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>各種ランタイムの確認・導入・管理を行うツール | 2026-11-26<br><sub>2.7 日</sub> | 210 | 78.5 |

@@ -68,14 +68,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 |---|---|---|---:|---:|
 | 1 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>Run and train an LLM directly in pure assembly | 2026-11-25<br><sub>4.3 d</sub> | 3,489 | 801.9 |
 | 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>Turn your coding agents into game developers | 2026-11-25<br><sub>4.2 d</sub> | 3,311 | 784.4 |
-| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | 2026-11-26<br><sub>2.9 d</sub> | 1,613 | 552.9 |
+| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>Send opt-out and deletion requests to data brokers for you | 2026-11-26<br><sub>2.9 d</sub> | 1,613 | 552.9 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>Download and organize media locally for your AI | 2026-11-26<br><sub>2.9 d</sub> | 1,079 | 367.7 |
 | 5 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>Turn your prompts into formally verified production code | 2026-11-23<br><sub>6.2 d</sub> | 2,170 | 350.0 |
 | 6 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>Draw interactive 3D explainers like engineering blueprints | 2026-11-25<br><sub>4.3 d</sub> | 622 | 145.7 |
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>Keep a live native desktop pet on your screen | 2026-11-23<br><sub>6.6 d</sub> | 851 | 128.6 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>Find vulnerabilities before anyone else does | 2026-11-22<br><sub>7.0 d</sub> | 862 | 123.8 |
 | 9 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)<br>Rebuild any game in another engine with identical play | 2026-11-25<br><sub>4.4 d</sub> | 515 | 117.5 |
-| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console | 2026-11-27<br><sub>2.1 d</sub> | 196 | 91.2 |
+| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>Run sandboxed Linux desktops for AI agents on your computer | 2026-11-27<br><sub>2.1 d</sub> | 196 | 91.2 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -272,7 +272,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | 2026-11-26<br><sub>3.0 d</sub> | 899 | 304.3 |
+| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>Fast, resumable Telegram downloads and uploads | 2026-11-26<br><sub>3.0 d</sub> | 899 | 304.3 |
 | 2 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Accelerate your Antigravity 2.0 workflow in one place | 2026-11-24<br><sub>5.0 d</sub> | 176 | 35.0 |
 | 3 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>Browser automation and visual QA testing tool with MCP | 2026-11-26<br><sub>2.7 d</sub> | 212 | 79.0 |
 | 4 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>Tool to inspect, deploy, and manage system runtimes | 2026-11-26<br><sub>2.7 d</sub> | 210 | 78.5 |

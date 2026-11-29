@@ -119,25 +119,25 @@
 |---|---|---|
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 在裸機上用純組合語言跑模型推理 | 基於 100% 純 x86-64 NASM 組合語言的 Qwen3-0.6B 推論 (12 KB)、裸機可開機 OS (22 KB)，以及帶有即時點字 TUI 的從零開始 Mini-GPT 訓練器 (32 KB)… |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | 讓程式碼代理直接幫你做遊戲 | 超級遊戲代理 —— 面向 AI 代理的 Unity &amp; Unreal，擁有 100+ 款可二創的熱門遊戲。將 20+ 個編程代理 (Claude Code, Codex, DeepSeek, etc.) 轉變為… |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |  | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. |
+| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 替你向資料經紀商申請退出並刪除資料 | f*ck_data_brokers.py 是一個免費、開源的 Python 腳本，代表您向數據經紀人發送退出和刪除請求。 |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | 把媒體下載到本機管理，隨時連上 AI | 適用於 macOS、Windows 與 Linux 的本機媒體下載器和媒體庫，配有瀏覽器擴充功能以及用於 AI 助手的 MCP 伺服器 |
 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 寫好的提示詞，直接變成可用正式程式碼 | 100x 是由前 Cursor 工程師製作的技能，可將提示詞轉換為經過形式化驗證、可用於生產環境的程式碼 |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 像工程圖紙一樣畫出互動式3D說明頁 | Inkworks：一個用於生成類似工程圖紙風格的互動式 3D 原理展示頁面的代理技能。 |
 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 在桌面養一隻隨時互動的小萌貓 | KuroCat — 免費開源原生桌面貓咪寵物 &amp; OBS 疊加層（Bongo Cat 替代品，Swift/C++，802 KB）｜開源免費原生桌面萌貓（全平台 macOS·Win·Linux·UOS / 2.5D轉頭捕獵 /… |
 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 趕在別人發現前，快速找出系統漏洞 | 在別人之前找出漏洞。一款快速且 100% Rust 編寫的漏洞掃描器：支援 XSS、SQL 注入、外洩的密鑰、依賴項 CVE 以及 AI 代理設定。 |
 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | 把任何遊戲逆向移植並保證每幀手感一致 | 逆向工程任何遊戲，在任何引擎中重建它（web、Rust、Godot），並逐幀證明重建版本具有相同的玩法。在公開的 GAME.md… 中提供行為規範 |
-| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) |  | Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console |
+| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) |  | 在您自己的電腦上為 AI 代理運行許多輕量級沙盒 Linux 桌面：microVM、MCP 工具和即時主控台 |
 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 刪掉多餘程式碼，測試通過才保留 | 程式碼更少，測試照樣通過：刪除任何程式碼庫中的無用程式碼、檔案、依賴項與資源，且僅在自身測試依然通過時保留每次刪減。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 找不到客戶？開源從地圖搜店到談單收款 | 從 Google Maps 到 Pix 的開源客戶開拓：在 Maps 上尋找商家，為每家生成帶名稱的預覽網站，在 WhatsApp 上溝通並透過 Pix、Mercado P… 收款 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 用類腦神經訊號引導代理玩生存遊戲 | 面向 LLM 代理的生物訊號引導強化學習：在 Godot 生存遊戲中將離線類器官神經記錄作為策略輸入，並進行配對評估。 |
-| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) |  | SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys. |
+| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) |  | 帶有 MCP 伺服器的 SEO 和 AI 可見度平台。使用您自己的提供商金鑰在 Cloudflare 上自託管。 |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 讓 AI 代理掌握依據證據推進研究的技能 | 用於證據驅動型研究、實驗和有界最佳化的便攜式代理技能 |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) |  | The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 面向人類與 AI 代理的螢幕錄影工具 | AI 原生螢幕錄製工具。錄製您的螢幕並講話；與您分享的人以及您的 AI 代理都能獲取它。 |
 | [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | Seedance與Flash影片Python開發工具包 | 適用於 Seedance 與 Flash 的 Python SDK：文/圖生影片、參考、編輯、延伸、原生 4K |
 | [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大型語言模型介面結構化資料集 | Pro LLM API Hub：大型語言模型介面結構化資料集 |
 | [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 輕量級開放式路由工具 | OmniRoute Explorer：輕量級開放存取路由工具 |
 | [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 互動式程式庫架構導覽與測驗 | Grand Tour：互動式程式碼庫架構導覽與驗證測驗 |
-| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) |  | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. |
+| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) |  | 一個快速、支援續傳的 Telegram 下載器、上傳器和匯出器，使用 Rust 編寫。命令行工具和全螢幕 TUI。 |
 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | 工作流程太散，一個工作台幫你加速搞定 | Antigravity Max (agy-max)：適用於 Google Antigravity 2.0 的一體化旗艦工作台 - 內建 agy-fast 加速器、Codex 風格的 search/Git/goals 工作流程、Pri… |
 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 視覺質檢與瀏覽器自動化Pursr測試工具 | Pursr QA Tool：視覺化 QA、瀏覽器自動化、無障礙稽核、螢幕截圖比對與 MCP 工具 |
 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各類系統執行庫檢查部署與管理工具 | Runtime Forge：檢查、部署、重新整理或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |

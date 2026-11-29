@@ -68,14 +68,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 |---|---|---|---:|---:|
 | 1 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>用纯汇编直接运行和训练大模型 | 2026-11-25<br><sub>4.3 天</sub> | 3,489 | 801.9 |
 | 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>让代码智能体直接帮你做游戏 | 2026-11-25<br><sub>4.2 天</sub> | 3,311 | 784.4 |
-| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | 2026-11-26<br><sub>2.9 天</sub> | 1,613 | 552.9 |
+| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>替你向数据经纪人申请退出并删除数据 | 2026-11-26<br><sub>2.9 天</sub> | 1,613 | 552.9 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>把媒体下载到本地管理，随时连上 AI | 2026-11-26<br><sub>2.9 天</sub> | 1,079 | 367.7 |
 | 5 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>写好的提示词，直接变成可用正式代码 | 2026-11-23<br><sub>6.2 天</sub> | 2,170 | 350.0 |
 | 6 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>像工程图纸一样画出交互式3D说明页 | 2026-11-25<br><sub>4.3 天</sub> | 622 | 145.7 |
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>在桌面养一只随时互动的小萌猫 | 2026-11-23<br><sub>6.6 天</sub> | 851 | 128.6 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>赶在别人发现前，快速找出系统漏洞 | 2026-11-22<br><sub>7.0 天</sub> | 862 | 123.8 |
 | 9 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)<br>把任何游戏逆向移植并保证每帧手感一致 | 2026-11-25<br><sub>4.4 天</sub> | 515 | 117.5 |
-| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console | 2026-11-27<br><sub>2.1 天</sub> | 196 | 91.2 |
+| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>在您自己的计算机上为 AI 智能体运行许多轻量级沙盒 Linux 桌面：microVM、MCP 工具和实时控制台 | 2026-11-27<br><sub>2.1 天</sub> | 196 | 91.2 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -272,7 +272,7 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | 2026-11-26<br><sub>3.0 天</sub> | 899 | 304.3 |
+| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>一个快速、支持断点续传的 Telegram 下载器、上传器和导出器，使用 Rust 编写。命令行工具和全屏 TUI。 | 2026-11-26<br><sub>3.0 天</sub> | 899 | 304.3 |
 | 2 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>工作流太散，一个工作台帮你加速搞定 | 2026-11-24<br><sub>5.0 天</sub> | 176 | 35.0 |
 | 3 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>视觉质检与浏览器自动化Pursr测试工具 | 2026-11-26<br><sub>2.7 天</sub> | 212 | 79.0 |
 | 4 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>各类系统运行库检查部署与管理工具 | 2026-11-26<br><sub>2.7 天</sub> | 210 | 78.5 |

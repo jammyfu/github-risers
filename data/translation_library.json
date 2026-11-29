@@ -1182,6 +1182,21 @@
         }
       }
     },
+    "CodeGeek04/agent-desktop-fleet": {
+      "3ce63e53f706": {
+        "src": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+        "zh-Hans": "在您自己的计算机上为 AI 智能体运行许多轻量级沙盒 Linux 桌面：microVM、MCP 工具和实时控制台",
+        "seen": "2026-11-30",
+        "zh-Hant": "在您自己的電腦上為 AI 代理運行許多輕量級沙盒 Linux 桌面：microVM、MCP 工具和即時主控台",
+        "ja": "お使いのコンピューター上で AI エージェント用の軽量でサンドボックス化された多数の Linux デスクトップを実行：microVM、MCP ツール、ライブコンソール",
+        "ko": "자신의 컴퓨터에서 AI 에이전트를 위한 경량 샌드박스 Linux 데스크톱을 다수 실행: microVM, MCP 도구 및 라이브 콘솔",
+        "hook": {
+          "en": "Run sandboxed Linux desktops for AI agents on your computer",
+          "ja": "PC上でAIエージェント用Linuxデスクトップを実行",
+          "ko": "내 PC에서 AI 에이전트용 Linux 데스크톱 실행"
+        }
+      }
+    },
     "Codeonshovel/microsoft-365": {
       "5c6621c10de4": {
         "src": "Microsoft 365 Professional Desktop Utility Configuration - Full working installer for seamless setup and operation.",
@@ -4802,6 +4817,21 @@
         }
       }
     },
+    "ankurmans/caldrin-search-oss": {
+      "ef2aee159ac7": {
+        "src": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+        "zh-Hans": "带有 MCP 服务器的 SEO 和 AI 可见性平台。使用您自己的提供商密钥在 Cloudflare 上自托管。",
+        "seen": "2026-11-30",
+        "zh-Hant": "帶有 MCP 伺服器的 SEO 和 AI 可見度平台。使用您自己的提供商金鑰在 Cloudflare 上自託管。",
+        "ja": "MCP サーバーを備えた SEO および AI 可視性プラットフォーム。独自のプロバイダーキーを使用して Cloudflare 上でセルフホスト可能。",
+        "ko": "MCP 서버를 갖춘 SEO 및 AI 가시성 플랫폼. 자체 제공업체 키를 사용하여 Cloudflare에서 셀프 호스팅하세요.",
+        "hook": {
+          "en": "Self-host an SEO and AI visibility platform on Cloudflare",
+          "ja": "CloudflareでSEOとAIの可視性基盤を自前運用",
+          "ko": "Cloudflare 기반 자체 호스팅 SEO·AI 도구"
+        }
+      }
+    },
     "anonnerdfrenzy/survival-llm": {
       "a758c5dca530": {
         "src": "A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer.",
@@ -5057,6 +5087,21 @@
           "zh-Hant": "想讓代理操作工具？放進沙盒裡執行",
           "ja": "エージェントでツールを動かす？サンドボックスで実行",
           "ko": "에이전트로 도구를 다루고 싶다면? 샌드박스에서 실행"
+        }
+      }
+    },
+    "beautifulrem/tdl-next": {
+      "50758f050220": {
+        "src": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+        "zh-Hans": "一个快速、支持断点续传的 Telegram 下载器、上传器和导出器，使用 Rust 编写。命令行工具和全屏 TUI。",
+        "seen": "2026-11-30",
+        "zh-Hant": "一個快速、支援續傳的 Telegram 下載器、上傳器和匯出器，使用 Rust 編寫。命令行工具和全螢幕 TUI。",
+        "ja": "Rust で書かれた、高速でレジューム可能な Telegram ダウンローダー、アップローダー、エクスポーター。コマンドラインツールとフルスクリーン TUI。",
+        "ko": "Rust로 작성된 빠르고 이어받기가 가능한 Telegram 다운로더, 업로더 및 내보내기 도구. 명령줄 도구 및 전체 화면 TUI.",
+        "hook": {
+          "en": "Fast, resumable Telegram downloads and uploads",
+          "ja": "中断再開に対応した高速Telegramダウンローダー",
+          "ko": "이어받기를 지원하는 빠른 Telegram 다운로더"
         }
       }
     },
@@ -5603,6 +5648,23 @@
           "ko": "Claude에게 장기 기억을 주는 10가지 방법 비교",
           "zh-Hans": "想给 Claude 长期记忆？对比 10 种方法",
           "zh-Hant": "想給 Claude 長期記憶？對比 10 種方法"
+        }
+      }
+    },
+    "clipy-recorder/clipy": {
+      "5e17e1ccade3": {
+        "src": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+        "zh-Hans": "AI 原生屏幕录制工具。录制您的屏幕并讲话；与您分享的人以及您的 AI 智能体都能获取它。",
+        "seen": "2026-11-30",
+        "zh-Hant": "AI 原生螢幕錄製工具。錄製您的螢幕並講話；與您分享的人以及您的 AI 代理都能獲取它。",
+        "ja": "AI ネイティブの画面録画ツール。画面を録画して話すだけで、共有相手も AI エージェントも両方それを受け取れます。",
+        "ko": "AI 네이티브 화면 녹화기. 화면을 녹화하고 말하세요; 공유한 사람들과 AI 에이전트 모두가 이를 가져갑니다.",
+        "hook": {
+          "en": "AI screen recorder for people and AI agents",
+          "zh-Hans": "面向人和 AI 智能体的屏幕录制工具",
+          "zh-Hant": "面向人類與 AI 代理的螢幕錄影工具",
+          "ja": "人とAIエージェント向けの画面録画ツール",
+          "ko": "사람과 AI 에이전트를 위한 화면 녹화 도구"
         }
       }
     },
@@ -6297,6 +6359,21 @@
       }
     },
     "gary23w/f-ck_data_brokers": {
+      "7b5a3467e1c8": {
+        "src": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "zh-Hans": "f*ck_data_brokers.py 是一个免费、开源的 Python 脚本，代表您向数据经纪人发送退出和删除请求。",
+        "seen": "2026-11-30",
+        "zh-Hant": "f*ck_data_brokers.py 是一個免費、開源的 Python 腳本，代表您向數據經紀人發送退出和刪除請求。",
+        "ja": "f*ck_data_brokers.py は、あなたに代わってデータブローカーにオプトアウトおよび削除リクエストを送信する無料のオープンソース Python スクリプトです。",
+        "ko": "f*ck_data_brokers.py는 귀하를 대신하여 데이터 브로커에게 거부(opt-out) 및 삭제 요청을 보내는 무료 오픈 소스 Python 스크립트입니다.",
+        "hook": {
+          "en": "Send opt-out and deletion requests to data brokers for you",
+          "zh-Hans": "替你向数据经纪人申请退出并删除数据",
+          "zh-Hant": "替你向資料經紀商申請退出並刪除資料",
+          "ja": "データブローカーへ削除やオプトアウトの申請を代行",
+          "ko": "데이터 브로커에게 삭제와 제외 요청을 대신 전송"
+        }
+      },
       "a0732b2ea414": {
         "src": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
         "zh-Hans": "fck_data_brokers.py 是一个免费的开源 Python 脚本，代表你向数据经纪商发送退出和删除请求。",

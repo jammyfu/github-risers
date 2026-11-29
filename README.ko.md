@@ -68,14 +68,14 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 |---|---|---|---:|---:|
 | 1 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>순수 어셈블리로 LLM을 직접 실행하고 학습 | 2026-11-25<br><sub>4.3일</sub> | 3,489 | 801.9 |
 | 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>코딩 에이전트를 게임 개발자로 전환 | 2026-11-25<br><sub>4.2일</sub> | 3,311 | 784.4 |
-| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | 2026-11-26<br><sub>2.9일</sub> | 1,613 | 552.9 |
+| 3 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>데이터 브로커에게 삭제와 제외 요청을 대신 전송 | 2026-11-26<br><sub>2.9일</sub> | 1,613 | 552.9 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>미디어를 로컬에 저장하고 AI로 연결 | 2026-11-26<br><sub>2.9일</sub> | 1,079 | 367.7 |
 | 5 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)<br>프롬프트를 정식 검증된 상용 수준 코드로 완성하는 스킬 | 2026-11-23<br><sub>6.2일</sub> | 2,170 | 350.0 |
 | 6 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>설계도처럼 움직이는 3D 설명 페이지를 그리는 스킬 | 2026-11-25<br><sub>4.3일</sub> | 622 | 145.7 |
 | 7 | [chanke17/KuroCat](https://github.com/chanke17/KuroCat)<br>화면에 띄워두고 함께하는 데스크톱 고양이 | 2026-11-23<br><sub>6.6일</sub> | 851 | 128.6 |
 | 8 | [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)<br>남들이 찾기 전에 취약점을 빠르게 찾아내기 | 2026-11-22<br><sub>7.0일</sub> | 862 | 123.8 |
 | 9 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)<br>어떤 게임이든 다른 엔진으로 똑같이 재구현 | 2026-11-25<br><sub>4.4일</sub> | 515 | 117.5 |
-| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console | 2026-11-27<br><sub>2.1일</sub> | 196 | 91.2 |
+| 10 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet)<br>내 PC에서 AI 에이전트용 Linux 데스크톱 실행 | 2026-11-27<br><sub>2.1일</sub> | 196 | 91.2 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>
@@ -272,7 +272,7 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
-| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI. | 2026-11-26<br><sub>3.0일</sub> | 899 | 304.3 |
+| 1 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>이어받기를 지원하는 빠른 Telegram 다운로더 | 2026-11-26<br><sub>3.0일</sub> | 899 | 304.3 |
 | 2 | [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max)<br>Antigravity 2.0 워크플로를 한곳에서 가속 | 2026-11-24<br><sub>5.0일</sub> | 176 | 35.0 |
 | 3 | [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool)<br>브라우저 자동화 및 시각적 QA 지원 MCP 도구 | 2026-11-26<br><sub>2.7일</sub> | 212 | 79.0 |
 | 4 | [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge)<br>런타임 점검, 배포 및 관리를 위한 도구 | 2026-11-26<br><sub>2.7일</sub> | 210 | 78.5 |
