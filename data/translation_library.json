@@ -4830,7 +4830,9 @@
         "hook": {
           "en": "Self-host an SEO and AI visibility platform on Cloudflare",
           "ja": "CloudflareでSEOとAIの可視性基盤を自前運用",
-          "ko": "Cloudflare 기반 자체 호스팅 SEO·AI 도구"
+          "ko": "Cloudflare 기반 자체 호스팅 SEO·AI 도구",
+          "zh-Hans": "怕AI搜不到你？用自己的密钥管好曝光",
+          "zh-Hant": "怕AI找不到你？用自己的金鑰顧好曝光"
         }
       }
     },

@@ -130,7 +130,7 @@
 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 删掉冗余代码，测试能通过才保留 | 代码更少，测试照样通过：删除任何代码库中的无用代码、文件、依赖项和资源，且仅在自身测试依然通过时保留每次删减。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 找不到客户？开源从地图搜店到聊单收款 | 从 Google Maps 到 Pix 的开源客户开拓：在 Maps 上寻找商家，为每家生成带名称的预览网站，在 WhatsApp 上沟通并通过 Pix、Mercado P… 收款 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 用类脑神经信号训练智能体打生存游戏 | 面向 LLM 智能体的生物信号引导强化学习：在 Godot 生存游戏中将离线类器官神经记录作为策略输入，并进行配对评估。 |
-| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) |  | 带有 MCP 服务器的 SEO 和 AI 可见性平台。使用您自己的提供商密钥在 Cloudflare 上自托管。 |
+| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 怕AI搜不到你？用自己的密钥管好曝光 | 带有 MCP 服务器的 SEO 和 AI 可见性平台。使用您自己的提供商密钥在 Cloudflare 上自托管。 |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 让 AI 智能体掌握靠证据推进研究的技能 | 用于证据驱动型研究、实验和有界优化的便携式智能体技能 |
 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 面向人和 AI 智能体的屏幕录制工具 | AI 原生屏幕录制工具。录制您的屏幕并讲话；与您分享的人以及您的 AI 智能体都能获取它。 |
 | [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | Seedance与Flash视频Python开发工具包 | 适用于 Seedance 和 Flash 的 Python SDK：文/图生视频、参考、编辑、扩展、原生 4K |

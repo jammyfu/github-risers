@@ -130,7 +130,7 @@
 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 刪掉多餘程式碼，測試通過才保留 | 程式碼更少，測試照樣通過：刪除任何程式碼庫中的無用程式碼、檔案、依賴項與資源，且僅在自身測試依然通過時保留每次刪減。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 找不到客戶？開源從地圖搜店到談單收款 | 從 Google Maps 到 Pix 的開源客戶開拓：在 Maps 上尋找商家，為每家生成帶名稱的預覽網站，在 WhatsApp 上溝通並透過 Pix、Mercado P… 收款 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 用類腦神經訊號引導代理玩生存遊戲 | 面向 LLM 代理的生物訊號引導強化學習：在 Godot 生存遊戲中將離線類器官神經記錄作為策略輸入，並進行配對評估。 |
-| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) |  | 帶有 MCP 伺服器的 SEO 和 AI 可見度平台。使用您自己的提供商金鑰在 Cloudflare 上自託管。 |
+| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 怕AI找不到你？用自己的金鑰顧好曝光 | 帶有 MCP 伺服器的 SEO 和 AI 可見度平台。使用您自己的提供商金鑰在 Cloudflare 上自託管。 |
 | [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 讓 AI 代理掌握依據證據推進研究的技能 | 用於證據驅動型研究、實驗和有界最佳化的便攜式代理技能 |
 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 面向人類與 AI 代理的螢幕錄影工具 | AI 原生螢幕錄製工具。錄製您的螢幕並講話；與您分享的人以及您的 AI 代理都能獲取它。 |
 | [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | Seedance與Flash影片Python開發工具包 | 適用於 Seedance 與 Flash 的 Python SDK：文/圖生影片、參考、編輯、延伸、原生 4K |
