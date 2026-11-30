@@ -7978,7 +7978,9 @@
         "hook": {
           "en": "Suno AI Windows x64 Portable, local WebUI",
           "ja": "Suno AI ローカル WebUI ポータブル版",
-          "ko": "Suno AI 로컬 WebUI 포터블 패키지"
+          "ko": "Suno AI 로컬 WebUI 포터블 패키지",
+          "zh-Hans": "Suno AI本地WebUI便携版",
+          "zh-Hant": "Suno AI本機WebUI可攜版"
         }
       }
     },

@@ -136,7 +136,7 @@
 | [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) | Kohya SS GUI Windows 本機便攜版 | Kohya SS GUI，Kohya SS GUI Windows x64 Portable，Kohya SS GUI 本機 AI WebUI FP8 CUDA Download，Kohya SS Gui 本機 AI |
 | [gateway5508/wan-2-1-video-ai-webui-x64](https://github.com/gateway5508/wan-2-1-video-ai-webui-x64) | Wan 2.1 Video AI Windows 本機便攜版 | Wan 2.1 Video AI，Wan 2.1 Video AI Windows x64 Portable，Wan 2.1 Video AI 本機 AI WebUI FP8 CUDA Download，Wan 2 1 Video AI Webui |
 | [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) | Dify AI Windows 本機便攜版 | Dify AI，Dify AI Windows x64 便攜版，Dify AI 本機 AI WebUI FP8 CUDA 下載，Dify AI Webui |
-| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) |  | Suno AI，Suno AI Windows x64 便攜版，Suno AI 本機 AI WebUI FP8 CUDA 下載，Suno AI Fp8 |
+| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) | Suno AI本機WebUI可攜版 | Suno AI，Suno AI Windows x64 便攜版，Suno AI 本機 AI WebUI FP8 CUDA 下載，Suno AI Fp8 |
 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 市場事件太分散？統一整理成一條記錄 | 開源市場事件引擎。Solana、Robinhood Chain 與檔案匯入整合成單條記錄：主體、操作、資產、時間，以及可重新計算的證明。 |
 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Telegram傳檔案怕中斷，斷點續傳快速載 | 一個快速、支援續傳的 Telegram 下載器、上傳器和匯出器，使用 Rust 編寫。命令行工具和全螢幕 TUI。 |
 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 想做更大的壓縮檔？不用填充無效資料 | 不壓縮包 Evihcra：生成更大的標準壓縮包，不填充無效數據。C++ / Win32 + GDI+ / CLI。 |
