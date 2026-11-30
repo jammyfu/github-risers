@@ -272,13 +272,13 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>开源市场事件引擎。Solana、Robinhood Chain 与文件导入整合成单条记录：主体、操作、资产、时间，以及可重新计算的证明。 | 2026-11-30<br><sub>1.0 天</sub> | 494 | 494.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>市场事件太分散？统一整理成一条记录 | 2026-11-30<br><sub>1.0 天</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>Telegram传文件怕中断，断点续传快速下 | 2026-11-26<br><sub>4.1 天</sub> | 1,213 | 294.7 |
-| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3 天</sub> | 238 | 102.0 |
-| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot，GMGN Sniper Bot 交易机器人，GMGN Sniper Bot 狙击机器人 跟单交易 MEV CLI，Gmgn Sniper Bot Mev 开源 | 2026-11-30<br><sub>1.0 天</sub> | 305 | 305.0 |
-| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot，BullX Neo Bot 交易机器人，BullX Neo Bot 狙击机器人 跟单交易 MEV CLI，Bullx Neo Bot Cli 开源 | 2026-11-29<br><sub>1.0 天</sub> | 276 | 276.0 |
-| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易机器人，Hyperliquid Trading Bot 狙击机器人 跟单交易 MEV CLI，Hyperliquid Trading Bot Mev 开源 | 2026-11-30<br><sub>1.0 天</sub> | 272 | 272.0 |
-| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot，Pump.fun Volume Bot 交易机器人，Pump.fun Volume Bot 狙击机器人 跟单交易 MEV CLI，Pump Fun Volume Bot Mev 开源 | 2026-11-30<br><sub>1.0 天</sub> | 220 | 220.0 |
+| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>想做更大的压缩包？不用填充无效数据 | 2026-11-28<br><sub>2.3 天</sub> | 238 | 102.0 |
+| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot 开源 MEV 交易 CLI | 2026-11-30<br><sub>1.0 天</sub> | 305 | 305.0 |
+| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot 开源 MEV 交易 CLI | 2026-11-29<br><sub>1.0 天</sub> | 276 | 276.0 |
+| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot 开源 MEV CLI | 2026-11-30<br><sub>1.0 天</sub> | 272 | 272.0 |
+| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot 开源 MEV CLI | 2026-11-30<br><sub>1.0 天</sub> | 220 | 220.0 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -943,7 +943,7 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 | 3 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design)<br>基于Illustrator的Kalin矢量图工作流 | 2026-11-27<br><sub>3.2 天</sub> | 178 | 55.9 |
 | 4 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio)<br>精选数字绘画与插画的 Krita 工作区 | 2026-11-27<br><sub>3.2 天</sub> | 177 | 55.6 |
 | 5 | [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design)<br>After Effects 模块化节点动效工作流 | 2026-11-27<br><sub>3.2 天</sub> | 176 | 55.2 |
-| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: 适用于 Windows 10/11 的基于矢量的鼓合成插件，具有谐波分音编辑、内置瞬态塑形、单分音音高和电平… | 2026-11-25<br><sub>5.0 天</sub> | 144 | 28.8 |
+| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura Windows 鼓合成插件 | 2026-11-25<br><sub>5.0 天</sub> | 144 | 28.8 |
 
 <details>
 <summary>本榜星标历史曲线</summary>

@@ -118,7 +118,7 @@
 | 專案 | 表裡的一句話 | 完整介紹 |
 |---|---|---|
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 替你向資料經紀商申請退出並刪除資料 | f*ck_data_brokers.py 是一個免費、開源的 Python 腳本，代表您向數據經紀人發送退出和刪除請求。 |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 讓代理帶你做出第一款遊戲 | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 讓代理帶你做出第一款遊戲 | 超級遊戲代理 — 用 AI 發布你的第一款 $100K 遊戲。適用於 20+ 編程代理 (Claude Code, Codex, DeepSeek) 的 Unity &amp; Unreal，擁有 100+ 款熱門遊戲供 rem… |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 在裸機上用純組合語言跑模型推理 | 基於 100% 純 x86-64 NASM 組合語言的 Qwen3-0.6B 推論 (12 KB)、裸機可開機 OS (22 KB)，以及帶有即時點字 TUI 的從零開始 Mini-GPT 訓練器 (32 KB)… |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | 把媒體下載到本機管理，隨時連上 AI | 適用於 macOS、Windows 與 Linux 的本機媒體下載器和媒體庫，配有瀏覽器擴充功能以及用於 AI 助手的 MCP 伺服器 |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 像工程圖紙一樣畫出互動式3D說明頁 | Inkworks：一個用於生成類似工程圖紙風格的互動式 3D 原理展示頁面的代理技能。 |
@@ -129,21 +129,21 @@
 | [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套圖示，按你的設計風格畫整套 | 繪製與你的設計系統相符合的自創圖示庫的代理技能（React、Vue、Svelte、React Native、SVG）。 |
 | [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 怕AI找不到你？用自己的金鑰顧好曝光 | 帶有 MCP 伺服器的 SEO 和 AI 可見度平台。使用您自己的提供商金鑰在 Cloudflare 上自託管。 |
 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | 面向代理的網頁設計技能與介面檢查工具 | 面向 AI 編程代理的通用防劣質網頁設計技能、規則、參考 token 與自動化 UI linter |
-| [elderrampart/automatic1111-local-ai](https://github.com/elderrampart/automatic1111-local-ai) |  | Automatic1111，Automatic1111 Windows x64 Portable，Automatic1111 本機 AI WebUI FP8 CUDA Download，Automatic1111 本機 AI |
-| [closure5573/facefusion-fp8](https://github.com/closure5573/facefusion-fp8) |  | FaceFusion，FaceFusion Windows x64 Portable，FaceFusion 本機 AI WebUI FP8 CUDA Download，Facefusion Fp8 |
-| [protobufrafters13/fooocus-fp8](https://github.com/protobufrafters13/fooocus-fp8) |  | Fooocus，Fooocus Windows x64 Portable，Fooocus 本機 AI WebUI FP8 CUDA Download，Fooocus Fp8 |
-| [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) |  | Roop Unleashed，Roop Unleashed Windows x64 Portable，Roop Unleashed 本機 AI WebUI FP8 CUDA Download，Roop Unleashed 本機 AI |
-| [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) |  | Kohya SS GUI，Kohya SS GUI Windows x64 Portable，Kohya SS GUI 本機 AI WebUI FP8 CUDA Download，Kohya SS Gui 本機 AI |
-| [gateway5508/wan-2-1-video-ai-webui-x64](https://github.com/gateway5508/wan-2-1-video-ai-webui-x64) |  | Wan 2.1 Video AI，Wan 2.1 Video AI Windows x64 Portable，Wan 2.1 Video AI 本機 AI WebUI FP8 CUDA Download，Wan 2 1 Video AI Webui |
-| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) |  | Dify AI，Dify AI Windows x64 便攜版，Dify AI 本機 AI WebUI FP8 CUDA 下載，Dify AI Webui |
+| [elderrampart/automatic1111-local-ai](https://github.com/elderrampart/automatic1111-local-ai) | Automatic1111 Windows 本機便攜版 | Automatic1111，Automatic1111 Windows x64 Portable，Automatic1111 本機 AI WebUI FP8 CUDA Download，Automatic1111 本機 AI |
+| [closure5573/facefusion-fp8](https://github.com/closure5573/facefusion-fp8) | FaceFusion Windows 本機便攜版 | FaceFusion，FaceFusion Windows x64 Portable，FaceFusion 本機 AI WebUI FP8 CUDA Download，Facefusion Fp8 |
+| [protobufrafters13/fooocus-fp8](https://github.com/protobufrafters13/fooocus-fp8) | Fooocus Windows 本機便攜版 | Fooocus，Fooocus Windows x64 Portable，Fooocus 本機 AI WebUI FP8 CUDA Download，Fooocus Fp8 |
+| [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) | Roop Unleashed Windows 本機便攜版 | Roop Unleashed，Roop Unleashed Windows x64 Portable，Roop Unleashed 本機 AI WebUI FP8 CUDA Download，Roop Unleashed 本機 AI |
+| [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) | Kohya SS GUI Windows 本機便攜版 | Kohya SS GUI，Kohya SS GUI Windows x64 Portable，Kohya SS GUI 本機 AI WebUI FP8 CUDA Download，Kohya SS Gui 本機 AI |
+| [gateway5508/wan-2-1-video-ai-webui-x64](https://github.com/gateway5508/wan-2-1-video-ai-webui-x64) | Wan 2.1 Video AI Windows 本機便攜版 | Wan 2.1 Video AI，Wan 2.1 Video AI Windows x64 Portable，Wan 2.1 Video AI 本機 AI WebUI FP8 CUDA Download，Wan 2 1 Video AI Webui |
+| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) | Dify AI Windows 本機便攜版 | Dify AI，Dify AI Windows x64 便攜版，Dify AI 本機 AI WebUI FP8 CUDA 下載，Dify AI Webui |
 | [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) |  | Suno AI，Suno AI Windows x64 便攜版，Suno AI 本機 AI WebUI FP8 CUDA 下載，Suno AI Fp8 |
-| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) |  | 開源市場事件引擎。Solana、Robinhood Chain 與檔案匯入整合成單條記錄：主體、操作、資產、時間，以及可重新計算的證明。 |
+| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 市場事件太分散？統一整理成一條記錄 | 開源市場事件引擎。Solana、Robinhood Chain 與檔案匯入整合成單條記錄：主體、操作、資產、時間，以及可重新計算的證明。 |
 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Telegram傳檔案怕中斷，斷點續傳快速載 | 一個快速、支援續傳的 Telegram 下載器、上傳器和匯出器，使用 Rust 編寫。命令行工具和全螢幕 TUI。 |
-| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) |  | 不壓縮包 Evihcra：生成更大的標準壓縮包，不填充無效數據。C++ / Win32 + GDI+ / CLI。 |
-| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) |  | GMGN Sniper Bot，GMGN Sniper Bot 交易機器人，GMGN Sniper Bot 狙擊機器人 跟單交易 MEV CLI，Gmgn Sniper Bot Mev 開源 |
-| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) |  | BullX Neo Bot，BullX Neo Bot 交易機器人，BullX Neo Bot 狙擊機器人 跟單交易 MEV CLI，Bullx Neo Bot Cli 開源 |
-| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) |  | Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易機器人，Hyperliquid Trading Bot 狙擊機器人 跟單交易 MEV CLI，Hyperliquid Trading Bot Mev 開源 |
-| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) |  | Pump.fun Volume Bot，Pump.fun Volume Bot 交易機器人，Pump.fun Volume Bot 狙擊機器人 跟單交易 MEV CLI，Pump Fun Volume Bot Mev 開源 |
+| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 想做更大的壓縮檔？不用填充無效資料 | 不壓縮包 Evihcra：生成更大的標準壓縮包，不填充無效數據。C++ / Win32 + GDI+ / CLI。 |
+| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) | GMGN Sniper Bot 開源 MEV 交易 CLI | GMGN Sniper Bot，GMGN Sniper Bot 交易機器人，GMGN Sniper Bot 狙擊機器人 跟單交易 MEV CLI，Gmgn Sniper Bot Mev 開源 |
+| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) | BullX Neo Bot 開源 MEV 交易 CLI | BullX Neo Bot，BullX Neo Bot 交易機器人，BullX Neo Bot 狙擊機器人 跟單交易 MEV CLI，Bullx Neo Bot Cli 開源 |
+| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) | Hyperliquid Trading Bot 開源 MEV CLI | Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易機器人，Hyperliquid Trading Bot 狙擊機器人 跟單交易 MEV CLI，Hyperliquid Trading Bot Mev 開源 |
+| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) | Pump.fun Volume Bot 開源 MEV CLI | Pump.fun Volume Bot，Pump.fun Volume Bot 交易機器人，Pump.fun Volume Bot 狙擊機器人 跟單交易 MEV CLI，Pump Fun Volume Bot Mev 開源 |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 不執行模型也能排查惡意程式與投毒範本 | 無需運行即可檢查 LLM 模型檔案中的隱藏惡意軟體和投毒聊天範本，並構建 GGUF 檔案的乾淨副本。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 排查程式資安，精準檢測金鑰與污點 | 高精度 Semgrep 資安規則——適用於 Python、JavaScript、Java、PHP 的 146 條污點追蹤和機密檢測規則，涵蓋 75 個提供者。由 Robusta Studi… |
 | [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | 部署資安防護，記錄設定與運作狀態 | 部署 Avast Premium Security Fadalan，然後記錄設定和執行狀態。 |
@@ -163,5 +163,5 @@
 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | 基於Illustrator的Kalin向量圖工作流程 | 使用 Kalin 設計向量插畫，這是一個用於結構化藝術作品的 Illustrator 工作流程。 |
 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio) | 精選數位繪畫與插畫的 Krita 工作區 | Krita Dadelan Art Studio：專為數位繪畫和插畫精心打造的工作區。 |
 | [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design) | After Effects 模組化節點動效工作流程 | 在 After Effects 中透過結構化的節點式合成建構模組化動態設計工作流程。 |
-| [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura) |  | Image Line Sakura: 適用於 Windows 10/11 的基於向量的鼓合成外掛，具有諧波分音編輯、內建暫態塑形、每個分音的音高和電平… |
+| [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura) | Image Line Sakura Windows 鼓合成外掛 | Image Line Sakura: 適用於 Windows 10/11 的基於向量的鼓合成外掛，具有諧波分音編輯、內建暫態塑形、每個分音的音高和電平… |
 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) | 跨平台桌面工作流程自動化工具 | Whalefeed Utility: 用於簡化工作流程自動化的跨平台桌面工具包 |

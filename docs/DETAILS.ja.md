@@ -118,7 +118,7 @@
 | プロジェクト | 表の 1 行 | 完全な説明 |
 |---|---|---|
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | データブローカーへ削除やオプトアウトの申請を代行 | f*ck_data_brokers.py は、あなたに代わってデータブローカーにオプトアウトおよび削除リクエストを送信する無料のオープンソース Python スクリプトです。 |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | AIエージェントでゲームを開発して公開 | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | AIエージェントでゲームを開発して公開 | スーパーゲームエージェント — AIで最初の$100Kゲームをリリース。20+のコーディングエージェント (Claude Code, Codex, DeepSeek) 向けのUnity &amp; Unreal、100+のバイラルゲームをrem… |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 純粋なアセンブリでLLMを直接動かして学習 | 100% 純粋な x86-64 NASM アセンブリによる Qwen3-0.6B 推論 (12 KB)、ベアメタル起動可能 OS (22 KB)、およびライブ点字 TUI を備えたゼロからの Mini-GPT トレーナー (32 KB)… |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | メディアをローカルで管理しAIと連携 | macOS、Windows、Linux向けのローカルメディアダウンローダーおよびライブラリ。ブラウザ拡張機能とAIアシスタント用MCPサーバーを搭載 |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 設計図のように動く3D解説ページを描くスキル | Inkworks: 設計図のように描かれたインタラクティブな 3D 仕組み解説ページを作成するためのエージェントスキル。 |
@@ -135,15 +135,15 @@
 | [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) | Roop Unleashed Windows x64 ポータブル ローカルAI | Roop Unleashed、Roop Unleashed Windows x64 Portable、Roop Unleashed ローカル AI WebUI FP8 CUDA Download、Roop Unleashed ローカル AI |
 | [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) | Kohya SS GUI Windows x64 ポータブル ローカルAI | Kohya SS GUI、Kohya SS GUI Windows x64 Portable、Kohya SS GUI ローカル AI WebUI FP8 CUDA Download、Kohya SS Gui ローカル AI |
 | [gateway5508/wan-2-1-video-ai-webui-x64](https://github.com/gateway5508/wan-2-1-video-ai-webui-x64) | Wan 2.1 Video AI Windows x64 ポータブル WebUI | Wan 2.1 Video AI、Wan 2.1 Video AI Windows x64 Portable、Wan 2.1 Video AI ローカル AI WebUI FP8 CUDA Download、Wan 2 1 Video AI Webui |
-| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) |  | Dify AI、Dify AI Windows x64 ポータブル、Dify AI ローカル AI WebUI FP8 CUDA ダウンロード、Dify AI Webui |
-| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) |  | Suno AI、Suno AI Windows x64 ポータブル、Suno AI ローカル AI WebUI FP8 CUDA ダウンロード、Suno AI Fp8 |
-| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) |  | オープンソースの市場イベントエンジン。Solana、Robinhood Chain、およびファイルインポートが1つのレコードに：主体、アクション、資産、時刻、そして再計算可能な証明。 |
+| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) | Dify AI Windows ローカルポータブル版 | Dify AI、Dify AI Windows x64 ポータブル、Dify AI ローカル AI WebUI FP8 CUDA ダウンロード、Dify AI Webui |
+| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) | Suno AI ローカル WebUI ポータブル版 | Suno AI、Suno AI Windows x64 ポータブル、Suno AI ローカル AI WebUI FP8 CUDA ダウンロード、Suno AI Fp8 |
+| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 市場イベントが散乱？1つの記録に統合 | オープンソースの市場イベントエンジン。Solana、Robinhood Chain、およびファイルインポートが1つのレコードに：主体、アクション、資産、時刻、そして再計算可能な証明。 |
 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | 中断再開に対応した高速Telegramダウンローダー | Rust で書かれた、高速でレジューム可能な Telegram ダウンローダー、アップローダー、エクスポーター。コマンドラインツールとフルスクリーン TUI。 |
-| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) |  | 非圧縮アーカイブ Evihcra：無効なデータを埋めることなく、より大きな標準圧縮アーカイブを生成。C++ / Win32 + GDI+ / CLI。 |
-| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) |  | GMGN Sniper Bot、GMGN Sniper Bot 取引ボット、GMGN Sniper Bot スナイパーボット コピートレード MEV CLI、Gmgn Sniper Bot Mev オープンソース |
-| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) |  | BullX Neo Bot、BullX Neo Bot 取引ボット、BullX Neo Bot スナイパーボット コピートレード MEV CLI、Bullx Neo Bot Cli オープンソース |
-| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) |  | Hyperliquid Trading Bot、Hyperliquid Trading Bot 取引ボット、Hyperliquid Trading Bot スナイパーボット コピートレード MEV CLI、Hyperliquid Trading Bot Mev オープンソース |
-| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) |  | Pump.fun Volume Bot、Pump.fun Volume Bot 取引ボット、Pump.fun Volume Bot スナイパーボット コピートレード MEV CLI、Pump Fun Volume Bot Mev オープンソース |
+| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 大きな圧縮ファイルが必要？無効データなしで生成 | 非圧縮アーカイブ Evihcra：無効なデータを埋めることなく、より大きな標準圧縮アーカイブを生成。C++ / Win32 + GDI+ / CLI。 |
+| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) | GMGN Sniper Bot オープンソース MEV | GMGN Sniper Bot、GMGN Sniper Bot 取引ボット、GMGN Sniper Bot スナイパーボット コピートレード MEV CLI、Gmgn Sniper Bot Mev オープンソース |
+| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) | BullX Neo Bot オープンソース CLI | BullX Neo Bot、BullX Neo Bot 取引ボット、BullX Neo Bot スナイパーボット コピートレード MEV CLI、Bullx Neo Bot Cli オープンソース |
+| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) | Hyperliquid Trading Bot CLI | Hyperliquid Trading Bot、Hyperliquid Trading Bot 取引ボット、Hyperliquid Trading Bot スナイパーボット コピートレード MEV CLI、Hyperliquid Trading Bot Mev オープンソース |
+| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) | Pump.fun Volume Bot オープンソース | Pump.fun Volume Bot、Pump.fun Volume Bot 取引ボット、Pump.fun Volume Bot スナイパーボット コピートレード MEV CLI、Pump Fun Volume Bot Mev オープンソース |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | モデルを実行せずに潜む不正コードを検査 | LLM モデルファイルを実行せずに隠れたマルウェアや毒されたチャットテンプレートを検査し、クリーンな GGUF ファイルのコピーを構築します。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | Semgrepでコード内の資安リスクや機密漏洩を検知 | 高精度な Semgrep セキュリティルール — Python、JavaScript、Java、PHP 向けの 146 の汚染追跡およびシークレット検出ルールで、75 のプロバイダーをカバー。By Robusta Studi… |
 | [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | Avast プレミアムセキュリティの配備と状態記録 | Avast Premium Security Fadalan をデプロイし、設定とランタイムステータスを記録します。 |

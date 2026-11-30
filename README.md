@@ -272,13 +272,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | 2026-11-30<br><sub>1.0 d</sub> | 494 | 494.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>Market events scattered? Combine them into one record | 2026-11-30<br><sub>1.0 d</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>Fast, resumable Telegram downloads and uploads | 2026-11-26<br><sub>4.1 d</sub> | 1,213 | 294.7 |
-| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>De-compressor Evihcra: Generates larger standard archives without padding dummy data. C++ / Win32 + GDI+ / CLI. | 2026-11-28<br><sub>2.3 d</sub> | 238 | 102.0 |
-| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source | 2026-11-30<br><sub>1.0 d</sub> | 305 | 305.0 |
-| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source | 2026-11-29<br><sub>1.0 d</sub> | 276 | 276.0 |
-| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source | 2026-11-30<br><sub>1.0 d</sub> | 272 | 272.0 |
-| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source | 2026-11-30<br><sub>1.0 d</sub> | 220 | 220.0 |
+| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>Need a larger archive? Build it without invalid data | 2026-11-28<br><sub>2.3 d</sub> | 238 | 102.0 |
+| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, open-source MEV trading CLI | 2026-11-30<br><sub>1.0 d</sub> | 305 | 305.0 |
+| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, open-source MEV trading CLI | 2026-11-29<br><sub>1.0 d</sub> | 276 | 276.0 |
+| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, open-source MEV CLI | 2026-11-30<br><sub>1.0 d</sub> | 272 | 272.0 |
+| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, open-source MEV CLI | 2026-11-30<br><sub>1.0 d</sub> | 220 | 220.0 |
 
 <details>
 <summary>Star history charts for this board</summary>

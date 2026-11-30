@@ -272,13 +272,13 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>오픈 소스 시장 이벤트 엔진. Solana, Robinhood Chain 및 파일 가져오기가 하나의 기록으로 통합됩니다: 주체, 작업, 자산, 시간, 그리고 재계산 가능한 증명. | 2026-11-30<br><sub>1.0일</sub> | 494 | 494.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>시장 이벤트가 흩어져 있나요? 하나의 기록으로 정리 | 2026-11-30<br><sub>1.0일</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>이어받기를 지원하는 빠른 Telegram 다운로더 | 2026-11-26<br><sub>4.1일</sub> | 1,213 | 294.7 |
-| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>비압축 아카이브 Evihcra: 무효한 데이터를 채우지 않고 더 큰 표준 압축 아카이브를 생성합니다. C++ / Win32 + GDI+ / CLI. | 2026-11-28<br><sub>2.3일</sub> | 238 | 102.0 |
-| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot 트레이딩 봇, GMGN Sniper Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Gmgn Sniper Bot Mev 오픈 소스 | 2026-11-30<br><sub>1.0일</sub> | 305 | 305.0 |
-| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot 트레이딩 봇, BullX Neo Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Bullx Neo Bot Cli 오픈 소스 | 2026-11-29<br><sub>1.0일</sub> | 276 | 276.0 |
-| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot 트레이딩 봇, Hyperliquid Trading Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Hyperliquid Trading Bot Mev 오픈 소스 | 2026-11-30<br><sub>1.0일</sub> | 272 | 272.0 |
-| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, Pump.fun Volume Bot 트레이딩 봇, Pump.fun Volume Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Pump Fun Volume Bot Mev 오픈 소스 | 2026-11-30<br><sub>1.0일</sub> | 220 | 220.0 |
+| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>더 큰 압축 파일이 필요할 때, 무효 데이터 없이 생성 | 2026-11-28<br><sub>2.3일</sub> | 238 | 102.0 |
+| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot 오픈 소스 MEV CLI | 2026-11-30<br><sub>1.0일</sub> | 305 | 305.0 |
+| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot 오픈 소스 MEV CLI | 2026-11-29<br><sub>1.0일</sub> | 276 | 276.0 |
+| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot 오픈 소스 | 2026-11-30<br><sub>1.0일</sub> | 272 | 272.0 |
+| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot 오픈 소스 CLI | 2026-11-30<br><sub>1.0일</sub> | 220 | 220.0 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>

@@ -118,7 +118,7 @@
 | 프로젝트 | 표의 한 줄 | 전체 설명 |
 |---|---|---|
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 데이터 브로커에게 삭제와 제외 요청을 대신 전송 | f*ck_data_brokers.py는 귀하를 대신하여 데이터 브로커에게 거부(opt-out) 및 삭제 요청을 보내는 무료 오픈 소스 Python 스크립트입니다. |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | AI 에이전트로 첫 게임을 완성해 출시 | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | AI 에이전트로 첫 게임을 완성해 출시 | 슈퍼 게임 에이전트 — AI로 첫 $100K 게임 출시. 20+ 코딩 에이전트 (Claude Code, Codex, DeepSeek)를 위한 Unity &amp; Unreal, 100+ 바이럴 게임으로 rem… |
 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 순수 어셈블리로 LLM을 직접 실행하고 학습 | 100% 순수 x86-64 NASM 어셈블리로 구현된 Qwen3-0.6B 추론 (12 KB), 베어메탈 부팅 가능 OS (22 KB), 실시간 점자 TUI가 포함된 밑바닥부터 시작하는 Mini-GPT 트레이너 (32 KB)… |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | 미디어를 로컬에 저장하고 AI로 연결 | 브라우저 확장 프로그램과 AI 어시스턴트용 MCP 서버를 갖춘 macOS, Windows 및 Linux용 로컬 미디어 다운로더 겸 라이브러리 |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 설계도처럼 움직이는 3D 설명 페이지를 그리는 스킬 | Inkworks: 엔지니어링 도면처럼 그려진 인터랙티브 3D 작동 원리 페이지를 위한 에이전트 스킬. |
@@ -135,15 +135,15 @@
 | [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) | Roop Unleashed Windows x64 포터블 로컬 AI 다운로드 | Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed 로컬 AI WebUI FP8 CUDA Download, Roop Unleashed 로컬 AI |
 | [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) | Kohya SS GUI Windows x64 포터블 로컬 AI 다운로드 | Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI 로컬 AI WebUI FP8 CUDA Download, Kohya SS Gui 로컬 AI |
 | [gateway5508/wan-2-1-video-ai-webui-x64](https://github.com/gateway5508/wan-2-1-video-ai-webui-x64) | Wan 2.1 Video AI Windows x64 포터블 로컬 AI WebUI | Wan 2.1 Video AI, Wan 2.1 Video AI Windows x64 Portable, Wan 2.1 Video AI 로컬 AI WebUI FP8 CUDA Download, Wan 2 1 Video AI Webui |
-| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) |  | Dify AI, Dify AI Windows x64 포터블, Dify AI 로컬 AI WebUI FP8 CUDA 다운로드, Dify AI Webui |
-| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) |  | Suno AI, Suno AI Windows x64 포터블, Suno AI 로컬 AI WebUI FP8 CUDA 다운로드, Suno AI Fp8 |
-| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) |  | 오픈 소스 시장 이벤트 엔진. Solana, Robinhood Chain 및 파일 가져오기가 하나의 기록으로 통합됩니다: 주체, 작업, 자산, 시간, 그리고 재계산 가능한 증명. |
+| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) | Dify AI Windows 로컬 포터블 패키지 | Dify AI, Dify AI Windows x64 포터블, Dify AI 로컬 AI WebUI FP8 CUDA 다운로드, Dify AI Webui |
+| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) | Suno AI 로컬 WebUI 포터블 패키지 | Suno AI, Suno AI Windows x64 포터블, Suno AI 로컬 AI WebUI FP8 CUDA 다운로드, Suno AI Fp8 |
+| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 시장 이벤트가 흩어져 있나요? 하나의 기록으로 정리 | 오픈 소스 시장 이벤트 엔진. Solana, Robinhood Chain 및 파일 가져오기가 하나의 기록으로 통합됩니다: 주체, 작업, 자산, 시간, 그리고 재계산 가능한 증명. |
 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | 이어받기를 지원하는 빠른 Telegram 다운로더 | Rust로 작성된 빠르고 이어받기가 가능한 Telegram 다운로더, 업로더 및 내보내기 도구. 명령줄 도구 및 전체 화면 TUI. |
-| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) |  | 비압축 아카이브 Evihcra: 무효한 데이터를 채우지 않고 더 큰 표준 압축 아카이브를 생성합니다. C++ / Win32 + GDI+ / CLI. |
-| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) |  | GMGN Sniper Bot, GMGN Sniper Bot 트레이딩 봇, GMGN Sniper Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Gmgn Sniper Bot Mev 오픈 소스 |
-| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) |  | BullX Neo Bot, BullX Neo Bot 트레이딩 봇, BullX Neo Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Bullx Neo Bot Cli 오픈 소스 |
-| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) |  | Hyperliquid Trading Bot, Hyperliquid Trading Bot 트레이딩 봇, Hyperliquid Trading Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Hyperliquid Trading Bot Mev 오픈 소스 |
-| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) |  | Pump.fun Volume Bot, Pump.fun Volume Bot 트레이딩 봇, Pump.fun Volume Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Pump Fun Volume Bot Mev 오픈 소스 |
+| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 더 큰 압축 파일이 필요할 때, 무효 데이터 없이 생성 | 비압축 아카이브 Evihcra: 무효한 데이터를 채우지 않고 더 큰 표준 압축 아카이브를 생성합니다. C++ / Win32 + GDI+ / CLI. |
+| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) | GMGN Sniper Bot 오픈 소스 MEV CLI | GMGN Sniper Bot, GMGN Sniper Bot 트레이딩 봇, GMGN Sniper Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Gmgn Sniper Bot Mev 오픈 소스 |
+| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) | BullX Neo Bot 오픈 소스 MEV CLI | BullX Neo Bot, BullX Neo Bot 트레이딩 봇, BullX Neo Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Bullx Neo Bot Cli 오픈 소스 |
+| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) | Hyperliquid Trading Bot 오픈 소스 | Hyperliquid Trading Bot, Hyperliquid Trading Bot 트레이딩 봇, Hyperliquid Trading Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Hyperliquid Trading Bot Mev 오픈 소스 |
+| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) | Pump.fun Volume Bot 오픈 소스 CLI | Pump.fun Volume Bot, Pump.fun Volume Bot 트레이딩 봇, Pump.fun Volume Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Pump Fun Volume Bot Mev 오픈 소스 |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 모델을 실행하지 않고 숨은 악성코드를 검사 | LLM 모델 파일을 실행하지 않고 숨겨진 악성코드 및 오염된 채팅 템플릿을 검사하며, 깨끗한 GGUF 파일 복사본을 빌드합니다. |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | Semgrep으로 코드 속 보안 취약점과 비밀 유출 탐지 | 고정밀 Semgrep 보안 규칙 — 75개 공급업체를 포괄하는 Python, JavaScript, Java, PHP용 146개 오염 추적 및 비밀 탐지 규칙. By Robusta Studi… |
 | [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | Avast 프리미엄 보안 배포 및 실행 상태 기록 | Avast Premium Security Fadalan을 배포한 다음 구성 및 런타임 상태를 문서화합니다. |
