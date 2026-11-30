@@ -67,7 +67,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
 | 1 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>Send opt-out and deletion requests to data brokers for you | 2026-11-26<br><sub>4.1 d</sub> | 3,199 | 784.3 |
-| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… | 2026-11-25<br><sub>5.4 d</sub> | 4,076 | 757.2 |
+| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>Ship your first game with AI agents | 2026-11-25<br><sub>5.4 d</sub> | 4,076 | 757.2 |
 | 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>Run and train an LLM directly in pure assembly | 2026-11-25<br><sub>5.5 d</sub> | 4,115 | 746.5 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>Download and organize media locally for your AI | 2026-11-26<br><sub>4.1 d</sub> | 1,512 | 369.2 |
 | 5 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>Draw interactive 3D explainers like engineering blueprints | 2026-11-25<br><sub>5.4 d</sub> | 686 | 126.3 |
@@ -274,7 +274,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 |---|---|---|---:|---:|
 | 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | 2026-11-30<br><sub>1.0 d</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>Fast, resumable Telegram downloads and uploads | 2026-11-26<br><sub>4.1 d</sub> | 1,213 | 294.7 |
-| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3 d</sub> | 238 | 102.0 |
+| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>De-compressor Evihcra: Generates larger standard archives without padding dummy data. C++ / Win32 + GDI+ / CLI. | 2026-11-28<br><sub>2.3 d</sub> | 238 | 102.0 |
 | 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source | 2026-11-30<br><sub>1.0 d</sub> | 305 | 305.0 |
 | 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source | 2026-11-29<br><sub>1.0 d</sub> | 276 | 276.0 |
 | 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source | 2026-11-30<br><sub>1.0 d</sub> | 272 | 272.0 |
@@ -603,8 +603,8 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>Learn circuits with hands-on interactive simulations | 2026-11-24<br><sub>6.6 d</sub> | 1,055 | 159.6 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,… | 2026-11-24<br><sub>6.7 d</sub> | 364 | 54.8 |
-| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)… | 2026-11-26<br><sub>3.9 d</sub> | 123 | 31.6 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Connect Muse to your computers remotely by device name | 2026-11-24<br><sub>6.7 d</sub> | 364 | 54.8 |
+| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>Automatically turn deals into affiliate links on WhatsApp | 2026-11-26<br><sub>3.9 d</sub> | 123 | 31.6 |
 | 4 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>Run company sales and ops with a team of AI agents | 2026-11-25<br><sub>4.8 d</sub> | 115 | 23.7 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>6.9 d</sub> | 128 | 18.5 |
 | 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod shared physics modification | 2026-11-26<br><sub>4.0 d</sub> | 211 | 53.2 |
@@ -774,7 +774,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
 | 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>Run each of your containers inside a browser tab | 2026-11-25<br><sub>4.9 d</sub> | 356 | 73.2 |
-| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup | 2026-11-30<br><sub>1.0 d</sub> | 170 | 170.0 |
+| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker installer package for Windows x64 | 2026-11-30<br><sub>1.0 d</sub> | 170 | 170.0 |
 | 3 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper desktop gateway and Whisper engine | 2026-11-27<br><sub>3.8 d</sub> | 211 | 55.2 |
 | 4 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>Jet Reports Skill for NAV and Business Central workbook XLSX | 2026-11-26<br><sub>3.9 d</sub> | 215 | 55.0 |
 | 5 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>Helm Charts to deploy WoW Classic, TBC and WotLK realms | 2026-11-26<br><sub>4.0 d</sub> | 213 | 53.8 |
@@ -943,7 +943,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 | 3 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design)<br>Kalin vector illustration workflow for Illustrator | 2026-11-27<br><sub>3.2 d</sub> | 178 | 55.9 |
 | 4 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio)<br>Curated Krita workspace for painting and drawing | 2026-11-27<br><sub>3.2 d</sub> | 177 | 55.6 |
 | 5 | [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design)<br>Node-based motion design workflow for After Effects | 2026-11-27<br><sub>3.2 d</sub> | 176 | 55.2 |
-| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level… | 2026-11-25<br><sub>5.0 d</sub> | 144 | 28.8 |
+| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura drum plugin for Windows 10 and 11 | 2026-11-25<br><sub>5.0 d</sub> | 144 | 28.8 |
 
 <details>
 <summary>Star history charts for this board</summary>

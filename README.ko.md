@@ -67,7 +67,7 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
 | 1 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>데이터 브로커에게 삭제와 제외 요청을 대신 전송 | 2026-11-26<br><sub>4.1일</sub> | 3,199 | 784.3 |
-| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… | 2026-11-25<br><sub>5.4일</sub> | 4,076 | 757.2 |
+| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>AI 에이전트로 첫 게임을 완성해 출시 | 2026-11-25<br><sub>5.4일</sub> | 4,076 | 757.2 |
 | 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>순수 어셈블리로 LLM을 직접 실행하고 학습 | 2026-11-25<br><sub>5.5일</sub> | 4,115 | 746.5 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>미디어를 로컬에 저장하고 AI로 연결 | 2026-11-26<br><sub>4.1일</sub> | 1,512 | 369.2 |
 | 5 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>설계도처럼 움직이는 3D 설명 페이지를 그리는 스킬 | 2026-11-25<br><sub>5.4일</sub> | 686 | 126.3 |
@@ -272,13 +272,13 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | 2026-11-30<br><sub>1.0일</sub> | 494 | 494.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>오픈 소스 시장 이벤트 엔진. Solana, Robinhood Chain 및 파일 가져오기가 하나의 기록으로 통합됩니다: 주체, 작업, 자산, 시간, 그리고 재계산 가능한 증명. | 2026-11-30<br><sub>1.0일</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>이어받기를 지원하는 빠른 Telegram 다운로더 | 2026-11-26<br><sub>4.1일</sub> | 1,213 | 294.7 |
-| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3일</sub> | 238 | 102.0 |
-| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source | 2026-11-30<br><sub>1.0일</sub> | 305 | 305.0 |
-| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source | 2026-11-29<br><sub>1.0일</sub> | 276 | 276.0 |
-| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source | 2026-11-30<br><sub>1.0일</sub> | 272 | 272.0 |
-| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source | 2026-11-30<br><sub>1.0일</sub> | 220 | 220.0 |
+| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>비압축 아카이브 Evihcra: 무효한 데이터를 채우지 않고 더 큰 표준 압축 아카이브를 생성합니다. C++ / Win32 + GDI+ / CLI. | 2026-11-28<br><sub>2.3일</sub> | 238 | 102.0 |
+| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot 트레이딩 봇, GMGN Sniper Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Gmgn Sniper Bot Mev 오픈 소스 | 2026-11-30<br><sub>1.0일</sub> | 305 | 305.0 |
+| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot 트레이딩 봇, BullX Neo Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Bullx Neo Bot Cli 오픈 소스 | 2026-11-29<br><sub>1.0일</sub> | 276 | 276.0 |
+| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot 트레이딩 봇, Hyperliquid Trading Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Hyperliquid Trading Bot Mev 오픈 소스 | 2026-11-30<br><sub>1.0일</sub> | 272 | 272.0 |
+| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, Pump.fun Volume Bot 트레이딩 봇, Pump.fun Volume Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Pump Fun Volume Bot Mev 오픈 소스 | 2026-11-30<br><sub>1.0일</sub> | 220 | 220.0 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>
@@ -603,8 +603,8 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>직접 만져보는 시뮬레이션으로 배우는 전자 회로 | 2026-11-24<br><sub>6.6일</sub> | 1,055 | 159.6 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,… | 2026-11-24<br><sub>6.7일</sub> | 364 | 54.8 |
-| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)… | 2026-11-26<br><sub>3.9일</sub> | 123 | 31.6 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>PC 이름으로 Muse를 여러 기기에 원격 연결 | 2026-11-24<br><sub>6.7일</sub> | 364 | 54.8 |
+| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>할인 상품을 제휴 링크로 바꿔 WhatsApp 전송 | 2026-11-26<br><sub>3.9일</sub> | 123 | 31.6 |
 | 4 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>AI 에이전트 팀에 회사의 영업과 운영을 맡기기 | 2026-11-25<br><sub>4.8일</sub> | 115 | 23.7 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>6.9일</sub> | 128 | 18.5 |
 | 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod 점프 물리 변경 모드 | 2026-11-26<br><sub>4.0일</sub> | 211 | 53.2 |
@@ -774,7 +774,7 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 | # | 프로젝트 | 생성일 (UTC) | 총 스타 | 스타/일 |
 |---|---|---|---:|---:|
 | 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>컨테이너를 브라우저 탭 안에서 바로 실행하기 | 2026-11-25<br><sub>4.9일</sub> | 356 | 73.2 |
-| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup | 2026-11-30<br><sub>1.0일</sub> | 170 | 170.0 |
+| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker Windows x64 설치 패키지 파일 | 2026-11-30<br><sub>1.0일</sub> | 170 | 170.0 |
 | 3 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>Supoclip Gateway Whisper 데스크톱 게이트웨이 및 Whisper 엔진 | 2026-11-27<br><sub>3.8일</sub> | 211 | 55.2 |
 | 4 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>NAV 및 Business Central용 Jet Reports 스킬 | 2026-11-26<br><sub>3.9일</sub> | 215 | 55.0 |
 | 5 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>WoW Classic, TBC, WotLK 배포용 Helm Charts | 2026-11-26<br><sub>4.0일</sub> | 213 | 53.8 |
@@ -943,7 +943,7 @@ GitHub Trending은 GitHub 공식 페이지입니다. GitHub Risers는 독립적�
 | 3 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design)<br>Illustrator용 Kalin 벡터 워크플로 | 2026-11-27<br><sub>3.2일</sub> | 178 | 55.9 |
 | 4 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio)<br>디지털 드로잉을 위한 맞춤형 Krita 작업 공간 | 2026-11-27<br><sub>3.2일</sub> | 177 | 55.6 |
 | 5 | [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design)<br>After Effects 노드 기반 모션 워크플로 | 2026-11-27<br><sub>3.2일</sub> | 176 | 55.2 |
-| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level… | 2026-11-25<br><sub>5.0일</sub> | 144 | 28.8 |
+| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Windows 10/11용 Image Line Sakura 플러그인 | 2026-11-25<br><sub>5.0일</sub> | 144 | 28.8 |
 
 <details>
 <summary>이 랭킹의 스타 추이 그래프</summary>

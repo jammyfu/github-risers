@@ -288,6 +288,21 @@
           "ko": "Muse를 승인된 로컬 파일과 안전하게 연결"
         }
       },
+      "5df8f7a0a0a2": {
+        "src": "Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,…",
+        "zh-Hans": "将 Muse 远程连接到您的 Windows、Linux 和 macOS 设备：按名称定位任意计算机，通过单 Muse 令牌支持多个 Muse，作用域权限，…",
+        "seen": "2026-12-01",
+        "zh-Hant": "將 Muse 遠端連接到您的 Windows、Linux 和 macOS 裝置：依名稱定位任意電腦，透過個別 Muse 權杖支援多個 Muse，限縮權限，…",
+        "ja": "Muse を Windows、Linux、macOS デバイスにリモート接続：名前で任意のコンピューターを対象指定、Muse ごとのトークンで複数の Muse をサポート、スコープ設定された権限、…",
+        "ko": "Muse를 Windows, Linux 및 macOS 기기에 원격으로 연결: 이름으로 모든 컴퓨터를 타겟팅, Muse별 토큰으로 여러 Muse 지원, 범위 지정 권한,…",
+        "hook": {
+          "en": "Connect Muse to your computers remotely by device name",
+          "zh-Hans": "按电脑名称把 Muse 远程连到多台设备",
+          "zh-Hant": "依電腦名稱將 Muse 遠端連到多台裝置",
+          "ja": "PC名で Muse を各端末にリモート接続",
+          "ko": "PC 이름으로 Muse를 여러 기기에 원격 연결"
+        }
+      },
       "cf2cc84b1e14": {
         "src": "Remotely connect Muse to multiple Windows, Linux, and macOS devices from anywhere: target any computer by name to search, read, and write authorized files, and…",
         "zh-Hans": "从任何地方将 Muse 远程连接到多个 Windows、Linux 和 macOS 设备：按名称指定任意计算机以搜索、读取和写入授权文件，以及…",
@@ -2064,6 +2079,17 @@
         }
       }
     },
+    "Henglie/Evihcra": {
+      "a4cea1384847": {
+        "src": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+        "zh-Hans": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+        "seen": "2026-12-01",
+        "zh-Hant": "不壓縮包 Evihcra：生成更大的標準壓縮包，不填充無效數據。C++ / Win32 + GDI+ / CLI。",
+        "ja": "非圧縮アーカイブ Evihcra：無効なデータを埋めることなく、より大きな標準圧縮アーカイブを生成。C++ / Win32 + GDI+ / CLI。",
+        "ko": "비압축 아카이브 Evihcra: 무효한 데이터를 채우지 않고 더 큰 표준 압축 아카이브를 생성합니다. C++ / Win32 + GDI+ / CLI.",
+        "en": "De-compressor Evihcra: Generates larger standard archives without padding dummy data. C++ / Win32 + GDI+ / CLI."
+      }
+    },
     "HerdBuilderEstimate/roblox-studio-mcp": {
       "0056f0da57b2": {
         "src": "Model Context Protocol server for Roblox Studio. Connect AI assistants (Claude, Cursor) to read object trees, edit scripts, and run playtests safely. Open-sour…",
@@ -2310,6 +2336,21 @@
           "zh-Hant": "不用一直盯梢，代理拿不準時才找你",
           "ja": "見守りは不要、エージェントが迷った時だけ確認",
           "ko": "계속 지켜볼 필요 없이, 에이전트가 막힐 때만 확인"
+        }
+      }
+    },
+    "Kirkh805/roop-unleashed-local-ai-x64": {
+      "8147d1727a61": {
+        "src": "Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI WebUI FP8 CUDA Download, Roop Unleashed Local AI",
+        "zh-Hans": "Roop Unleashed，Roop Unleashed Windows x64 Portable，Roop Unleashed 本地 AI WebUI FP8 CUDA Download，Roop Unleashed 本地 AI",
+        "seen": "2026-12-01",
+        "zh-Hant": "Roop Unleashed，Roop Unleashed Windows x64 Portable，Roop Unleashed 本機 AI WebUI FP8 CUDA Download，Roop Unleashed 本機 AI",
+        "ja": "Roop Unleashed、Roop Unleashed Windows x64 Portable、Roop Unleashed ローカル AI WebUI FP8 CUDA Download、Roop Unleashed ローカル AI",
+        "ko": "Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed 로컬 AI WebUI FP8 CUDA Download, Roop Unleashed 로컬 AI",
+        "hook": {
+          "en": "Roop Unleashed Windows x64 portable local AI WebUI download",
+          "ja": "Roop Unleashed Windows x64 ポータブル ローカルAI",
+          "ko": "Roop Unleashed Windows x64 포터블 로컬 AI 다운로드"
         }
       }
     },
@@ -4317,6 +4358,16 @@
         }
       }
     },
+    "Wangdev0/ebti": {
+      "b34ccf67d1a6": {
+        "src": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "zh-Hans": "开源市场事件引擎。Solana、Robinhood Chain 与文件导入整合成单条记录：主体、操作、资产、时间，以及可重新计算的证明。",
+        "seen": "2026-12-01",
+        "zh-Hant": "開源市場事件引擎。Solana、Robinhood Chain 與檔案匯入整合成單條記錄：主體、操作、資產、時間，以及可重新計算的證明。",
+        "ja": "オープンソースの市場イベントエンジン。Solana、Robinhood Chain、およびファイルインポートが1つのレコードに：主体、アクション、資産、時刻、そして再計算可能な証明。",
+        "ko": "오픈 소스 시장 이벤트 엔진. Solana, Robinhood Chain 및 파일 가져오기가 하나의 기록으로 통합됩니다: 주체, 작업, 자산, 시간, 그리고 재계산 가능한 증명."
+      }
+    },
     "WebTsuchikage/wondshare-recoverit": {
       "1f40599fe436": {
         "src": "Wondshare Recoverit 13.5 pre-configured environment for enterprise desktop software utility, ensuring optimal recovery solutions in a...",
@@ -5477,6 +5528,16 @@
         }
       }
     },
+    "caddysystemd870/bullx-neo-bot-cli": {
+      "46ca19bd1743": {
+        "src": "BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source",
+        "zh-Hans": "BullX Neo Bot，BullX Neo Bot 交易机器人，BullX Neo Bot 狙击机器人 跟单交易 MEV CLI，Bullx Neo Bot Cli 开源",
+        "seen": "2026-12-01",
+        "zh-Hant": "BullX Neo Bot，BullX Neo Bot 交易機器人，BullX Neo Bot 狙擊機器人 跟單交易 MEV CLI，Bullx Neo Bot Cli 開源",
+        "ja": "BullX Neo Bot、BullX Neo Bot 取引ボット、BullX Neo Bot スナイパーボット コピートレード MEV CLI、Bullx Neo Bot Cli オープンソース",
+        "ko": "BullX Neo Bot, BullX Neo Bot 트레이딩 봇, BullX Neo Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Bullx Neo Bot Cli 오픈 소스"
+      }
+    },
     "caru-ini/stack-diagram": {
       "b35b80141e99": {
         "src": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
@@ -5671,6 +5732,21 @@
           "zh-Hant": "面向人類與 AI 代理的螢幕錄影工具",
           "ja": "人とAIエージェント向けの画面録画ツール",
           "ko": "사람과 AI 에이전트를 위한 화면 녹화 도구"
+        }
+      }
+    },
+    "closure5573/facefusion-fp8": {
+      "ccfcbfd3561d": {
+        "src": "FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8",
+        "zh-Hans": "FaceFusion，FaceFusion Windows x64 Portable，FaceFusion 本地 AI WebUI FP8 CUDA Download，Facefusion Fp8",
+        "seen": "2026-12-01",
+        "zh-Hant": "FaceFusion，FaceFusion Windows x64 Portable，FaceFusion 本機 AI WebUI FP8 CUDA Download，Facefusion Fp8",
+        "ja": "FaceFusion、FaceFusion Windows x64 Portable、FaceFusion ローカル AI WebUI FP8 CUDA Download、Facefusion Fp8",
+        "ko": "FaceFusion, FaceFusion Windows x64 Portable, FaceFusion 로컬 AI WebUI FP8 CUDA Download, Facefusion Fp8",
+        "hook": {
+          "en": "FaceFusion Windows x64 portable local AI WebUI download",
+          "ja": "FaceFusion Windows x64 ポータブル ローカルAI WebUI",
+          "ko": "FaceFusion Windows x64 포터블 로컬 AI WebUI 다운로드"
         }
       }
     },
@@ -6025,6 +6101,21 @@
         "ko": "Rich가 포함된 Discord 및 Telegram용 커뮤니티 주도형 NinjaTrader Bot"
       }
     },
+    "elderrampart/automatic1111-local-ai": {
+      "4536332d2668": {
+        "src": "Automatic1111, Automatic1111 Windows x64 Portable, Automatic1111 Local AI WebUI FP8 CUDA Download, Automatic1111 Local AI",
+        "zh-Hans": "Automatic1111，Automatic1111 Windows x64 Portable，Automatic1111 本地 AI WebUI FP8 CUDA Download，Automatic1111 本地 AI",
+        "seen": "2026-12-01",
+        "zh-Hant": "Automatic1111，Automatic1111 Windows x64 Portable，Automatic1111 本機 AI WebUI FP8 CUDA Download，Automatic1111 本機 AI",
+        "ja": "Automatic1111、Automatic1111 Windows x64 Portable、Automatic1111 ローカル AI WebUI FP8 CUDA Download、Automatic1111 ローカル AI",
+        "ko": "Automatic1111, Automatic1111 Windows x64 Portable, Automatic1111 로컬 AI WebUI FP8 CUDA Download, Automatic1111 로컬 AI",
+        "hook": {
+          "en": "Automatic1111 Windows x64 portable local AI WebUI download",
+          "ja": "Automatic1111 Windows x64 ポータブル ローカルAI WebUI",
+          "ko": "Automatic1111 Windows x64 포터블 로컬 AI WebUI 다운로드"
+        }
+      }
+    },
     "emanuele-em/kanzo": {
       "6fa085cecdf0": {
         "src": "Self-hosted kanban for humans and agents. One 4 MB binary, starts in 2 ms, zero setup.",
@@ -6166,6 +6257,16 @@
           "ja": "古いAndroidをローカル卓上パネルにする",
           "ko": "오래된 안드로이드 폰을 로컬 데스크 패널로 쓰기"
         }
+      }
+    },
+    "erwinmccray956/hyperliquid-trading-bot-mev-x64": {
+      "c3f93fd15c46": {
+        "src": "Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source",
+        "zh-Hans": "Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易机器人，Hyperliquid Trading Bot 狙击机器人 跟单交易 MEV CLI，Hyperliquid Trading Bot Mev 开源",
+        "seen": "2026-12-01",
+        "zh-Hant": "Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易機器人，Hyperliquid Trading Bot 狙擊機器人 跟單交易 MEV CLI，Hyperliquid Trading Bot Mev 開源",
+        "ja": "Hyperliquid Trading Bot、Hyperliquid Trading Bot 取引ボット、Hyperliquid Trading Bot スナイパーボット コピートレード MEV CLI、Hyperliquid Trading Bot Mev オープンソース",
+        "ko": "Hyperliquid Trading Bot, Hyperliquid Trading Bot 트레이딩 봇, Hyperliquid Trading Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Hyperliquid Trading Bot Mev 오픈 소스"
       }
     },
     "eveningpuffinravine/marvel-rivals-trainer-tool": {
@@ -6364,6 +6465,16 @@
         }
       }
     },
+    "gable81/gmgn-sniper-bot-mev-x64": {
+      "c9f4ddb7ea12": {
+        "src": "GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source",
+        "zh-Hans": "GMGN Sniper Bot，GMGN Sniper Bot 交易机器人，GMGN Sniper Bot 狙击机器人 跟单交易 MEV CLI，Gmgn Sniper Bot Mev 开源",
+        "seen": "2026-12-01",
+        "zh-Hant": "GMGN Sniper Bot，GMGN Sniper Bot 交易機器人，GMGN Sniper Bot 狙擊機器人 跟單交易 MEV CLI，Gmgn Sniper Bot Mev 開源",
+        "ja": "GMGN Sniper Bot、GMGN Sniper Bot 取引ボット、GMGN Sniper Bot スナイパーボット コピートレード MEV CLI、Gmgn Sniper Bot Mev オープンソース",
+        "ko": "GMGN Sniper Bot, GMGN Sniper Bot 트레이딩 봇, GMGN Sniper Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Gmgn Sniper Bot Mev 오픈 소스"
+      }
+    },
     "gary23w/f-ck_data_brokers": {
       "7b5a3467e1c8": {
         "src": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
@@ -6393,6 +6504,20 @@
           "ja": "データ業者への個人情報削除申請を自動で代行",
           "ko": "데이터 브로커에게 개인정보 삭제 요청을 대신 발송",
           "zh-Hant": "受夠個資被倒賣，自動幫你寄信刪除"
+        }
+      }
+    },
+    "gateway5508/wan-2-1-video-ai-webui-x64": {
+      "61f9ede79c38": {
+        "src": "Wan 2.1 Video AI, Wan 2.1 Video AI Windows x64 Portable, Wan 2.1 Video AI Local AI WebUI FP8 CUDA Download, Wan 2 1 Video AI Webui",
+        "zh-Hans": "Wan 2.1 Video AI，Wan 2.1 Video AI Windows x64 Portable，Wan 2.1 Video AI 本地 AI WebUI FP8 CUDA Download，Wan 2 1 Video AI Webui",
+        "seen": "2026-12-01",
+        "zh-Hant": "Wan 2.1 Video AI，Wan 2.1 Video AI Windows x64 Portable，Wan 2.1 Video AI 本機 AI WebUI FP8 CUDA Download，Wan 2 1 Video AI Webui",
+        "ja": "Wan 2.1 Video AI、Wan 2.1 Video AI Windows x64 Portable、Wan 2.1 Video AI ローカル AI WebUI FP8 CUDA Download、Wan 2 1 Video AI Webui",
+        "ko": "Wan 2.1 Video AI, Wan 2.1 Video AI Windows x64 Portable, Wan 2.1 Video AI 로컬 AI WebUI FP8 CUDA Download, Wan 2 1 Video AI Webui",
+        "hook": {
+          "ja": "Wan 2.1 Video AI Windows x64 ポータブル WebUI",
+          "ko": "Wan 2.1 Video AI Windows x64 포터블 로컬 AI WebUI"
         }
       }
     },
@@ -6634,6 +6759,38 @@
           "zh-Hant": "一張看懂你程式碼庫的地圖",
           "ja": "コードベースの全体像を 1 枚の地図に",
           "ko": "코드베이스 구조를 한눈에 보는 지도"
+        }
+      }
+    },
+    "hazelsignal/docker-setup": {
+      "305209ae73bd": {
+        "src": "Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup",
+        "zh-Hans": "Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup",
+        "seen": "2026-12-01",
+        "zh-Hant": "Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup",
+        "ja": "Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup",
+        "ko": "Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup",
+        "hook": {
+          "en": "Docker installer package for Windows x64",
+          "zh-Hans": "Docker Windows x64 安装包相关文件",
+          "zh-Hant": "Docker Windows x64 安裝套件相關檔案",
+          "ja": "Docker Windows x64 向けインストーラー集",
+          "ko": "Docker Windows x64 설치 패키지 파일"
+        }
+      }
+    },
+    "herongcc/kohya-ss-gui-local-ai-win64": {
+      "4eb047e38e8e": {
+        "src": "Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI",
+        "zh-Hans": "Kohya SS GUI，Kohya SS GUI Windows x64 Portable，Kohya SS GUI 本地 AI WebUI FP8 CUDA Download，Kohya SS Gui 本地 AI",
+        "seen": "2026-12-01",
+        "zh-Hant": "Kohya SS GUI，Kohya SS GUI Windows x64 Portable，Kohya SS GUI 本機 AI WebUI FP8 CUDA Download，Kohya SS Gui 本機 AI",
+        "ja": "Kohya SS GUI、Kohya SS GUI Windows x64 Portable、Kohya SS GUI ローカル AI WebUI FP8 CUDA Download、Kohya SS Gui ローカル AI",
+        "ko": "Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI 로컬 AI WebUI FP8 CUDA Download, Kohya SS Gui 로컬 AI",
+        "hook": {
+          "en": "Kohya SS GUI Windows x64 portable local AI WebUI download",
+          "ja": "Kohya SS GUI Windows x64 ポータブル ローカルAI",
+          "ko": "Kohya SS GUI Windows x64 포터블 로컬 AI 다운로드"
         }
       }
     },
@@ -7747,6 +7904,33 @@
         }
       }
     },
+    "matheusmongarde/pega-oferta": {
+      "b1a5bb93de0d": {
+        "src": "Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)…",
+        "zh-Hans": "面向联盟营销人员的开源特价群引擎：每 20s 抓取一次，将链接替换为您的标签，阻止重复内容并通过 WhatsApp 发送（多实例 QR）…",
+        "seen": "2026-12-01",
+        "zh-Hant": "面向聯盟行銷人員的開源優惠群引擎：每 20s 抓取一次，將連結替換為您的標籤，阻止重複內容並透過 WhatsApp 發送（多實例 QR）…",
+        "ja": "アフィリエイト向けセール情報グループのオープンソースエンジン：20s ごとに収集し、リンクを自身のタグに置き換え、重複をブロックして WhatsApp で配信（マルチインスタンス QR）…",
+        "ko": "제휴사를 위한 특가 그룹 오픈 소스 엔진: 20s마다 탐색, 링크를 내 태그로 교체, 중복 방지 및 WhatsApp으로 발송(다중 인스턴스 QR)…",
+        "hook": {
+          "en": "Automatically turn deals into affiliate links on WhatsApp",
+          "zh-Hans": "开源自动把优惠转为推广链接发进微信群",
+          "zh-Hant": "開源自動將優惠轉為推廣連結轉發群組",
+          "ja": "特価品をアフィリエイト化して WhatsApp 配信",
+          "ko": "할인 상품을 제휴 링크로 바꿔 WhatsApp 전송"
+        }
+      }
+    },
+    "mckinney147/suno-ai-studio-fp8": {
+      "bd04d3abd236": {
+        "src": "Suno AI, Suno AI Windows x64 Portable, Suno AI Local AI WebUI FP8 CUDA Download, Suno AI Fp8",
+        "zh-Hans": "Suno AI，Suno AI Windows x64 便携版，Suno AI 本地 AI WebUI FP8 CUDA 下载，Suno AI Fp8",
+        "seen": "2026-12-01",
+        "zh-Hant": "Suno AI，Suno AI Windows x64 便攜版，Suno AI 本機 AI WebUI FP8 CUDA 下載，Suno AI Fp8",
+        "ja": "Suno AI、Suno AI Windows x64 ポータブル、Suno AI ローカル AI WebUI FP8 CUDA ダウンロード、Suno AI Fp8",
+        "ko": "Suno AI, Suno AI Windows x64 포터블, Suno AI 로컬 AI WebUI FP8 CUDA 다운로드, Suno AI Fp8"
+      }
+    },
     "mdexa-ai/mdexa-ai-native-database": {
       "e5f89a6018ef": {
         "src": "Verified license and provenance records for datasets behind medical AI: information cards, JSON Schema, decision rules and evidence index (hashes only). Cards…",
@@ -7796,6 +7980,22 @@
           "zh-Hant": "用Helm掌控並管理你的CMaNGOS領域",
           "ja": "Helmを使ってCMaNGOSレルムを自在に指揮",
           "ko": "Helm으로 CMaNGOS 렐름을 손쉽게 지휘"
+        }
+      }
+    },
+    "mocasus/unprompted": {
+      "4e3166edb587": {
+        "src": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+        "zh-Hans": "面向 AI 编程智能体的通用防劣质网页设计技能、规则、参考 token 与自动化 UI linter",
+        "seen": "2026-12-01",
+        "zh-Hant": "面向 AI 編程代理的通用防劣質網頁設計技能、規則、參考 token 與自動化 UI linter",
+        "ja": "AI コーディングエージェント向けの汎用抗粗悪ウェブデザインスキル、ルール、リファレンストークン、および自動 UI リンター",
+        "ko": "AI 코딩 에이전트를 위한 범용 안티 슬롭 웹 디자인 스킬, 규칙, 참조 토큰 및 자동화된 UI 린터",
+        "hook": {
+          "en": "AI coding agent web design skill and UI linter",
+          "zh-Hant": "面向代理的網頁設計技能與介面檢查工具",
+          "ja": "AIエージェント用ウェブデザインスキルとUI検証",
+          "ko": "AI 코딩 에이전트용 웹 디자인 스킬 및 UI 검사기"
         }
       }
     },
@@ -8100,6 +8300,17 @@
           "ja": "コーディングエージェントをゲーム開発者に変える",
           "ko": "코딩 에이전트를 게임 개발자로 전환"
         }
+      },
+      "a62e0b2dc825": {
+        "src": "The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem…",
+        "hook": {
+          "en": "Ship your first game with AI agents",
+          "zh-Hans": "让智能体带你做出第一款游戏",
+          "zh-Hant": "讓代理帶你做出第一款遊戲",
+          "ja": "AIエージェントでゲームを開発して公開",
+          "ko": "AI 에이전트로 첫 게임을 완성해 출시"
+        },
+        "seen": "2026-12-01"
       }
     },
     "nforst/fagus": {
@@ -8511,6 +8722,21 @@
         }
       }
     },
+    "protobufrafters13/fooocus-fp8": {
+      "0d1176296d8e": {
+        "src": "Fooocus, Fooocus Windows x64 Portable, Fooocus Local AI WebUI FP8 CUDA Download, Fooocus Fp8",
+        "zh-Hans": "Fooocus，Fooocus Windows x64 Portable，Fooocus 本地 AI WebUI FP8 CUDA Download，Fooocus Fp8",
+        "seen": "2026-12-01",
+        "zh-Hant": "Fooocus，Fooocus Windows x64 Portable，Fooocus 本機 AI WebUI FP8 CUDA Download，Fooocus Fp8",
+        "ja": "Fooocus、Fooocus Windows x64 Portable、Fooocus ローカル AI WebUI FP8 CUDA Download、Fooocus Fp8",
+        "ko": "Fooocus, Fooocus Windows x64 Portable, Fooocus 로컬 AI WebUI FP8 CUDA Download, Fooocus Fp8",
+        "hook": {
+          "en": "Fooocus Windows x64 portable local AI WebUI download",
+          "ja": "Fooocus Windows x64 ポータブル ローカルAI WebUI",
+          "ko": "Fooocus Windows x64 포터블 로컬 AI WebUI 다운로드"
+        }
+      }
+    },
     "purehazecottage/metatrader-5-bot": {
       "f96c4b5cc2d5": {
         "src": "Metatrader 5 Bot Full working installer for professional trading automation, ready to run on your desktop.",
@@ -8881,6 +9107,16 @@
           "ja": "Solanaノードの機器選びや日常保守を整理",
           "ko": "솔라나 노드 하드웨어 선택과 일상 관리 정리"
         }
+      }
+    },
+    "saddle-jetty/dify-ai-webui": {
+      "a38b00431371": {
+        "src": "Dify AI, Dify AI Windows x64 Portable, Dify AI Local AI WebUI FP8 CUDA Download, Dify AI Webui",
+        "zh-Hans": "Dify AI，Dify AI Windows x64 便携版，Dify AI 本地 AI WebUI FP8 CUDA 下载，Dify AI Webui",
+        "seen": "2026-12-01",
+        "zh-Hant": "Dify AI，Dify AI Windows x64 便攜版，Dify AI 本機 AI WebUI FP8 CUDA 下載，Dify AI Webui",
+        "ja": "Dify AI、Dify AI Windows x64 ポータブル、Dify AI ローカル AI WebUI FP8 CUDA ダウンロード、Dify AI Webui",
+        "ko": "Dify AI, Dify AI Windows x64 포터블, Dify AI 로컬 AI WebUI FP8 CUDA 다운로드, Dify AI Webui"
       }
     },
     "sadiqameen2005-pixel/display-fusion": {
@@ -9318,6 +9554,21 @@
           "zh-Hant": "讓 Claude Code 自動完成滲透測試",
           "ja": "Claude Codeで自律ペネトレーションテストを実行",
           "ko": "Claude Code로 모의 침투를 자동 수행"
+        }
+      }
+    },
+    "srinivas-chauhan/image-line-sakura": {
+      "08e8399e116d": {
+        "src": "Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level…",
+        "zh-Hans": "Image Line Sakura: 适用于 Windows 10/11 的基于矢量的鼓合成插件，具有谐波分音编辑、内置瞬态塑形、单分音音高和电平…",
+        "seen": "2026-12-01",
+        "zh-Hant": "Image Line Sakura: 適用於 Windows 10/11 的基於向量的鼓合成外掛，具有諧波分音編輯、內建暫態塑形、每個分音的音高和電平…",
+        "ja": "Image Line Sakura: Windows 10/11 向けのベクターベースのドラムシンセシスプラグイン。倍音パート編集、内蔵トランジェントシェーピング、パートごとのピッチおよびレベル…",
+        "ko": "Image Line Sakura: Windows 10/11용 벡터 기반 드럼 합성 플러그인, 하모닉 부분음 편집, 내장 트랜지언트 셰이핑, 부분음별 피치 및 레벨…",
+        "hook": {
+          "en": "Image Line Sakura drum plugin for Windows 10 and 11",
+          "ja": "Windows 10/11 向け Image Line Sakura プラグイン",
+          "ko": "Windows 10/11용 Image Line Sakura 플러그인"
         }
       }
     },
@@ -9924,6 +10175,16 @@
           "ja": "スマホで代わりに動いてくれる専属 AI",
           "ko": "내 폰에서 대신 일해 주는 개인 AI 비서"
         }
+      }
+    },
+    "wheatear25/pump-fun-volume-bot-mev-x64": {
+      "e40aee73ad2c": {
+        "src": "Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source",
+        "zh-Hans": "Pump.fun Volume Bot，Pump.fun Volume Bot 交易机器人，Pump.fun Volume Bot 狙击机器人 跟单交易 MEV CLI，Pump Fun Volume Bot Mev 开源",
+        "seen": "2026-12-01",
+        "zh-Hant": "Pump.fun Volume Bot，Pump.fun Volume Bot 交易機器人，Pump.fun Volume Bot 狙擊機器人 跟單交易 MEV CLI，Pump Fun Volume Bot Mev 開源",
+        "ja": "Pump.fun Volume Bot、Pump.fun Volume Bot 取引ボット、Pump.fun Volume Bot スナイパーボット コピートレード MEV CLI、Pump Fun Volume Bot Mev オープンソース",
+        "ko": "Pump.fun Volume Bot, Pump.fun Volume Bot 트레이딩 봇, Pump.fun Volume Bot 스나이퍼 봇 카피 트레이드 MEV CLI, Pump Fun Volume Bot Mev 오픈 소스"
       }
     },
     "wozniakalan323-bit/opencode-project-workbench": {

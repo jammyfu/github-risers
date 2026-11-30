@@ -67,7 +67,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
 | 1 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>データブローカーへ削除やオプトアウトの申請を代行 | 2026-11-26<br><sub>4.1 日</sub> | 3,199 | 784.3 |
-| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… | 2026-11-25<br><sub>5.4 日</sub> | 4,076 | 757.2 |
+| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>AIエージェントでゲームを開発して公開 | 2026-11-25<br><sub>5.4 日</sub> | 4,076 | 757.2 |
 | 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>純粋なアセンブリでLLMを直接動かして学習 | 2026-11-25<br><sub>5.5 日</sub> | 4,115 | 746.5 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>メディアをローカルで管理しAIと連携 | 2026-11-26<br><sub>4.1 日</sub> | 1,512 | 369.2 |
 | 5 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>設計図のように動く3D解説ページを描くスキル | 2026-11-25<br><sub>5.4 日</sub> | 686 | 126.3 |
@@ -272,13 +272,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | 2026-11-30<br><sub>1.0 日</sub> | 494 | 494.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>オープンソースの市場イベントエンジン。Solana、Robinhood Chain、およびファイルインポートが1つのレコードに：主体、アクション、資産、時刻、そして再計算可能な証明。 | 2026-11-30<br><sub>1.0 日</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>中断再開に対応した高速Telegramダウンローダー | 2026-11-26<br><sub>4.1 日</sub> | 1,213 | 294.7 |
-| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3 日</sub> | 238 | 102.0 |
-| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source | 2026-11-30<br><sub>1.0 日</sub> | 305 | 305.0 |
-| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source | 2026-11-29<br><sub>1.0 日</sub> | 276 | 276.0 |
-| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source | 2026-11-30<br><sub>1.0 日</sub> | 272 | 272.0 |
-| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source | 2026-11-30<br><sub>1.0 日</sub> | 220 | 220.0 |
+| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>非圧縮アーカイブ Evihcra：無効なデータを埋めることなく、より大きな標準圧縮アーカイブを生成。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3 日</sub> | 238 | 102.0 |
+| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot、GMGN Sniper Bot 取引ボット、GMGN Sniper Bot スナイパーボット コピートレード MEV CLI、Gmgn Sniper Bot Mev オープンソース | 2026-11-30<br><sub>1.0 日</sub> | 305 | 305.0 |
+| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot、BullX Neo Bot 取引ボット、BullX Neo Bot スナイパーボット コピートレード MEV CLI、Bullx Neo Bot Cli オープンソース | 2026-11-29<br><sub>1.0 日</sub> | 276 | 276.0 |
+| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot、Hyperliquid Trading Bot 取引ボット、Hyperliquid Trading Bot スナイパーボット コピートレード MEV CLI、Hyperliquid Trading Bot Mev オープンソース | 2026-11-30<br><sub>1.0 日</sub> | 272 | 272.0 |
+| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot、Pump.fun Volume Bot 取引ボット、Pump.fun Volume Bot スナイパーボット コピートレード MEV CLI、Pump Fun Volume Bot Mev オープンソース | 2026-11-30<br><sub>1.0 日</sub> | 220 | 220.0 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -603,8 +603,8 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>いじって学べるシミュレーション電子回路 | 2026-11-24<br><sub>6.6 日</sub> | 1,055 | 159.6 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,… | 2026-11-24<br><sub>6.7 日</sub> | 364 | 54.8 |
-| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)… | 2026-11-26<br><sub>3.9 日</sub> | 123 | 31.6 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>PC名で Muse を各端末にリモート接続 | 2026-11-24<br><sub>6.7 日</sub> | 364 | 54.8 |
+| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>特価品をアフィリエイト化して WhatsApp 配信 | 2026-11-26<br><sub>3.9 日</sub> | 123 | 31.6 |
 | 4 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>AIエージェントのチームに会社の販売や業務を任せる | 2026-11-25<br><sub>4.8 日</sub> | 115 | 23.7 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>6.9 日</sub> | 128 | 18.5 |
 | 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>Bunny Hopping Mod挙動変更モッド | 2026-11-26<br><sub>4.0 日</sub> | 211 | 53.2 |
@@ -774,7 +774,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
 | 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>コンテナをブラウザのタブ内で動かす | 2026-11-25<br><sub>4.9 日</sub> | 356 | 73.2 |
-| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup | 2026-11-30<br><sub>1.0 日</sub> | 170 | 170.0 |
+| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker Windows x64 向けインストーラー集 | 2026-11-30<br><sub>1.0 日</sub> | 170 | 170.0 |
 | 3 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>デスクトップゲートウェイとWhisper文字起こし | 2026-11-27<br><sub>3.8 日</sub> | 211 | 55.2 |
 | 4 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>NAVとBusiness Central向けJet Reportsスキル | 2026-11-26<br><sub>3.9 日</sub> | 215 | 55.0 |
 | 5 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>WoW Classic、TBC、WotLK配信用Helm Charts | 2026-11-26<br><sub>4.0 日</sub> | 213 | 53.8 |
@@ -943,7 +943,7 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 | 3 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design)<br>Illustrator用Kalinベクターワークフロー | 2026-11-27<br><sub>3.2 日</sub> | 178 | 55.9 |
 | 4 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio)<br>デジタル作画のための厳選Krita環境 | 2026-11-27<br><sub>3.2 日</sub> | 177 | 55.6 |
 | 5 | [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design)<br>After Effects用ノード式ワークフロー | 2026-11-27<br><sub>3.2 日</sub> | 176 | 55.2 |
-| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level… | 2026-11-25<br><sub>5.0 日</sub> | 144 | 28.8 |
+| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Windows 10/11 向け Image Line Sakura プラグイン | 2026-11-25<br><sub>5.0 日</sub> | 144 | 28.8 |
 
 <details>
 <summary>このランキングのスター推移</summary>

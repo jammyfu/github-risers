@@ -67,7 +67,7 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
 | 1 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>替你向数据经纪人申请退出并删除数据 | 2026-11-26<br><sub>4.1 天</sub> | 3,199 | 784.3 |
-| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… | 2026-11-25<br><sub>5.4 天</sub> | 4,076 | 757.2 |
+| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>让智能体带你做出第一款游戏 | 2026-11-25<br><sub>5.4 天</sub> | 4,076 | 757.2 |
 | 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>用纯汇编直接运行和训练大模型 | 2026-11-25<br><sub>5.5 天</sub> | 4,115 | 746.5 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>把媒体下载到本地管理，随时连上 AI | 2026-11-26<br><sub>4.1 天</sub> | 1,512 | 369.2 |
 | 5 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>像工程图纸一样画出交互式3D说明页 | 2026-11-25<br><sub>5.4 天</sub> | 686 | 126.3 |
@@ -272,13 +272,13 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | 2026-11-30<br><sub>1.0 天</sub> | 494 | 494.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>开源市场事件引擎。Solana、Robinhood Chain 与文件导入整合成单条记录：主体、操作、资产、时间，以及可重新计算的证明。 | 2026-11-30<br><sub>1.0 天</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>Telegram传文件怕中断，断点续传快速下 | 2026-11-26<br><sub>4.1 天</sub> | 1,213 | 294.7 |
 | 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3 天</sub> | 238 | 102.0 |
-| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source | 2026-11-30<br><sub>1.0 天</sub> | 305 | 305.0 |
-| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source | 2026-11-29<br><sub>1.0 天</sub> | 276 | 276.0 |
-| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source | 2026-11-30<br><sub>1.0 天</sub> | 272 | 272.0 |
-| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source | 2026-11-30<br><sub>1.0 天</sub> | 220 | 220.0 |
+| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot，GMGN Sniper Bot 交易机器人，GMGN Sniper Bot 狙击机器人 跟单交易 MEV CLI，Gmgn Sniper Bot Mev 开源 | 2026-11-30<br><sub>1.0 天</sub> | 305 | 305.0 |
+| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot，BullX Neo Bot 交易机器人，BullX Neo Bot 狙击机器人 跟单交易 MEV CLI，Bullx Neo Bot Cli 开源 | 2026-11-29<br><sub>1.0 天</sub> | 276 | 276.0 |
+| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易机器人，Hyperliquid Trading Bot 狙击机器人 跟单交易 MEV CLI，Hyperliquid Trading Bot Mev 开源 | 2026-11-30<br><sub>1.0 天</sub> | 272 | 272.0 |
+| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot，Pump.fun Volume Bot 交易机器人，Pump.fun Volume Bot 狙击机器人 跟单交易 MEV CLI，Pump Fun Volume Bot Mev 开源 | 2026-11-30<br><sub>1.0 天</sub> | 220 | 220.0 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -603,8 +603,8 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>动手拨弄仿真，轻松搞懂电子电路 | 2026-11-24<br><sub>6.6 天</sub> | 1,055 | 159.6 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,… | 2026-11-24<br><sub>6.7 天</sub> | 364 | 54.8 |
-| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)… | 2026-11-26<br><sub>3.9 天</sub> | 123 | 31.6 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>按电脑名称把 Muse 远程连到多台设备 | 2026-11-24<br><sub>6.7 天</sub> | 364 | 54.8 |
+| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>开源自动把优惠转为推广链接发进微信群 | 2026-11-26<br><sub>3.9 天</sub> | 123 | 31.6 |
 | 4 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>业务管不过来，交给 AI 团队替你打理 | 2026-11-25<br><sub>4.8 天</sub> | 115 | 23.7 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>6.9 天</sub> | 128 | 18.5 |
 | 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>连跳物理效果共享模组 | 2026-11-26<br><sub>4.0 天</sub> | 211 | 53.2 |
@@ -774,7 +774,7 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
 | 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>把每个容器直接放进浏览器标签页里运行 | 2026-11-25<br><sub>4.9 天</sub> | 356 | 73.2 |
-| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup | 2026-11-30<br><sub>1.0 天</sub> | 170 | 170.0 |
+| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker Windows x64 安装包相关文件 | 2026-11-30<br><sub>1.0 天</sub> | 170 | 170.0 |
 | 3 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>桌面网关与 Whisper 转录引擎 | 2026-11-27<br><sub>3.8 天</sub> | 211 | 55.2 |
 | 4 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>根据需求生成即用工作簿的技能 | 2026-11-26<br><sub>3.9 天</sub> | 215 | 55.0 |
 | 5 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>部署 WoW 各版本服务器的 Helm 图表 | 2026-11-26<br><sub>4.0 天</sub> | 213 | 53.8 |
@@ -943,7 +943,7 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 | 3 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design)<br>基于Illustrator的Kalin矢量图工作流 | 2026-11-27<br><sub>3.2 天</sub> | 178 | 55.9 |
 | 4 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio)<br>精选数字绘画与插画的 Krita 工作区 | 2026-11-27<br><sub>3.2 天</sub> | 177 | 55.6 |
 | 5 | [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design)<br>After Effects 模块化节点动效工作流 | 2026-11-27<br><sub>3.2 天</sub> | 176 | 55.2 |
-| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level… | 2026-11-25<br><sub>5.0 天</sub> | 144 | 28.8 |
+| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: 适用于 Windows 10/11 的基于矢量的鼓合成插件，具有谐波分音编辑、内置瞬态塑形、单分音音高和电平… | 2026-11-25<br><sub>5.0 天</sub> | 144 | 28.8 |
 
 <details>
 <summary>本榜星标历史曲线</summary>

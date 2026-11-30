@@ -67,7 +67,7 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 | # | 專案 | 建立時間（UTC） | 總星號 | 星號/天 |
 |---|---|---|---:|---:|
 | 1 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)<br>替你向資料經紀商申請退出並刪除資料 | 2026-11-26<br><sub>4.1 天</sub> | 3,199 | 784.3 |
-| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… | 2026-11-25<br><sub>5.4 天</sub> | 4,076 | 757.2 |
+| 2 | [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>讓代理帶你做出第一款遊戲 | 2026-11-25<br><sub>5.4 天</sub> | 4,076 | 757.2 |
 | 3 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)<br>在裸機上用純組合語言跑模型推理 | 2026-11-25<br><sub>5.5 天</sub> | 4,115 | 746.5 |
 | 4 | [sol1560/Captae](https://github.com/sol1560/Captae)<br>把媒體下載到本機管理，隨時連上 AI | 2026-11-26<br><sub>4.1 天</sub> | 1,512 | 369.2 |
 | 5 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill)<br>像工程圖紙一樣畫出互動式3D說明頁 | 2026-11-25<br><sub>5.4 天</sub> | 686 | 126.3 |
@@ -272,13 +272,13 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 
 | # | 專案 | 建立時間（UTC） | 總星號 | 星號/天 |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. | 2026-11-30<br><sub>1.0 天</sub> | 494 | 494.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti)<br>開源市場事件引擎。Solana、Robinhood Chain 與檔案匯入整合成單條記錄：主體、操作、資產、時間，以及可重新計算的證明。 | 2026-11-30<br><sub>1.0 天</sub> | 494 | 494.0 |
 | 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)<br>Telegram傳檔案怕中斷，斷點續傳快速載 | 2026-11-26<br><sub>4.1 天</sub> | 1,213 | 294.7 |
-| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3 天</sub> | 238 | 102.0 |
-| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source | 2026-11-30<br><sub>1.0 天</sub> | 305 | 305.0 |
-| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source | 2026-11-29<br><sub>1.0 天</sub> | 276 | 276.0 |
-| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source | 2026-11-30<br><sub>1.0 天</sub> | 272 | 272.0 |
-| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source | 2026-11-30<br><sub>1.0 天</sub> | 220 | 220.0 |
+| 3 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra)<br>不壓縮包 Evihcra：生成更大的標準壓縮包，不填充無效數據。C++ / Win32 + GDI+ / CLI。 | 2026-11-28<br><sub>2.3 天</sub> | 238 | 102.0 |
+| 4 | [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64)<br>GMGN Sniper Bot，GMGN Sniper Bot 交易機器人，GMGN Sniper Bot 狙擊機器人 跟單交易 MEV CLI，Gmgn Sniper Bot Mev 開源 | 2026-11-30<br><sub>1.0 天</sub> | 305 | 305.0 |
+| 5 | [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli)<br>BullX Neo Bot，BullX Neo Bot 交易機器人，BullX Neo Bot 狙擊機器人 跟單交易 MEV CLI，Bullx Neo Bot Cli 開源 | 2026-11-29<br><sub>1.0 天</sub> | 276 | 276.0 |
+| 6 | [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64)<br>Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易機器人，Hyperliquid Trading Bot 狙擊機器人 跟單交易 MEV CLI，Hyperliquid Trading Bot Mev 開源 | 2026-11-30<br><sub>1.0 天</sub> | 272 | 272.0 |
+| 7 | [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64)<br>Pump.fun Volume Bot，Pump.fun Volume Bot 交易機器人，Pump.fun Volume Bot 狙擊機器人 跟單交易 MEV CLI，Pump Fun Volume Bot Mev 開源 | 2026-11-30<br><sub>1.0 天</sub> | 220 | 220.0 |
 
 <details>
 <summary>本榜星號歷史曲線</summary>
@@ -603,8 +603,8 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 | # | 專案 | 建立時間（UTC） | 總星號 | 星號/天 |
 |---|---|---|---:|---:|
 | 1 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork)<br>動手撥弄模擬，輕鬆搞懂電子電路 | 2026-11-24<br><sub>6.6 天</sub> | 1,055 | 159.6 |
-| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,… | 2026-11-24<br><sub>6.7 天</sub> | 364 | 54.8 |
-| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)… | 2026-11-26<br><sub>3.9 天</sub> | 123 | 31.6 |
+| 2 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink)<br>依電腦名稱將 Muse 遠端連到多台裝置 | 2026-11-24<br><sub>6.7 天</sub> | 364 | 54.8 |
+| 3 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta)<br>開源自動將優惠轉為推廣連結轉發群組 | 2026-11-26<br><sub>3.9 天</sub> | 123 | 31.6 |
 | 4 | [matheusmongarde/central](https://github.com/matheusmongarde/central)<br>業務管不過來，交給 AI 團隊替你打理 | 2026-11-25<br><sub>4.8 天</sub> | 115 | 23.7 |
 | 5 | [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) | 2026-11-23<br><sub>6.9 天</sub> | 128 | 18.5 |
 | 6 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod)<br>連跳物理效果共享模組 | 2026-11-26<br><sub>4.0 天</sub> | 211 | 53.2 |
@@ -774,7 +774,7 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 | # | 專案 | 建立時間（UTC） | 總星號 | 星號/天 |
 |---|---|---|---:|---:|
 | 1 | [fzakaria/tabc](https://github.com/fzakaria/tabc)<br>把每個容器直接放進瀏覽器分頁裡運行 | 2026-11-25<br><sub>4.9 天</sub> | 356 | 73.2 |
-| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup | 2026-11-30<br><sub>1.0 天</sub> | 170 | 170.0 |
+| 2 | [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup)<br>Docker Windows x64 安裝套件相關檔案 | 2026-11-30<br><sub>1.0 天</sub> | 170 | 170.0 |
 | 3 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper)<br>桌面閘道與 Whisper 轉錄引擎 | 2026-11-27<br><sub>3.8 天</sub> | 211 | 55.2 |
 | 4 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill)<br>依需求生成即用活頁簿的技能 | 2026-11-26<br><sub>3.9 天</sub> | 215 | 55.0 |
 | 5 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts)<br>部署 WoW 各版本伺服器的 Helm 圖表 | 2026-11-26<br><sub>4.0 天</sub> | 213 | 53.8 |
@@ -943,7 +943,7 @@ GitHub Trending 是 GitHub 官方頁面；GitHub 漲星榜是獨立的開源專�
 | 3 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design)<br>基於Illustrator的Kalin向量圖工作流程 | 2026-11-27<br><sub>3.2 天</sub> | 178 | 55.9 |
 | 4 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio)<br>精選數位繪畫與插畫的 Krita 工作區 | 2026-11-27<br><sub>3.2 天</sub> | 177 | 55.6 |
 | 5 | [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design)<br>After Effects 模組化節點動效工作流程 | 2026-11-27<br><sub>3.2 天</sub> | 176 | 55.2 |
-| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level… | 2026-11-25<br><sub>5.0 天</sub> | 144 | 28.8 |
+| 6 | [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura)<br>Image Line Sakura: 適用於 Windows 10/11 的基於向量的鼓合成外掛，具有諧波分音編輯、內建暫態塑形、每個分音的音高和電平… | 2026-11-25<br><sub>5.0 天</sub> | 144 | 28.8 |
 
 <details>
 <summary>本榜星號歷史曲線</summary>
