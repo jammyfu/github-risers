@@ -117,49 +117,51 @@
 
 | 项目 | 表里的一句话 | 完整介绍 |
 |---|---|---|
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 用纯汇编直接运行和训练大模型 | 基于 100% 纯 x86-64 NASM 汇编的 Qwen3-0.6B 推理 (12 KB)、裸机可引导 OS (22 KB)，以及带有实时盲文 TUI 的从零开始 Mini-GPT 训练器 (32 KB)… |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 让代码智能体直接帮你做游戏 | 超级游戏智能体 —— 面向 AI 智能体的 Unity &amp; Unreal，拥有 100+ 款可二创的爆款游戏。将 20+ 个编程智能体 (Claude Code, Codex, DeepSeek, etc.) 转化为… |
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 替你向数据经纪人申请退出并删除数据 | f*ck_data_brokers.py 是一个免费、开源的 Python 脚本，代表您向数据经纪人发送退出和删除请求。 |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) |  | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 用纯汇编直接运行和训练大模型 | 基于 100% 纯 x86-64 NASM 汇编的 Qwen3-0.6B 推理 (12 KB)、裸机可引导 OS (22 KB)，以及带有实时盲文 TUI 的从零开始 Mini-GPT 训练器 (32 KB)… |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | 把媒体下载到本地管理，随时连上 AI | 适用于 macOS、Windows 和 Linux 的本地媒体下载器和媒体库，配有浏览器扩展和用于 AI 助手的 MCP 服务器 |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 写好的提示词，直接变成可用正式代码 | 100x 是由前 Cursor 工程师制作的技能，可将提示词转化为经过形式化验证、可用于生产环境的代码 |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 像工程图纸一样画出交互式3D说明页 | Inkworks：一个用于生成类似工程图纸风格的交互式 3D 原理展示页面的智能体技能。 |
-| [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 在桌面养一只随时互动的小萌猫 | KuroCat — 免费开源原生桌面猫咪宠物 &amp; OBS 叠加层（Bongo Cat 替代品，Swift/C++，802 KB）｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 /… |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 赶在别人发现前，快速找出系统漏洞 | 在别人之前找出漏洞。一款快速且 100% Rust 编写的漏洞扫描器：支持 XSS、SQL 注入、泄露的密钥、依赖 CVE 以及 AI 智能体配置。 |
 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | 把任何游戏逆向移植并保证每帧手感一致 | 逆向工程任何游戏，在任何引擎中重建它（web、Rust、Godot），并逐帧证明重建版本具有相同的玩法。在公开的 GAME.md… 中提供行为规范 |
 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) | 想跑多个智能体，在电脑分配沙箱桌面 | 在您自己的计算机上为 AI 智能体运行许多轻量级沙盒 Linux 桌面：microVM、MCP 工具和实时控制台 |
-| [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | 删掉冗余代码，测试能通过才保留 | 代码更少，测试照样通过：删除任何代码库中的无用代码、文件、依赖项和资源，且仅在自身测试依然通过时保留每次删减。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | 找不到客户？开源从地图搜店到聊单收款 | 从 Google Maps 到 Pix 的开源客户开拓：在 Maps 上寻找商家，为每家生成带名称的预览网站，在 WhatsApp 上沟通并通过 Pix、Mercado P… 收款 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 用类脑神经信号训练智能体打生存游戏 | 面向 LLM 智能体的生物信号引导强化学习：在 Godot 生存游戏中将离线类器官神经记录作为策略输入，并进行配对评估。 |
+| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套图标，按你的设计风格画整套 | 绘制与你的设计系统相匹配的原创图标库的智能体技能（React、Vue、Svelte、React Native、SVG）。 |
 | [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 怕AI搜不到你？用自己的密钥管好曝光 | 带有 MCP 服务器的 SEO 和 AI 可见性平台。使用您自己的提供商密钥在 Cloudflare 上自托管。 |
-| [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | 让 AI 智能体掌握靠证据推进研究的技能 | 用于证据驱动型研究、实验和有界优化的便携式智能体技能 |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 面向人和 AI 智能体的屏幕录制工具 | AI 原生屏幕录制工具。录制您的屏幕并讲话；与您分享的人以及您的 AI 智能体都能获取它。 |
-| [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | Seedance与Flash视频Python开发工具包 | 适用于 Seedance 和 Flash 的 Python SDK：文/图生视频、参考、编辑、扩展、原生 4K |
-| [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大模型接口结构化数据集 | Pro LLM API Hub：大模型接口结构化数据集 |
-| [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 轻量级开放式路由工具 | OmniRoute Explorer：轻量级开放获取路由工具 |
-| [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 交互式代码库架构导览与测试 | Grand Tour：交互式代码库架构导览与验证测验 |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) |  | Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents |
+| [elderrampart/automatic1111-local-ai](https://github.com/elderrampart/automatic1111-local-ai) |  | Automatic1111, Automatic1111 Windows x64 Portable, Automatic1111 Local AI WebUI FP8 CUDA Download, Automatic1111 Local AI |
+| [closure5573/facefusion-fp8](https://github.com/closure5573/facefusion-fp8) |  | FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8 |
+| [protobufrafters13/fooocus-fp8](https://github.com/protobufrafters13/fooocus-fp8) |  | Fooocus, Fooocus Windows x64 Portable, Fooocus Local AI WebUI FP8 CUDA Download, Fooocus Fp8 |
+| [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) |  | Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI WebUI FP8 CUDA Download, Roop Unleashed Local AI |
+| [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) |  | Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI |
+| [gateway5508/wan-2-1-video-ai-webui-x64](https://github.com/gateway5508/wan-2-1-video-ai-webui-x64) |  | Wan 2.1 Video AI, Wan 2.1 Video AI Windows x64 Portable, Wan 2.1 Video AI Local AI WebUI FP8 CUDA Download, Wan 2 1 Video AI Webui |
+| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) |  | Dify AI, Dify AI Windows x64 Portable, Dify AI Local AI WebUI FP8 CUDA Download, Dify AI Webui |
+| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) |  | Suno AI, Suno AI Windows x64 Portable, Suno AI Local AI WebUI FP8 CUDA Download, Suno AI Fp8 |
+| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) |  | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. |
 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Telegram传文件怕中断，断点续传快速下 | 一个快速、支持断点续传的 Telegram 下载器、上传器和导出器，使用 Rust 编写。命令行工具和全屏 TUI。 |
-| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | 工作流太散，一个工作台帮你加速搞定 | Antigravity Max (agy-max)：适用于 Google Antigravity 2.0 的一体化旗舰工作台 - 内置 agy-fast 加速器、Codex 风格的 search/Git/goals 工作流、Pri… |
-| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 视觉质检与浏览器自动化Pursr测试工具 | Pursr QA Tool：可视化 QA、浏览器自动化、无障碍审计、截图比对与 MCP 工具 |
-| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各类系统运行库检查部署与管理工具 | Runtime Forge：检查、部署、刷新或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |
-| [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | EasyWinget Web GUI Windows包管理工具 | EasyWinget Web GUI：Windows Package Manager 的精简软件管理 |
+| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) |  | 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 |
+| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) |  | GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source |
+| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) |  | BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source |
+| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) |  | Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source |
+| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) |  | Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 不运行模型也能排查恶意代码与投毒模板 | 无需运行即可检查 LLM 模型文件中的隐藏恶意软件和投毒聊天模板，并构建 GGUF 文件的干净副本。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 排查代码安全，精准检测密钥与污点 | 高精度 Semgrep 安全规则——适用于 Python、JavaScript、Java、PHP 的 146 条污点追踪和机密检测规则，覆盖 75 个提供商。由 Robusta Studi… |
-| [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | 一条命令搞定全套开源应用安全审计 | 智能体式 ASPM，开源 Snyk 替代品。一条命令完成全面安全审计 |
-| [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) | Rust DMA Spoofer游戏修改工具 | Rust DMA Spoofer: 级别游戏增强 |
+| [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | 部署安全防护，记录配置与运行状态 | 部署 Avast Premium Security Fadalan，然后记录配置和运行状态。 |
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 动手拨弄仿真，轻松搞懂电子电路 | 交互式电子电路学堂：用可以动手拨弄的仿真学电路 |
-| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 远程在多台电脑上搜索和读写受信任文件 | 从任何地方将 Muse 远程连接到多个 Windows、Linux 和 macOS 设备：按名称指定任意计算机以搜索、读取和写入授权文件，以及… |
-| [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 开源彻底清理软件残留，支持随时恢复 | 开源 Windows 卸载器：清除程序及其残留、显示发现每个残留的原因，并可恢复其删除的任何内容。Rust + Tauri。 |
+| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) |  | Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,… |
+| [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta) |  | Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)… |
 | [matheusmongarde/central](https://github.com/matheusmongarde/central) | 业务管不过来，交给 AI 团队替你打理 | 由 AI 代理团队运营您的企业：社交媒体、销售、策略和运营。7 位主管、38 项葡萄牙语技能、Buffer、Google Maps 和 API p… |
 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | 连跳物理效果共享模组 | Bunny Hopping Mod: 适用于每位跳跃者的共享物理机制 |
 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | 基于期权数据的期货日内策略指标 | A.W. Strategies Indicator: 带有期权数据流水线的基于规则的日内期货策略 |
-| [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI论文系统与智能写作平台源码 | 💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。 |
-| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | 用于滚动动效网页的 Claude 技能 | 用于随滚动而动态变化的网站的免费 Claude 技能：滚动影片、分层视差、自绘制路径。基于 Scrolltide 构建的真实源代码构建 a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | 把每个容器直接放进浏览器标签页里运行 | 一个在浏览器标签页中运行每个容器的 OCI 运行时。 |
-| [kido-sh/kido](https://github.com/kido-sh/kido) | 嫌虚拟机太重？轻快运行 macOS | Apple Silicon 和 ARM64 Linux 上的快速、轻量级 macOS micro-VM |
+| [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup) |  | Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | 桌面网关与 Whisper 转录引擎 | Supoclip Gateway Whisper: 桌面网关和 Whisper 转录引擎 |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | 根据需求生成即用工作簿的技能 | Jet Reports 技能：描述工作簿需求，为 NAV 和 Business C 生成立即可运行的 XLSX |
 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | 部署 WoW 各版本服务器的 Helm 图表 | Helm Charts: 部署 WoW Classic、TBC 和 WotLK 服务器 |
 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 亲手体验交互 UI 与动效设计的画廊 | 交互式 UI 与动效的实操画廊 |
-| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套图标，按你的设计风格画整套 | 绘制与你的设计系统相匹配的原创图标库的智能体技能（React、Vue、Svelte、React Native、SVG）。 |
 | [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | 在画布上画好界面直接变成前端代码 | 适用于 Claude Code、Codex 和 Cursor 的免费前端设计技能：在 UX Pilot 画布上设计您的 UI，然后在代码中构建它 |
+| [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | 基于Illustrator的Kalin矢量图工作流 | 使用 Kalin 设计矢量插画，这是一个用于结构化艺术作品的 Illustrator 工作流。 |
+| [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio) | 精选数字绘画与插画的 Krita 工作区 | Krita Dadelan Art Studio：专为数字绘画和插画精心打造的工作区。 |
+| [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design) | After Effects 模块化节点动效工作流 | 在 After Effects 中通过结构化的基于节点的合成构建模块化动态设计工作流。 |
+| [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura) |  | Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level… |
 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) | 跨平台桌面工作流自动化工具包 | Whalefeed Utility: 用于简化工作流自动化的跨平台桌面工具包 |

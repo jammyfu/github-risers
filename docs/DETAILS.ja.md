@@ -117,49 +117,51 @@
 
 | プロジェクト | 表の 1 行 | 完全な説明 |
 |---|---|---|
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 純粋なアセンブリでLLMを直接動かして学習 | 100% 純粋な x86-64 NASM アセンブリによる Qwen3-0.6B 推論 (12 KB)、ベアメタル起動可能 OS (22 KB)、およびライブ点字 TUI を備えたゼロからの Mini-GPT トレーナー (32 KB)… |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | コーディングエージェントをゲーム開発者に変える | スーパーゲームエージェント — 100+ 以上のバイラルゲームをリミックスできる、AI エージェントのための Unity &amp; Unreal。20+ 以上のコーディングエージェント (Claude Code, Codex, DeepSeek, etc.) を… |
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | データブローカーへ削除やオプトアウトの申請を代行 | f*ck_data_brokers.py は、あなたに代わってデータブローカーにオプトアウトおよび削除リクエストを送信する無料のオープンソース Python スクリプトです。 |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) |  | The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to rem… |
+| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 純粋なアセンブリでLLMを直接動かして学習 | 100% 純粋な x86-64 NASM アセンブリによる Qwen3-0.6B 推論 (12 KB)、ベアメタル起動可能 OS (22 KB)、およびライブ点字 TUI を備えたゼロからの Mini-GPT トレーナー (32 KB)… |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | メディアをローカルで管理しAIと連携 | macOS、Windows、Linux向けのローカルメディアダウンローダーおよびライブラリ。ブラウザ拡張機能とAIアシスタント用MCPサーバーを搭載 |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | プロンプトを検証済みの本番向けコードに変換するスキル | 100x は元 Cursor エンジニアによるスキルで、プロンプトを形式検証済みの本番環境対応コードに変換します |
 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 設計図のように動く3D解説ページを描くスキル | Inkworks: 設計図のように描かれたインタラクティブな 3D 仕組み解説ページを作成するためのエージェントスキル。 |
-| [chanke17/KuroCat](https://github.com/chanke17/KuroCat) | 画面上に常駐するデスクトップペット猫 | KuroCat — 無料オープンソースネイティブデスクトップ猫ペット &amp; OBS オーバーレイ（Bongo Cat 代替、Swift/C++、802 KB）｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 /… |
-| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 誰かに突かれる前に、脆弱性をすばやく見つける | 誰かに見つけられる前に脆弱性を発見。高速な 100% Rust 製の脆弱性スキャナー：XSS、SQLインジェクション、漏洩したシークレット、依存関係のCVE、AI エージェントの設定。 |
 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | あらゆるゲームを別エンジンに完全再現移植 | あらゆるゲームをリバースエンジニアリングし、任意のエンジン（web、Rust、Godot）で再構築して、再構築版がフレームごとに同じ挙動であることを証明。オープンな GAME.md… の動作仕様 |
 | [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) | PC上でAIエージェント用Linuxデスクトップを実行 | お使いのコンピューター上で AI エージェント用の軽量でサンドボックス化された多数の Linux デスクトップを実行：microVM、MCP ツール、ライブコンソール |
-| [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | テストが通る範囲で不要なコードやファイルを安全に削除 | コードを減らし、同じテストを合格：あらゆるコードベースのデッドコード、ファイル、依存関係、アセットを削除し、自身のテストが合格し続ける場合のみ各削減を維持。 |
 | [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) | マップから見込み客を探し自動提案して集金 | Google Maps から Pix までのオープンソース見込み顧客開拓：Maps でビジネスを見つけ、それぞれの名前でプレビューサイトを生成し、WhatsApp でチャットして Pix、Mercado P… で請求 |
 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 脳オルガノイド信号で LLM エージェントを生息ゲームで誘導 | LLM エージェントのための生体信号誘導型強化学習：Godot サバイバルゲームにおいてオフラインのオルガノイド神経記録をポリシー入力として使用し、ペア評価を実施。 |
+| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | デザインシステムに合わせた独自アイコン一式を描画 | デザインシステムに一致する独自のアイコンライブラリを描画するエージェントスキル（React、Vue、Svelte、React Native、SVG）。 |
 | [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | CloudflareでSEOとAIの可視性基盤を自前運用 | MCP サーバーを備えた SEO および AI 可視性プラットフォーム。独自のプロバイダーキーを使用して Cloudflare 上でセルフホスト可能。 |
-| [AyushRajSinghParihar/weaponized-curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) | AI エージェントに根拠ある検証と研究を進めさせるスキル | 証拠に基づいた研究、実験、および有界最適化のためのポータブルエージェントスキル |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 人とAIエージェント向けの画面録画ツール | AI ネイティブの画面録画ツール。画面を録画して話すだけで、共有相手も AI エージェントも両方それを受け取れます。 |
-| [runeBl4z3/seedance-2-5-api-sdk](https://github.com/runeBl4z3/seedance-2-5-api-sdk) | SeedanceとFlash対応のPython SDK | SeedanceおよびFlash用Python SDK：テキスト/画像から動画生成、リファレンス、編集、延長、ネイティブ4K |
-| [Ndarrr07/pro-llm-api-hub](https://github.com/Ndarrr07/pro-llm-api-hub) | 大規模言語モデルAPIの構造化データセット | Pro LLM API Hub: 大規模言語モデルインターフェースの構造化データセット |
-| [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) | 軽量でオープンアクセスのルーティングツール | OmniRoute Explorer: 軽量でオープンアクセスのルーティングツール |
-| [abhinavsaini1/grand-tour-codebase-walkthrough](https://github.com/abhinavsaini1/grand-tour-codebase-walkthrough) | 対話型のコードベース解説と確認クイズ | Grand Tour: インタラクティブなコードベースアーキテクチャのウォークスルーおよび検証クイズ |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) |  | Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents |
+| [elderrampart/automatic1111-local-ai](https://github.com/elderrampart/automatic1111-local-ai) |  | Automatic1111, Automatic1111 Windows x64 Portable, Automatic1111 Local AI WebUI FP8 CUDA Download, Automatic1111 Local AI |
+| [closure5573/facefusion-fp8](https://github.com/closure5573/facefusion-fp8) |  | FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8 |
+| [protobufrafters13/fooocus-fp8](https://github.com/protobufrafters13/fooocus-fp8) |  | Fooocus, Fooocus Windows x64 Portable, Fooocus Local AI WebUI FP8 CUDA Download, Fooocus Fp8 |
+| [Kirkh805/roop-unleashed-local-ai-x64](https://github.com/Kirkh805/roop-unleashed-local-ai-x64) |  | Roop Unleashed, Roop Unleashed Windows x64 Portable, Roop Unleashed Local AI WebUI FP8 CUDA Download, Roop Unleashed Local AI |
+| [herongcc/kohya-ss-gui-local-ai-win64](https://github.com/herongcc/kohya-ss-gui-local-ai-win64) |  | Kohya SS GUI, Kohya SS GUI Windows x64 Portable, Kohya SS GUI Local AI WebUI FP8 CUDA Download, Kohya SS Gui Local AI |
+| [gateway5508/wan-2-1-video-ai-webui-x64](https://github.com/gateway5508/wan-2-1-video-ai-webui-x64) |  | Wan 2.1 Video AI, Wan 2.1 Video AI Windows x64 Portable, Wan 2.1 Video AI Local AI WebUI FP8 CUDA Download, Wan 2 1 Video AI Webui |
+| [saddle-jetty/dify-ai-webui](https://github.com/saddle-jetty/dify-ai-webui) |  | Dify AI, Dify AI Windows x64 Portable, Dify AI Local AI WebUI FP8 CUDA Download, Dify AI Webui |
+| [mckinney147/suno-ai-studio-fp8](https://github.com/mckinney147/suno-ai-studio-fp8) |  | Suno AI, Suno AI Windows x64 Portable, Suno AI Local AI WebUI FP8 CUDA Download, Suno AI Fp8 |
+| [Wangdev0/ebti](https://github.com/Wangdev0/ebti) |  | Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute. |
 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | 中断再開に対応した高速Telegramダウンローダー | Rust で書かれた、高速でレジューム可能な Telegram ダウンローダー、アップローダー、エクスポーター。コマンドラインツールとフルスクリーン TUI。 |
-| [wangbingnan136/agy-max](https://github.com/wangbingnan136/agy-max) | Antigravity 2.0のワークフローを一括加速 | Antigravity Max (agy-max)：Google Antigravity 2.0 向けのオールインワン旗艦ワークベンチ - 内蔵 agy-fast アクセラレータ、Codex スタイルの search/Git/goals ワークフロー、Pri… |
-| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | ブラウザ自動化と視覚的QAを行うMCPツール | Pursr QA Tool: ビジュアルQA、ブラウザ自動化、アクセシビリティ監査、スクリーンショット差分比較、およびMCPツール |
-| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各種ランタイムの確認・導入・管理を行うツール | Runtime Forge: DirectX、VC++、.NET、Java、Python、Go、Rust、Gitの検査、デプロイ、更新、または削除、 |
-| [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | EasyWinget Web GUI Windowsパッケージ管理ツール | EasyWinget Web GUI: Windows Package Manager 向けの合理化されたソフトウェア管理 |
+| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) |  | 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 |
+| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) |  | GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source |
+| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) |  | BullX Neo Bot, BullX Neo Bot Trading Bot, BullX Neo Bot Sniper Bot Copy Trade MEV CLI, Bullx Neo Bot Cli Open Source |
+| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) |  | Hyperliquid Trading Bot, Hyperliquid Trading Bot Trading Bot, Hyperliquid Trading Bot Sniper Bot Copy Trade MEV CLI, Hyperliquid Trading Bot Mev Open Source |
+| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) |  | Pump.fun Volume Bot, Pump.fun Volume Bot Trading Bot, Pump.fun Volume Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Volume Bot Mev Open Source |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | モデルを実行せずに潜む不正コードを検査 | LLM モデルファイルを実行せずに隠れたマルウェアや毒されたチャットテンプレートを検査し、クリーンな GGUF ファイルのコピーを構築します。 |
 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | Semgrepでコード内の資安リスクや機密漏洩を検知 | 高精度な Semgrep セキュリティルール — Python、JavaScript、Java、PHP 向けの 146 の汚染追跡およびシークレット検出ルールで、75 のプロバイダーをカバー。By Robusta Studi… |
-| [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | コマンド一発でアプリのオープンソースセキュリティ監査 | エージェント型 ASPM、オープンソースの Snyk 代替品。1つのコマンドで完全なセキュリティ監査を実行 |
-| [rmskevin70-ship-it/dma-spoofer](https://github.com/rmskevin70-ship-it/dma-spoofer) | Rust DMA Spooferゲーム改変ツール | Rust DMA Spoofer: レベルゲーム強化 |
+| [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | Avast プレミアムセキュリティの配備と状態記録 | Avast Premium Security Fadalan をデプロイし、設定とランタイムステータスを記録します。 |
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | いじって学べるシミュレーション電子回路 | インタラクティブな電子回路教室：実際に触って動かせるシミュレーションで回路を学ぶ |
-| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | 離れた場所からPCのファイルを探して読み書き | どこからでも Muse を複数の Windows、Linux、macOS デバイスにリモート接続：名前で任意のコンピューターを指定して、承認されたファイルを検索、読み取り、書き込み、そして… |
-| [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | 削除残しも消せて復元できるオープンソースツール | オープンソース の Windows アンインストーラー：残骸とともにプログラムを削除し、各残骸が検出された理由を表示し、削除したものをすべて復元できます。Rust + Tauri。 |
+| [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) |  | Remotely connect Muse to your Windows, Linux, and macOS devices: target any computer by name, support multiple Muses with per-Muse tokens, scoped permissions,… |
+| [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta) |  | Motor open-source de grupos de ofertas para afiliados: garimpa a cada 20s, troca links pela sua tag, barra repetidas e dispara no WhatsApp (multi-instância QR)… |
 | [matheusmongarde/central](https://github.com/matheusmongarde/central) | AIエージェントのチームに会社の販売や業務を任せる | AI エージェントのチームが運営するあなたの企業：ソーシャルメディア、営業、戦略、業務。7人のリーダー、ポルトガル語の38のスキル、Buffer、Google Maps、API p… |
 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | Bunny Hopping Mod挙動変更モッド | Bunny Hopping Mod: すべてのホッパーのための共有物理演算 |
 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | A.W. Strategies Indicator先物取引戦略インジケーター | A.W. Strategies Indicator: オプションデータパイプラインを備えたルールベースのデイトレード先物戦略 |
-| [blanka-alt/-ai-thesis-writing-platform](https://github.com/blanka-alt/-ai-thesis-writing-platform) | AI論文作成プラットフォームのソースコード | 💥AI論文システム / AI論文執筆プラットフォームソースコード：AI論文、卒業論文、AI執筆、スマートライティング、執筆システム、論文システムソースコード。Vue+SpringBoot+Django；OEMホワイトレーベル/加盟店募集に対応。 |
-| [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | スクロール演出Web向けClaudeスキル | スクロールに合わせて動くウェブサイトのための無料 Claude スキル：スクロールフィルム、レイヤード視差効果、自己描画パス。Scrolltide ビルドの実際のソースから構築され a… |
 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | コンテナをブラウザのタブ内で動かす | 各コンテナをブラウザタブで実行する OCI ランタイム。 |
-| [kido-sh/kido](https://github.com/kido-sh/kido) | AppleシリコンとLinuxで動く軽量な仮想マシン | Apple Silicon および ARM64 Linux 向けの高速で軽量な macOS micro-VM |
+| [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup) |  | Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | デスクトップゲートウェイとWhisper文字起こし | Supoclip Gateway Whisper: デスクトップゲートウェイおよび Whisper 文字起こしエンジン |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | NAVとBusiness Central向けJet Reportsスキル | Jet Reports スキル：ワークブックの要件を記述し、NAV および Business C 向けのすぐに実行可能な XLSX を生成 |
 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | WoW Classic、TBC、WotLK配信用Helm Charts | Helm Charts: WoW Classic、TBC、および WotLK レルムのデプロイ |
 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 実際に触って試せるUIとモーション集 | インタラクティブな UI とモーションの体験型ギャラリー |
-| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | デザインシステムに合わせた独自アイコン一式を描画 | デザインシステムに一致する独自のアイコンライブラリを描画するエージェントスキル（React、Vue、Svelte、React Native、SVG）。 |
 | [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | キャンバスでUIを描いてそのままコードに変換するスキル | Claude Code、Codex、Cursor 向けの無料フロントエンド設計スキル: UX Pilot キャンバス上で UI をデザインし、コード内でそれを構築します |
+| [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | Illustrator用Kalinベクターワークフロー | 構造化されたアートワークのための Illustrator ワークフローである Kalin でベクターイラストをデザインします。 |
+| [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio) | デジタル作画のための厳選Krita環境 | Krita Dadelan Art Studio：デジタルペインティングとイラストレーションのための厳選されたワークスペース。 |
+| [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design) | After Effects用ノード式ワークフロー | 構造化されたノードベースのコンポジションにより、After Effects でモジュール式のモーションデザインワークフローを構築します。 |
+| [srinivas-chauhan/image-line-sakura](https://github.com/srinivas-chauhan/image-line-sakura) |  | Image Line Sakura: vector-based drum synthesis plugin for Windows 10/11, with harmonic partial editing, built-in transient shaping, per-partial pitch and level… |
 | [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) | デスクトップ向けワークフロー自動化ツール | Whalefeed Utility: 合理化されたワークフロー自動化のためのクロスプラットフォームデスクトップツールキット |
