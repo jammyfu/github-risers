@@ -6,6 +6,7 @@
 
 | 날짜 | 슬롯 | 가져온 시각(UTC) | 신규 1위(7일) | 이번 주 1위 | 이번 달 1위 | 올해 1위 | 스냅샷 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-03 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-03T08:23:36Z | wrong-nebula/forma (2,142/일) | stablyai/orca (2,003/일) | morluto/rea (2,189/일) | deepseek-ai/deepseek-harness (2,593/일) | [2026-12-03/pt-0000](2026-12-03/pt-0000/rankings.ko.md) · [json](2026-12-03/pt-0000/stats.json) |
 | 2026-12-01 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-02T03:43:30Z | nexu-io/opengame (690/일) | stablyai/orca (1,900/일) | morluto/rea (2,280/일) | deepseek-ai/deepseek-harness (2,611/일) | [2026-12-01/pt-0000](2026-12-01/pt-0000/rankings.ko.md) · [json](2026-12-01/pt-0000/stats.json) |
 | 2026-11-30 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-11-30T19:46:47Z | gary23w/f-ck_data_brokers (784/일) | stablyai/orca (1,819/일) | morluto/rea (2,430/일) | deepseek-ai/deepseek-harness (2,651/일) | [2026-11-30/pt-0000](2026-11-30/pt-0000/rankings.ko.md) · [json](2026-11-30/pt-0000/stats.json) |
 | 2026-11-29 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-11-29T15:54:25Z | alesha-pro/llm.asm (802/일) | stablyai/orca (1,730/일) | morluto/rea (2,520/일) | deepseek-ai/deepseek-harness (2,671/일) | [2026-11-29/pt-0000](2026-11-29/pt-0000/rankings.ko.md) · [json](2026-11-29/pt-0000/stats.json) |

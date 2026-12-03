@@ -117,64 +117,53 @@
 
 | 專案 | 表裡的一句話 | 完整介紹 |
 |---|---|---|
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 讓代理帶你做出第一款遊戲 | 超級遊戲代理 — 用 AI 發布你的第一款 $100K 遊戲。適用於 20+ 編程代理 (Claude Code, Codex, DeepSeek) 的 Unity &amp; Unreal，擁有 100+ 款熱門遊戲供 rem… |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) |  | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server |
 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 替你向資料經紀商申請退出並刪除資料 | f*ck_data_brokers.py 是一個免費、開源的 Python 腳本，代表您向數據經紀人發送退出和刪除請求。 |
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 在裸機上用純組合語言跑模型推理 | 基於 100% 純 x86-64 NASM 組合語言的 Qwen3-0.6B 推論 (12 KB)、裸機可開機 OS (22 KB)，以及帶有即時點字 TUI 的從零開始 Mini-GPT 訓練器 (32 KB)… |
 | [sol1560/Captae](https://github.com/sol1560/Captae) | 把媒體下載到本機管理，隨時連上 AI | 適用於 macOS、Windows 與 Linux 的本機媒體下載器和媒體庫，配有瀏覽器擴充功能以及用於 AI 助手的 MCP 伺服器 |
+| [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) |  | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS. |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) |  | Art-directed web design engine &amp; anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &amp; shadcn exporters, 25-rule CLI gate + auto-fixe… |
 | [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) |  | Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. |
-| [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) | 像工程圖紙一樣畫出互動式3D說明頁 | Inkworks：一個用於生成類似工程圖紙風格的互動式 3D 原理展示頁面的代理技能。 |
-| [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | 把任何遊戲逆向移植並保證每幀手感一致 | 逆向工程任何遊戲，在任何引擎中重建它（web、Rust、Godot），並逐幀證明重建版本具有相同的玩法。在公開的 GAME.md… 中提供行為規範 |
-| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) |  | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses. |
 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) |  | Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief |
-| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) | 想跑多個代理，在電腦分配沙箱桌面 | 在您自己的電腦上為 AI 代理運行許多輕量級沙盒 Linux 桌面：microVM、MCP 工具和即時主控台 |
+| [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) |  | 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 / Self-hosted WeCom / WeChat notification &amp; push gateway |
 | [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) |  | Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for… |
-| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 怕AI找不到你？用自己的金鑰顧好曝光 | 帶有 MCP 伺服器的 SEO 和 AI 可見度平台。使用您自己的提供商金鑰在 Cloudflare 上自託管。 |
+| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) |  | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses. |
+| [xintu1314/screenbench](https://github.com/xintu1314/screenbench) |  | Multi-Screen UI Design Systems &amp; Local MCP Visual Workbench for Claude Code, Cursor, Codex &amp; Antigravity. |
+| [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) |  | An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next. |
+| [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) |  | 乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 / Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44… |
+| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) | 想跑多個代理，在電腦分配沙箱桌面 | 在您自己的電腦上為 AI 代理運行許多輕量級沙盒 Linux 桌面：microVM、MCP 工具和即時主控台 |
+| [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) |  | Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker. |
 | [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 缺一套圖示，按你的設計風格畫整套 | 繪製與你的設計系統相符合的自創圖示庫的代理技能（React、Vue、Svelte、React Native、SVG）。 |
 | [f/family-migration-story](https://github.com/f/family-migration-story) |  | Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i |
-| [mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) |  | Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga |
-| [mocasus/unprompted](https://github.com/mocasus/unprompted) |  | Art-directed web design engine &amp; anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &amp; shadcn exporters, 25-rule CLI gate + auto-fixe… |
-| [lrahimi24/applio-fp8](https://github.com/lrahimi24/applio-fp8) |  | Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio |
-| [closure5573/facefusion-fp8](https://github.com/closure5573/facefusion-fp8) |  | Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion |
-| [samlheath/ldsr-portable-x64](https://github.com/samlheath/ldsr-portable-x64) |  | Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR |
-| [lacquerflaky83/swarmui-cuda](https://github.com/lacquerflaky83/swarmui-cuda) |  | Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI |
+| [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide) |  | AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu… |
+| [EnesKeremAYDIN/SeniorMode](https://github.com/EnesKeremAYDIN/SeniorMode) |  | Real-world engineering knowledge for AI coding agents. |
+| [BarrierPupa58/Upscayl](https://github.com/BarrierPupa58/Upscayl) |  | Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Install… |
 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 市場事件太分散？統一整理成一條記錄 | 開源市場事件引擎。Solana、Robinhood Chain 與檔案匯入整合成單條記錄：主體、操作、資產、時間，以及可重新計算的證明。 |
 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Telegram傳檔案怕中斷，斷點續傳快速載 | 一個快速、支援續傳的 Telegram 下載器、上傳器和匯出器，使用 Rust 編寫。命令行工具和全螢幕 TUI。 |
 | [maam00/fujikit](https://github.com/maam00/fujikit) |  | Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW co… |
-| [Kemerd/Broadside-RT](https://github.com/Kemerd/Broadside-RT) |  | The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame generation up to 6… |
 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 想做更大的壓縮檔？不用填充無效資料 | 不壓縮包 Evihcra：生成更大的標準壓縮包，不填充無效數據。C++ / Win32 + GDI+ / CLI。 |
+| [Kemerd/Broadside-RT](https://github.com/Kemerd/Broadside-RT) |  | The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame generation up to 6… |
+| [Licoy/huncrow](https://github.com/Licoy/huncrow) |  | A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and term… |
 | [shifulegend/claude-ready](https://github.com/shifulegend/claude-ready) |  | One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks. |
 | [dwisiswant0/git-coworktree](https://github.com/dwisiswant0/git-coworktree) |  | git worktree, but copy-on-write on APFS, btrfs and XFS. |
-| [gable81/gmgn-sniper-bot-mev-x64](https://github.com/gable81/gmgn-sniper-bot-mev-x64) | GMGN Sniper Bot 開源 MEV 交易 CLI | GMGN Sniper Bot，GMGN Sniper Bot 交易機器人，GMGN Sniper Bot 狙擊機器人 跟單交易 MEV CLI，Gmgn Sniper Bot Mev 開源 |
-| [erwinmccray956/hyperliquid-trading-bot-mev-x64](https://github.com/erwinmccray956/hyperliquid-trading-bot-mev-x64) | Hyperliquid Trading Bot 開源 MEV CLI | Hyperliquid Trading Bot，Hyperliquid Trading Bot 交易機器人，Hyperliquid Trading Bot 狙擊機器人 跟單交易 MEV CLI，Hyperliquid Trading Bot Mev 開源 |
-| [caddysystemd870/bullx-neo-bot-cli](https://github.com/caddysystemd870/bullx-neo-bot-cli) | BullX Neo Bot 開源 MEV 交易 CLI | BullX Neo Bot，BullX Neo Bot 交易機器人，BullX Neo Bot 狙擊機器人 跟單交易 MEV CLI，Bullx Neo Bot Cli 開源 |
-| [namespace-recursion/solana-sniper-bot](https://github.com/namespace-recursion/solana-sniper-bot) |  | Solana Sniper Bot, Solana Sniper Bot Trading Bot, Solana Sniper Bot Sniper Bot Copy Trade MEV CLI, Solana Sniper Bot Open Source |
-| [wheatear25/pump-fun-volume-bot-mev-x64](https://github.com/wheatear25/pump-fun-volume-bot-mev-x64) | Pump.fun Volume Bot 開源 MEV CLI | Pump.fun Volume Bot，Pump.fun Volume Bot 交易機器人，Pump.fun Volume Bot 狙擊機器人 跟單交易 MEV CLI，Pump Fun Volume Bot Mev 開源 |
-| [cellarloon/sui-move-sniper-bot-trading-x64](https://github.com/cellarloon/sui-move-sniper-bot-trading-x64) |  | Sui Move Sniper Bot, Sui Move Sniper Bot Trading Bot, Sui Move Sniper Bot Sniper Bot Copy Trade MEV CLI, Sui Move Sniper Bot Trading Open Source |
-| [kestrelsnipe87/raydium-sniper-bot-x64](https://github.com/kestrelsnipe87/raydium-sniper-bot-x64) |  | Raydium Sniper Bot, Raydium Sniper Bot Trading Bot, Raydium Sniper Bot Sniper Bot Copy Trade MEV CLI, Raydium Sniper Bot Open Source |
-| [clampvendored/pump-fun-bundler-bot-mev-x64](https://github.com/clampvendored/pump-fun-bundler-bot-mev-x64) |  | Pump.fun Bundler Bot, Pump.fun Bundler Bot Trading Bot, Pump.fun Bundler Bot Sniper Bot Copy Trade MEV CLI, Pump Fun Bundler Bot Mev Open Source |
-| [Musat22/base-uniswap-sniper-bot-trading-x64](https://github.com/Musat22/base-uniswap-sniper-bot-trading-x64) |  | Base Uniswap Sniper Bot, Base Uniswap Sniper Bot Trading Bot, Base Uniswap Sniper Bot Sniper Bot Copy Trade MEV CLI, Base Uniswap Sniper Bot Trading Open Source |
-| [thicketindigo943/raydium-meteora-dlmm-liquidity-trading-bot](https://github.com/thicketindigo943/raydium-meteora-dlmm-liquidity-trading-bot) |  | Raydium &amp; Meteora DLMM Liquidity Sniper Bot, Raydium &amp; Meteora DLMM Liquidity Sniper Bot Trading Bot, Raydium &amp; Meteora DLMM Liquidity Sniper Bot S… |
-| [ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot](https://github.com/ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot) |  | GMGN.ai &amp; BullX Neo Fast Trench Sniper CLI, GMGN.ai &amp; BullX Neo Fast Trench Sniper CLI Trading Bot, GMGN.ai &amp; BullX Neo Fast Trench Sniper CLI Snip… |
-| [istio53/pump-fun-multi-wallet-bundler-volume-sniper-bot](https://github.com/istio53/pump-fun-multi-wallet-bundler-volume-sniper-bot) |  | Pump.fun Multi-Wallet Bundler &amp; Volume Bot, Pump.fun Multi-Wallet Bundler &amp; Volume Bot Trading Bot, Pump.fun Multi-Wallet Bundler &amp; Volume Bot Snip… |
-| [milletvector/hyperliquid-perp-copy-trading-bot-cli](https://github.com/milletvector/hyperliquid-perp-copy-trading-bot-cli) |  | Hyperliquid Perp Copy-Trading &amp; Vault Bot, Hyperliquid Perp Copy-Trading &amp; Vault Bot Trading Bot, Hyperliquid Perp Copy-Trading &amp; Vault Bot Sniper… |
+| [DeputyRoller/Czkawka](https://github.com/DeputyRoller/Czkawka) |  | Fast, portable cleaner for Windows. Finds duplicate files, similar images and videos, duplicate music, empty folders, broken symlinks and big files. GUI (Kroki… |
+| [marblekilnwork/metamask-sniper-bot](https://github.com/marblekilnwork/metamask-sniper-bot) |  | MetaMask, MetaMask Trading Bot, MetaMask Sniper Bot Copy Trade MEV CLI, Metamask Sniper Bot Open Source |
+| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 視覺質檢與瀏覽器自動化Pursr測試工具 | Pursr QA Tool：視覺化 QA、瀏覽器自動化、無障礙稽核、螢幕截圖比對與 MCP 工具 |
+| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 各類系統執行庫檢查部署與管理工具 | Runtime Forge：檢查、部署、重新整理或移除 DirectX、VC++、.NET、Java、Python、Go、Rust、Git, |
+| [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | Windows套件管理員的網頁介面管理工具 | EasyWinget Web GUI：Windows Package Manager 的精簡軟體管理 |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 不執行模型也能排查惡意程式與投毒範本 | 無需運行即可檢查 LLM 模型檔案中的隱藏惡意軟體和投毒聊天範本，並構建 GGUF 檔案的乾淨副本。 |
-| [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 排查程式資安，精準檢測金鑰與污點 | 高精度 Semgrep 資安規則——適用於 Python、JavaScript、Java、PHP 的 146 條污點追蹤和機密檢測規則，涵蓋 75 個提供者。由 Robusta Studi… |
 | [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | 部署資安防護，記錄設定與運作狀態 | 部署 Avast Premium Security Fadalan，然後記錄設定和執行狀態。 |
 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) |  | A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI. |
+| [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board) |  | 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows &amp; macOS) |
+| [duyunzhoudyz/CV-Tailor](https://github.com/duyunzhoudyz/CV-Tailor) |  | CV-Tailor（简小匠）：免费开源 AI 简历制作与优化工作台｜一份母版按岗位 JD 零编造定制，内置六维 ATS 体检、21 套出版级 A4 模板、矢量 PDF/Word 无水印导出、中英双语翻译，免注册本地存储，自带大模型 Key（BYOK）。Local-first open-source resume bu… |
+| [designs-here/designs.here](https://github.com/designs-here/designs.here) |  | Good designs. Yours to use. Interface designs for React, HTML and Figma. |
 | [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta) | 開源自動將優惠轉為推廣連結轉發群組 | 面向聯盟行銷人員的開源優惠群引擎：每 20s 抓取一次，將連結替換為您的標籤，阻止重複內容並透過 WhatsApp 發送（多實例 QR）… |
-| [matheusmongarde/central](https://github.com/matheusmongarde/central) | 業務管不過來，交給 AI 團隊替你打理 | 由 AI 代理團隊營運您的企業：社群媒體、銷售、策略和營運。7 位主管、38 項葡萄牙語技能、Buffer、Google Maps 和 API p… |
+| [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) |  | Lightweight Discord client mod with 200+ plugins: message logging, themes, fake nitro, folders, silent typing. Installer plus portable archive with the Vesktop… |
 | [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | 基於選擇權數據的期貨當沖策略指標 | A.W. Strategies Indicator: 帶有選擇權資料管線的基於規則的日內期貨策略 |
 | [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | 連跳物理效果共享模組 | Bunny Hopping Mod: 適用於每位跳躍者的共享物理機制 |
-| [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) |  | 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 / Self-hosted WeCom / WeChat notification &amp; push gateway |
-| [fzakaria/tabc](https://github.com/fzakaria/tabc) | 把每個容器直接放進瀏覽器分頁裡運行 | 一個在瀏覽器分頁中執行每個容器的 OCI 執行環境。 |
-| [hazelsignal/docker-setup](https://github.com/hazelsignal/docker-setup) | Docker Windows x64 安裝套件相關檔案 | Docker, Docker Download Free Windows x64, Docker Pro Portable Setup Studio Edition, Docker Setup |
 | [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | 依需求生成即用活頁簿的技能 | Jet Reports 技能：描述活頁簿需求，為 NAV 和 Business C 產生立即可執行的 XLSX |
 | [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | 桌面閘道與 Whisper 轉錄引擎 | Supoclip Gateway Whisper: 桌面閘道與 Whisper 轉錄引擎 |
 | [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | 部署 WoW 各版本伺服器的 Helm 圖表 | Helm Charts: 部署 WoW Classic、TBC 和 WotLK 伺服器 |
-| [xintu1314/screenbench](https://github.com/xintu1314/screenbench) |  | Multi-Screen UI Design Systems &amp; Local MCP Visual Workbench for Claude Code, Cursor, Codex &amp; Antigravity. |
-| [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) |  | 乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 / Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44… |
 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 親手體驗互動 UI 與動態設計的畫廊 | 互動式 UI 與動態效果的實操展示廊 |
-| [uxpilot-ai/frontend-design-skill](https://github.com/uxpilot-ai/frontend-design-skill) | 在畫布上畫好介面直接變成前端程式碼 | 適用於 Claude Code、Codex 和 Cursor 的免費前端設計技能：在 UX Pilot 畫布上設計您的 UI，然後在程式碼中構建它 |
 | [Rain-dust/paper-vinyl](https://github.com/Rain-dust/paper-vinyl) |  | 唱片折纸 · A renderable Agent Skill for stylus-triggered paper dioramas, dual-track cues, and Blender shorts. |
 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | 基於Illustrator的Kalin向量圖工作流程 | 使用 Kalin 設計向量插畫，這是一個用於結構化藝術作品的 Illustrator 工作流程。 |
 | [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio) | 精選數位繪畫與插畫的 Krita 工作區 | Krita Dadelan Art Studio：專為數位繪畫和插畫精心打造的工作區。 |
