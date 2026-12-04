@@ -6,6 +6,7 @@
 
 | 日付 | スロット | 取得日時（UTC） | 新着 1 位（7 日） | 今週 1 位 | 今月 1 位 | 今年 1 位 | スナップショット |
 |---|---|---|---|---|---|---|---|
+| 2026-12-04 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-04T15:26:40Z | wrong-nebula/forma (3,716/日) | stablyai/orca (2,024/日) | morluto/rea (2,091/日) | deepseek-ai/deepseek-harness (2,573/日) | [2026-12-04/pt-0000](2026-12-04/pt-0000/rankings.ja.md) · [json](2026-12-04/pt-0000/stats.json) |
 | 2026-12-03 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-03T08:23:36Z | wrong-nebula/forma (2,142/日) | stablyai/orca (2,003/日) | morluto/rea (2,189/日) | deepseek-ai/deepseek-harness (2,593/日) | [2026-12-03/pt-0000](2026-12-03/pt-0000/rankings.ja.md) · [json](2026-12-03/pt-0000/stats.json) |
 | 2026-12-01 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-02T03:43:30Z | nexu-io/opengame (690/日) | stablyai/orca (1,900/日) | morluto/rea (2,280/日) | deepseek-ai/deepseek-harness (2,611/日) | [2026-12-01/pt-0000](2026-12-01/pt-0000/rankings.ja.md) · [json](2026-12-01/pt-0000/stats.json) |
 | 2026-11-30 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-11-30T19:46:47Z | gary23w/f-ck_data_brokers (784/日) | stablyai/orca (1,819/日) | morluto/rea (2,430/日) | deepseek-ai/deepseek-harness (2,651/日) | [2026-11-30/pt-0000](2026-11-30/pt-0000/rankings.ja.md) · [json](2026-11-30/pt-0000/stats.json) |

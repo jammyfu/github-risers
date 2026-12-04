@@ -118,54 +118,38 @@
 | 프로젝트 | 표의 한 줄 | 전체 설명 |
 |---|---|---|
 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) |  | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 데이터 브로커에게 삭제와 제외 요청을 대신 전송 | f*ck_data_brokers.py는 귀하를 대신하여 데이터 브로커에게 거부(opt-out) 및 삭제 요청을 보내는 무료 오픈 소스 Python 스크립트입니다. |
-| [sol1560/Captae](https://github.com/sol1560/Captae) | 미디어를 로컬에 저장하고 AI로 연결 | 브라우저 확장 프로그램과 AI 어시스턴트용 MCP 서버를 갖춘 macOS, Windows 및 Linux용 로컬 미디어 다운로더 겸 라이브러리 |
 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) |  | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS. |
 | [mocasus/unprompted](https://github.com/mocasus/unprompted) |  | Art-directed web design engine &amp; anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &amp; shadcn exporters, 25-rule CLI gate + auto-fixe… |
-| [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) |  | Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. |
+| [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) |  | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) |  | Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief |
 | [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) |  | 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 / Self-hosted WeCom / WeChat notification &amp; push gateway |
 | [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) |  | Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for… |
+| [HappyFox001/CleanJepa](https://github.com/HappyFox001/CleanJepa) |  | Clean, minimal, pure-PyTorch JEPA &amp; latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat. |
 | [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) |  | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses. |
 | [xintu1314/screenbench](https://github.com/xintu1314/screenbench) |  | Multi-Screen UI Design Systems &amp; Local MCP Visual Workbench for Claude Code, Cursor, Codex &amp; Antigravity. |
+| [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board) |  | 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows &amp; macOS) |
+| [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) |  | Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1 |
 | [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) |  | An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next. |
+| [bekov001/dsh-android](https://github.com/bekov001/dsh-android) |  | Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose |
 | [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) |  | 乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 / Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44… |
-| [CodeGeek04/agent-desktop-fleet](https://github.com/CodeGeek04/agent-desktop-fleet) | 내 PC에서 AI 에이전트용 Linux 데스크톱 실행 | 자신의 컴퓨터에서 AI 에이전트를 위한 경량 샌드박스 Linux 데스크톱을 다수 실행: microVM, MCP 도구 및 라이브 콘솔 |
+| [gee-fox/geefox](https://github.com/gee-fox/geefox) |  | GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scr… |
+| [MitchStares/drawio-design](https://github.com/MitchStares/drawio-design) |  | Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export. |
 | [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) |  | Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker. |
-| [sergiobanhos/generate-icons](https://github.com/sergiobanhos/generate-icons) | 디자인 시스템에 꼭 맞는 오리지널 아이콘 세트 제작 | 디자인 시스템과 일치하는 오리지널 아이콘 라이브러리를 그리는 에이전트 스킬(React, Vue, Svelte, React Native, SVG). |
-| [f/family-migration-story](https://github.com/f/family-migration-story) |  | Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i |
-| [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide) |  | AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu… |
-| [EnesKeremAYDIN/SeniorMode](https://github.com/EnesKeremAYDIN/SeniorMode) |  | Real-world engineering knowledge for AI coding agents. |
-| [BarrierPupa58/Upscayl](https://github.com/BarrierPupa58/Upscayl) |  | Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Install… |
+| [Mingo07-dev/Clean_your_phone](https://github.com/Mingo07-dev/Clean_your_phone) |  | 🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, exp… |
+| [zoefix/claude-manager](https://github.com/zoefix/claude-manager) |  | Claude Manager 让一台电脑同时使用多个 Claude 账号。每个账号都在自己的沙箱里工 作; 一个沙箱就像一台独立的电脑，有自己的指纹、网络出口、文件夹和浏览器，互不干扰。平时使用 Claude 时几乎感觉不到沙箱的存在，就像在本地使用一样。 |
 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 시장 이벤트가 흩어져 있나요? 하나의 기록으로 정리 | 오픈 소스 시장 이벤트 엔진. Solana, Robinhood Chain 및 파일 가져오기가 하나의 기록으로 통합됩니다: 주체, 작업, 자산, 시간, 그리고 재계산 가능한 증명. |
-| [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | 이어받기를 지원하는 빠른 Telegram 다운로더 | Rust로 작성된 빠르고 이어받기가 가능한 Telegram 다운로더, 업로더 및 내보내기 도구. 명령줄 도구 및 전체 화면 TUI. |
-| [maam00/fujikit](https://github.com/maam00/fujikit) |  | Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW co… |
 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 더 큰 압축 파일이 필요할 때, 무효 데이터 없이 생성 | 비압축 아카이브 Evihcra: 무효한 데이터를 채우지 않고 더 큰 표준 압축 아카이브를 생성합니다. C++ / Win32 + GDI+ / CLI. |
+| [maam00/fujikit](https://github.com/maam00/fujikit) |  | Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW co… |
 | [Kemerd/Broadside-RT](https://github.com/Kemerd/Broadside-RT) |  | The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame generation up to 6… |
 | [Licoy/huncrow](https://github.com/Licoy/huncrow) |  | A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and term… |
 | [shifulegend/claude-ready](https://github.com/shifulegend/claude-ready) |  | One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks. |
 | [dwisiswant0/git-coworktree](https://github.com/dwisiswant0/git-coworktree) |  | git worktree, but copy-on-write on APFS, btrfs and XFS. |
-| [DeputyRoller/Czkawka](https://github.com/DeputyRoller/Czkawka) |  | Fast, portable cleaner for Windows. Finds duplicate files, similar images and videos, duplicate music, empty folders, broken symlinks and big files. GUI (Kroki… |
-| [marblekilnwork/metamask-sniper-bot](https://github.com/marblekilnwork/metamask-sniper-bot) |  | MetaMask, MetaMask Trading Bot, MetaMask Sniper Bot Copy Trade MEV CLI, Metamask Sniper Bot Open Source |
-| [Godswill1234-ux/pursr-qa-tool](https://github.com/Godswill1234-ux/pursr-qa-tool) | 브라우저 자동화 및 시각적 QA 지원 MCP 도구 | Pursr QA Tool: 비주얼 QA, 브라우저 자동화, 접근성 감사, 스크린샷 비교 및 MCP 도구 |
-| [Ankur12321/runtime-forge](https://github.com/Ankur12321/runtime-forge) | 런타임 점검, 배포 및 관리를 위한 도구 | Runtime Forge: DirectX, VC++, .NET, Java, Python, Go, Rust, Git 검사, 배포, 새로고침 또는 제거, |
-| [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) | EasyWinget Web GUI Windows 패키지 관리 도구 | EasyWinget Web GUI: Windows Package Manager를 위한 간소화된 소프트웨어 관리 |
+| [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) |  | Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK an… |
+| [CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community) |  | Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes. |
+| [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) |  | Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build. |
+| [Beingmogutter/t3code-extended](https://github.com/Beingmogutter/t3code-extended) |  | Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation. |
 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 모델을 실행하지 않고 숨은 악성코드를 검사 | LLM 모델 파일을 실행하지 않고 숨겨진 악성코드 및 오염된 채팅 템플릿을 검사하며, 깨끗한 GGUF 파일 복사본을 빌드합니다. |
-| [testcompupa-sketch/avast-premium-security-fadalan](https://github.com/testcompupa-sketch/avast-premium-security-fadalan) | Avast 프리미엄 보안 배포 및 실행 상태 기록 | Avast Premium Security Fadalan을 배포한 다음 구성 및 런타임 상태를 문서화합니다. |
 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) |  | A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI. |
-| [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board) |  | 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows &amp; macOS) |
 | [duyunzhoudyz/CV-Tailor](https://github.com/duyunzhoudyz/CV-Tailor) |  | CV-Tailor（简小匠）：免费开源 AI 简历制作与优化工作台｜一份母版按岗位 JD 零编造定制，内置六维 ATS 体检、21 套出版级 A4 模板、矢量 PDF/Word 无水印导出、中英双语翻译，免注册本地存储，自带大模型 Key（BYOK）。Local-first open-source resume bu… |
 | [designs-here/designs.here](https://github.com/designs-here/designs.here) |  | Good designs. Yours to use. Interface designs for React, HTML and Figma. |
-| [matheusmongarde/pega-oferta](https://github.com/matheusmongarde/pega-oferta) | 할인 상품을 제휴 링크로 바꿔 WhatsApp 전송 | 제휴사를 위한 특가 그룹 오픈 소스 엔진: 20s마다 탐색, 링크를 내 태그로 교체, 중복 방지 및 WhatsApp으로 발송(다중 인스턴스 QR)… |
 | [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) |  | Lightweight Discord client mod with 200+ plugins: message logging, themes, fake nitro, folders, silent typing. Installer plus portable archive with the Vesktop… |
-| [Viomh42/a-w-strategies-indicator](https://github.com/Viomh42/a-w-strategies-indicator) | A.W. Strategies Indicator 일중 선물 전략 지표 | A.W. Strategies Indicator: 옵션 데이터 파이프라인을 갖춘 규칙 기반 당일 선물 전략 |
-| [jaankdd6-rgb/bunny-hopping-mod](https://github.com/jaankdd6-rgb/bunny-hopping-mod) | Bunny Hopping Mod 점프 물리 변경 모드 | Bunny Hopping Mod: 모든 호퍼를 위한 공유 물리 효과 |
-| [alemarrulli-svg/jet-reports-skill](https://github.com/alemarrulli-svg/jet-reports-skill) | NAV 및 Business Central용 Jet Reports 스킬 | Jet Reports 스킬: 통합 문서 요구 사항을 설명하고 NAV 및 Business C용 바로 실행 가능한 XLSX 생성 |
-| [mouhaa221/supoclip-gateway-whisper](https://github.com/mouhaa221/supoclip-gateway-whisper) | Supoclip Gateway Whisper 데스크톱 게이트웨이 및 Whisper 엔진 | Supoclip Gateway Whisper: 데스크톱 게이트웨이 및 Whisper 전사 엔진 |
-| [kimriverogacu15-png/cmangos-helm-charts](https://github.com/kimriverogacu15-png/cmangos-helm-charts) | WoW Classic, TBC, WotLK 배포용 Helm Charts | Helm Charts: WoW Classic, TBC 및 WotLK 영역 배포 |
-| [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | 직접 체험하는 인터랙티브 UI와 모션 갤러리 | 대화형 UI 및 모션을 직접 체험할 수 있는 갤러리 |
-| [Rain-dust/paper-vinyl](https://github.com/Rain-dust/paper-vinyl) |  | 唱片折纸 · A renderable Agent Skill for stylus-triggered paper dioramas, dual-track cues, and Blender shorts. |
-| [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | Illustrator용 Kalin 벡터 워크플로 | 구조화된 아트워크를 위한 Illustrator 워크플로인 Kalin으로 벡터 일러스트레이션을 디자인합니다. |
-| [prasathrathnayaka/krita-dadelan-art-studio](https://github.com/prasathrathnayaka/krita-dadelan-art-studio) | 디지털 드로잉을 위한 맞춤형 Krita 작업 공간 | Krita Dadelan Art Studio: 디지털 페인팅 및 일러스트레이션을 위해 엄선된 작업 공간. |
-| [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design) | After Effects 노드 기반 모션 워크플로 | 구조화된 노드 기반 컴포지션을 통해 After Effects에서 모듈식 모션 디자인 워크플로를 구축합니다. |
-| [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) | Whalefeed Utility 데스크톱 워크플로 자동화 툴킷 | Whalefeed Utility: 간소화된 워크플로 자동화를 위한 크로스 플랫폼 데스크톱 툴킷 |

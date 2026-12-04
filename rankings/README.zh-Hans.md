@@ -6,6 +6,7 @@
 
 | 日期 | 时段 | 获取时间（UTC） | 新仓库第 1 名（7 天） | 本周第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-04 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-04T15:26:40Z | wrong-nebula/forma (3,716/天) | stablyai/orca (2,024/天) | morluto/rea (2,091/天) | deepseek-ai/deepseek-harness (2,573/天) | [2026-12-04/pt-0000](2026-12-04/pt-0000/rankings.zh-Hans.md) · [json](2026-12-04/pt-0000/stats.json) |
 | 2026-12-03 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-03T08:23:36Z | wrong-nebula/forma (2,142/天) | stablyai/orca (2,003/天) | morluto/rea (2,189/天) | deepseek-ai/deepseek-harness (2,593/天) | [2026-12-03/pt-0000](2026-12-03/pt-0000/rankings.zh-Hans.md) · [json](2026-12-03/pt-0000/stats.json) |
 | 2026-12-01 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-02T03:43:30Z | nexu-io/opengame (690/天) | stablyai/orca (1,900/天) | morluto/rea (2,280/天) | deepseek-ai/deepseek-harness (2,611/天) | [2026-12-01/pt-0000](2026-12-01/pt-0000/rankings.zh-Hans.md) · [json](2026-12-01/pt-0000/stats.json) |
 | 2026-11-30 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-11-30T19:46:47Z | gary23w/f-ck_data_brokers (784/天) | stablyai/orca (1,819/天) | morluto/rea (2,430/天) | deepseek-ai/deepseek-harness (2,651/天) | [2026-11-30/pt-0000](2026-11-30/pt-0000/rankings.zh-Hans.md) · [json](2026-11-30/pt-0000/stats.json) |
