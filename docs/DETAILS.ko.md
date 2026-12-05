@@ -118,38 +118,50 @@
 | 프로젝트 | 표의 한 줄 | 전체 설명 |
 |---|---|---|
 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) |  | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server |
+| [mocasus/unprompted](https://github.com/mocasus/unprompted) |  | Art-directed web design engine &amp; anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 &amp; shadcn exporters, 67-check evidence ga… |
 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) |  | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS. |
-| [mocasus/unprompted](https://github.com/mocasus/unprompted) |  | Art-directed web design engine &amp; anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &amp; shadcn exporters, 25-rule CLI gate + auto-fixe… |
 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) |  | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
-| [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) |  | Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief |
 | [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) |  | 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 / Self-hosted WeCom / WeChat notification &amp; push gateway |
-| [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) |  | Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for… |
+| [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) |  | Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief |
+| [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) |  | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
 | [HappyFox001/CleanJepa](https://github.com/HappyFox001/CleanJepa) |  | Clean, minimal, pure-PyTorch JEPA &amp; latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat. |
-| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) |  | Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses. |
-| [xintu1314/screenbench](https://github.com/xintu1314/screenbench) |  | Multi-Screen UI Design Systems &amp; Local MCP Visual Workbench for Claude Code, Cursor, Codex &amp; Antigravity. |
 | [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board) |  | 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows &amp; macOS) |
-| [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) |  | Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1 |
+| [xintu1314/screenbench](https://github.com/xintu1314/screenbench) |  | Multi-Screen UI Design Systems &amp; Local MCP Visual Workbench for Claude Code, Cursor, Codex &amp; Antigravity. |
 | [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) |  | An endless cinematic steam train ride from golden hour to dusk, in your browser. three.js on WebGPU, everything made in code. Built by Claude Sonnet Next. |
+| [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) |  | Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1 |
+| [MitchStares/drawio-design](https://github.com/MitchStares/drawio-design) |  | Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export. |
+| [gee-fox/geefox](https://github.com/gee-fox/geefox) |  | GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scr… |
 | [bekov001/dsh-android](https://github.com/bekov001/dsh-android) |  | Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose |
 | [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) |  | 乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 / Qiaomu UI Learn for Antigravity: 13,500+ designs, 62 interactive UI entries, 44… |
-| [gee-fox/geefox](https://github.com/gee-fox/geefox) |  | GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scr… |
-| [MitchStares/drawio-design](https://github.com/MitchStares/drawio-design) |  | Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export. |
-| [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) |  | Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker. |
 | [Mingo07-dev/Clean_your_phone](https://github.com/Mingo07-dev/Clean_your_phone) |  | 🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, exp… |
-| [zoefix/claude-manager](https://github.com/zoefix/claude-manager) |  | Claude Manager 让一台电脑同时使用多个 Claude 账号。每个账号都在自己的沙箱里工 作; 一个沙箱就像一台独立的电脑，有自己的指纹、网络出口、文件夹和浏览器，互不干扰。平时使用 Claude 时几乎感觉不到沙箱的存在，就像在本地使用一样。 |
+| [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) |  | Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker. |
+| [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) |  | Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules. |
+| [Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals) |  | AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot. |
 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 시장 이벤트가 흩어져 있나요? 하나의 기록으로 정리 | 오픈 소스 시장 이벤트 엔진. Solana, Robinhood Chain 및 파일 가져오기가 하나의 기록으로 통합됩니다: 주체, 작업, 자산, 시간, 그리고 재계산 가능한 증명. |
-| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 더 큰 압축 파일이 필요할 때, 무효 데이터 없이 생성 | 비압축 아카이브 Evihcra: 무효한 데이터를 채우지 않고 더 큰 표준 압축 아카이브를 생성합니다. C++ / Win32 + GDI+ / CLI. |
 | [maam00/fujikit](https://github.com/maam00/fujikit) |  | Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW co… |
 | [Kemerd/Broadside-RT](https://github.com/Kemerd/Broadside-RT) |  | The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame generation up to 6… |
 | [Licoy/huncrow](https://github.com/Licoy/huncrow) |  | A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and term… |
+| [CEPV281106/tenorshare-4ukey-tool](https://github.com/CEPV281106/tenorshare-4ukey-tool) |  | Tenorshare 4uKey Tool: Device Access Utility with Passcode and Screen Access |
+| [Superdib9/tenorshare-4ukey-utility](https://github.com/Superdib9/tenorshare-4ukey-utility) |  | Tenorshare 4Ukey Utility: Desktop Device Access Recovery and Credential Reset Tool |
+| [Vidurangi/landr-plugin-bundle](https://github.com/Vidurangi/landr-plugin-bundle) |  | Landr Plugin Bundle automation script for streamlined plugin setup and use |
+| [ha1nti/anydesk-remote-desktop](https://github.com/ha1nti/anydesk-remote-desktop) |  | AnyDesk Remote Desktop: Cross-Platform Remote Access with Low-Latency Sessions and Secure Connection |
 | [shifulegend/claude-ready](https://github.com/shifulegend/claude-ready) |  | One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks. |
-| [dwisiswant0/git-coworktree](https://github.com/dwisiswant0/git-coworktree) |  | git worktree, but copy-on-write on APFS, btrfs and XFS. |
 | [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) |  | Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK an… |
 | [CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community) |  | Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes. |
 | [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) |  | Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build. |
 | [Beingmogutter/t3code-extended](https://github.com/Beingmogutter/t3code-extended) |  | Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation. |
-| [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 모델을 실행하지 않고 숨은 악성코드를 검사 | LLM 모델 파일을 실행하지 않고 숨겨진 악성코드 및 오염된 채팅 템플릿을 검사하며, 깨끗한 GGUF 파일 복사본을 빌드합니다. |
+| [aaaaaaaaa999/burning-studio](https://github.com/aaaaaaaaa999/burning-studio) |  | Burning Studio: Desktop Disc Authoring and Media Production Suite |
+| [ravboynit222/systemcare-pro](https://github.com/ravboynit222/systemcare-pro) |  | SystemCare Pro: Complete Standalone Desktop Suite with All Features Pre-Enabled and Ready to Run |
+| [vishalkaravadara07/ccleaner-pro-utility](https://github.com/vishalkaravadara07/ccleaner-pro-utility) |  | CCleaner Pro Utility: Desktop System Optimization and Cleanup Tool |
 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) |  | A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI. |
+| [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste) |  | Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists. |
+| [tobitears/ai-app-builder](https://github.com/tobitears/ai-app-builder) |  | AI App Builder: Ideas into Web Apps with AI |
+| [Dayaalamfarab1/open-higgsfield-ai-generator](https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator) |  | Open Higgsfield AI Generator: Unified AI Image and Video Creation |
+| [Korkedo/flux-ai-image-generator](https://github.com/Korkedo/flux-ai-image-generator) |  | Flux AI Image Generator: Create Stunning AI Art with Flux-1 Schnell |
 | [duyunzhoudyz/CV-Tailor](https://github.com/duyunzhoudyz/CV-Tailor) |  | CV-Tailor（简小匠）：免费开源 AI 简历制作与优化工作台｜一份母版按岗位 JD 零编造定制，内置六维 ATS 体检、21 套出版级 A4 模板、矢量 PDF/Word 无水印导出、中英双语翻译，免注册本地存储，自带大模型 Key（BYOK）。Local-first open-source resume bu… |
 | [designs-here/designs.here](https://github.com/designs-here/designs.here) |  | Good designs. Yours to use. Interface designs for React, HTML and Figma. |
+| [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) |  | JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com / Trading Portal: https://www.jastxmarket.com/ /Bo… |
 | [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) |  | Lightweight Discord client mod with 200+ plugins: message logging, themes, fake nitro, folders, silent typing. Installer plus portable archive with the Vesktop… |
+| [ammarkassabli/ai-site-cloner](https://github.com/ammarkassabli/ai-site-cloner) |  | AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders |
+| [palash-alt/youtube-ai-video-editing-system](https://github.com/palash-alt/youtube-ai-video-editing-system) |  | Shape raw footage into polished stories with an AI-driven visual workflow |
+| [contrastdata/lakeserve](https://github.com/contrastdata/lakeserve) |  | Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible. |

@@ -1,6 +1,6 @@
-# 榜单快照：洛杉矶时间 00:00，2026-12-04
+# 榜单快照：洛杉矶时间 00:00，2026-12-05
 
-时段 `pt-0000`。数据于 2026-12-04T15:26:40Z 从 GitHub API 获取（统计窗口截止：2026-12-04 UTC）。前 20 名。
+时段 `pt-0000`。数据于 2026-12-05T15:58:09Z 从 GitHub API 获取（统计窗口截止：2026-12-05 UTC）。前 20 名。
 
 ## 人工智能
 
@@ -8,126 +8,128 @@
 
 | # | 仓库 | 创建时间（UTC） | 星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 2026-12-02 | 7,012 | 3,715.6 |
-| 2 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | 2026-12-02 | 343 | 133.5 |
-| 3 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | 2026-11-29 | 636 | 126.9 |
-| 4 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 2026-12-01 | 363 | 112.1 |
-| 5 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | 2026-11-29 | 456 | 85.2 |
-| 6 | [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) | 2026-11-30 | 335 | 78.6 |
-| 7 | [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | 2026-11-27 | 517 | 74.8 |
-| 8 | [HappyFox001/CleanJepa](https://github.com/HappyFox001/CleanJepa) | 2026-11-30 | 253 | 64.0 |
-| 9 | [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | 2026-11-28 | 392 | 60.3 |
-| 10 | [xintu1314/screenbench](https://github.com/xintu1314/screenbench) | 2026-11-30 | 223 | 55.5 |
-| 11 | [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board) | 2026-11-30 | 218 | 52.5 |
-| 12 | [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) | 2026-12-01 | 186 | 51.4 |
-| 13 | [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) | 2026-11-29 | 273 | 51.0 |
-| 14 | [bekov001/dsh-android](https://github.com/bekov001/dsh-android) | 2026-11-30 | 186 | 44.8 |
-| 15 | [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) | 2026-11-30 | 183 | 41.7 |
-| 16 | [gee-fox/geefox](https://github.com/gee-fox/geefox) | 2026-11-30 | 174 | 41.7 |
-| 17 | [MitchStares/drawio-design](https://github.com/MitchStares/drawio-design) | 2026-11-29 | 195 | 41.6 |
-| 18 | [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) | 2026-11-28 | 198 | 34.6 |
-| 19 | [Mingo07-dev/Clean_your_phone](https://github.com/Mingo07-dev/Clean_your_phone) | 2026-11-29 | 158 | 33.5 |
-| 20 | [zoefix/claude-manager](https://github.com/zoefix/claude-manager) | 2026-11-29 | 163 | 30.0 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 2026-12-02 | 9,056 | 3,113.0 |
+| 2 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | 2026-11-29 | 670 | 111.0 |
+| 3 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | 2026-12-02 | 373 | 103.8 |
+| 4 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 2026-12-01 | 431 | 101.2 |
+| 5 | [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) | 2026-11-30 | 504 | 95.4 |
+| 6 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | 2026-11-29 | 560 | 87.8 |
+| 7 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | 2026-12-02 | 220 | 76.1 |
+| 8 | [HappyFox001/CleanJepa](https://github.com/HappyFox001/CleanJepa) | 2026-11-30 | 346 | 69.6 |
+| 9 | [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board) | 2026-11-30 | 326 | 63.0 |
+| 10 | [xintu1314/screenbench](https://github.com/xintu1314/screenbench) | 2026-11-30 | 243 | 48.2 |
+| 11 | [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) | 2026-11-29 | 282 | 44.2 |
+| 12 | [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) | 2026-12-01 | 200 | 43.1 |
+| 13 | [MitchStares/drawio-design](https://github.com/MitchStares/drawio-design) | 2026-11-29 | 220 | 38.5 |
+| 14 | [gee-fox/geefox](https://github.com/gee-fox/geefox) | 2026-11-30 | 200 | 38.5 |
+| 15 | [bekov001/dsh-android](https://github.com/bekov001/dsh-android) | 2026-11-30 | 186 | 35.9 |
+| 16 | [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) | 2026-11-30 | 183 | 33.8 |
+| 17 | [Mingo07-dev/Clean_your_phone](https://github.com/Mingo07-dev/Clean_your_phone) | 2026-11-29 | 182 | 31.7 |
+| 18 | [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) | 2026-11-28 | 212 | 31.4 |
+| 19 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) ⚠ | 2026-12-03 | 756 | 346.1 |
+| 20 | [Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals) ⚠ | 2026-12-05 | 180 | 180.0 |
+
+⚠（刷星迹象）= 星多却几乎没人 fork、账号刚注册、或 fork 数接近星数，规则见 [docs/ANTI_ABUSE.md](docs/ANTI_ABUSE.md)。照常收录，但排在所有正常项目之后，也不会当榜首。明显刷榜的（批量克隆、假关注等）直接剔除。
 
 ### 本周增长最快（近 7 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +14,169 | 2,024.1 | 155,932 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | +9,181 | 1,311.6 | 489,240 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +5,096 | 728.0 | 204,683 |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +4,984 | 712.0 | 316,345 |
-| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +4,604 | 657.7 | 95,716 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +3,815 | 545.0 | 158,628 |
-| 7 | [yetone/magpie](https://github.com/yetone/magpie) | +3,417 | 488.1 | 45,677 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | +3,377 | 482.4 | 125,504 |
-| 9 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +3,287 | 469.6 | 290,894 |
-| 10 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +3,261 | 465.9 | 82,254 |
-| 11 | [anthropics/skills](https://github.com/anthropics/skills) | +3,120 | 445.7 | 204,295 |
-| 12 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +2,993 | 427.6 | 156,956 |
-| 13 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +2,040 | 291.4 | 268,265 |
-| 14 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +2,020 | 288.6 | 117,125 |
-| 15 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | +1,961 | 280.1 | 119,420 |
-| 16 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | +1,953 | 279.0 | 122,583 |
-| 17 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | +1,768 | 252.6 | 159,153 |
-| 18 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | +1,765 | 252.1 | 231,011 |
-| 19 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | +1,736 | 248.0 | 121,724 |
-| 20 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | +1,619 | 231.3 | 92,191 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +14,410 | 2,058.6 | 157,806 |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | +8,964 | 1,280.6 | 490,216 |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +4,979 | 711.3 | 316,913 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +4,889 | 698.4 | 205,233 |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +4,434 | 633.4 | 96,120 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +3,743 | 534.7 | 159,185 |
+| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | +3,417 | 488.1 | 125,859 |
+| 8 | [yetone/magpie](https://github.com/yetone/magpie) | +3,332 | 476.0 | 45,940 |
+| 9 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +3,186 | 455.1 | 291,200 |
+| 10 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +3,107 | 443.9 | 82,474 |
+| 11 | [anthropics/skills](https://github.com/anthropics/skills) | +3,012 | 430.3 | 204,644 |
+| 12 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +3,003 | 429.0 | 157,325 |
+| 13 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +2,088 | 298.3 | 268,495 |
+| 14 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | +2,033 | 290.4 | 119,662 |
+| 15 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | +2,006 | 286.6 | 122,823 |
+| 16 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +1,920 | 274.3 | 117,335 |
+| 17 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | +1,726 | 246.6 | 159,304 |
+| 18 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | +1,712 | 244.6 | 231,205 |
+| 19 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | +1,649 | 235.6 | 121,832 |
+| 20 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | +1,593 | 227.6 | 92,362 |
 
 ### 本月增长最快（近 30 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | +62,718 | 2,090.6 | 489,240 |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | +41,116 | 1,370.5 | 155,932 |
-| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +24,082 | 802.7 | 82,254 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +21,263 | 708.8 | 204,683 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +20,556 | 685.2 | 316,345 |
-| 6 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +20,336 | 677.9 | 290,894 |
-| 7 | [anthropics/skills](https://github.com/anthropics/skills) | +17,526 | 584.2 | 204,295 |
-| 8 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +17,383 | 579.4 | 95,716 |
-| 9 | [yetone/magpie](https://github.com/yetone/magpie) | +16,585 | 552.8 | 45,677 |
-| 10 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | +16,115 | 537.2 | 125,504 |
-| 11 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +15,350 | 511.7 | 156,956 |
-| 12 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +14,044 | 468.1 | 158,628 |
-| 13 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | +9,982 | 332.7 | 121,724 |
-| 14 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | +9,805 | 326.8 | 122,583 |
-| 15 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +9,108 | 303.6 | 268,265 |
-| 16 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +8,929 | 297.6 | 117,125 |
-| 17 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | +8,771 | 292.4 | 119,420 |
-| 18 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | +8,267 | 275.6 | 159,153 |
-| 19 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | +8,239 | 274.6 | 92,191 |
-| 20 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | +7,630 | 254.3 | 231,011 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | +59,912 | 1,997.1 | 490,216 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | +41,988 | 1,399.6 | 157,806 |
+| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +22,846 | 761.5 | 82,474 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +21,039 | 701.3 | 205,233 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +20,440 | 681.3 | 316,913 |
+| 6 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +19,190 | 639.7 | 291,200 |
+| 7 | [anthropics/skills](https://github.com/anthropics/skills) | +17,551 | 585.0 | 204,644 |
+| 8 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +17,199 | 573.3 | 96,120 |
+| 9 | [yetone/magpie](https://github.com/yetone/magpie) | +16,198 | 539.9 | 45,940 |
+| 10 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | +15,945 | 531.5 | 125,859 |
+| 11 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +15,179 | 506.0 | 157,325 |
+| 12 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +14,034 | 467.8 | 159,185 |
+| 13 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | +9,804 | 326.8 | 122,823 |
+| 14 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | +9,221 | 307.4 | 121,832 |
+| 15 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +9,006 | 300.2 | 268,495 |
+| 16 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | +8,757 | 291.9 | 119,662 |
+| 17 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +8,715 | 290.5 | 117,335 |
+| 18 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | +8,147 | 271.6 | 92,362 |
+| 19 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | +8,118 | 270.6 | 159,304 |
+| 20 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | +7,565 | 252.2 | 231,205 |
 
 ### 今年增长最快（近 365 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +290,763 | 2,573.1 † (÷113 天) | 290,894 |
-| 2 | [morluto/rea](https://github.com/morluto/rea) | +488,837 | 2,089.0 † (÷234 天) | 489,240 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +204,443 | 1,168.2 † (÷175 天) | 204,683 |
-| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | +395,353 | 1,083.2 | 395,639 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +316,110 | 987.8 † (÷320 天) | 316,345 |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +268,150 | 734.7 | 268,265 |
-| 7 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +156,804 | 640.0 † (÷245 天) | 156,956 |
-| 8 | [yetone/magpie](https://github.com/yetone/magpie) | +45,527 | 632.3 † (÷72 天) | 45,677 |
-| 9 | [stablyai/orca](https://github.com/stablyai/orca) | +155,135 | 592.1 † (÷262 天) | 155,932 |
-| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | +197,187 | 540.2 | 231,011 |
-| 11 | [anthropics/skills](https://github.com/anthropics/skills) | +185,485 | 508.2 | 204,295 |
-| 12 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +82,146 | 486.1 † (÷169 天) | 82,254 |
-| 13 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | +125,335 | 435.2 † (÷288 天) | 125,504 |
-| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +158,108 | 433.2 | 158,628 |
-| 15 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | +119,305 | 430.7 † (÷277 天) | 119,420 |
-| 16 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | +153,662 | 421.0 | 159,153 |
-| 17 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | +122,508 | 419.5 † (÷292 天) | 122,583 |
-| 18 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +117,057 | 413.6 † (÷283 天) | 117,125 |
-| 19 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +95,554 | 355.2 † (÷269 天) | 95,716 |
-| 20 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | +121,204 | 332.1 | 121,724 |
+| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +291,056 | 2,553.1 † (÷114 天) | 291,200 |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | +489,819 | 2,084.3 † (÷235 天) | 490,216 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +205,014 | 1,164.9 † (÷176 天) | 205,233 |
+| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | +395,379 | 1,083.2 | 395,677 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +316,713 | 986.6 † (÷321 天) | 316,913 |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +268,401 | 735.3 | 268,495 |
+| 7 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +157,199 | 639.0 † (÷246 天) | 157,325 |
+| 8 | [yetone/magpie](https://github.com/yetone/magpie) | +45,825 | 627.7 † (÷73 天) | 45,940 |
+| 9 | [stablyai/orca](https://github.com/stablyai/orca) | +157,047 | 597.1 † (÷263 天) | 157,806 |
+| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | +196,948 | 539.6 | 231,205 |
+| 11 | [anthropics/skills](https://github.com/anthropics/skills) | +185,666 | 508.7 | 204,644 |
+| 12 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | +82,390 | 484.6 † (÷170 天) | 82,474 |
+| 13 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | +125,704 | 435.0 † (÷289 天) | 125,859 |
+| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | +158,485 | 434.2 | 159,185 |
+| 15 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | +119,582 | 430.2 † (÷278 天) | 119,662 |
+| 16 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | +153,712 | 421.1 | 159,304 |
+| 17 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | +122,729 | 418.9 † (÷293 天) | 122,823 |
+| 18 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +117,248 | 412.8 † (÷284 天) | 117,335 |
+| 19 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +95,977 | 355.5 † (÷270 天) | 96,120 |
+| 20 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | +121,288 | 332.3 | 121,832 |
 
 ### 总星标数（历史累计）
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 489,240 |
-| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395,639 |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316,345 |
-| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 290,894 |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268,265 |
-| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 231,011 |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 204,683 |
-| 8 | [anthropics/skills](https://github.com/anthropics/skills) | 204,295 |
-| 9 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 159,153 |
-| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 158,628 |
-| 11 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 156,956 |
-| 12 | [stablyai/orca](https://github.com/stablyai/orca) | 155,932 |
-| 13 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 125,504 |
-| 14 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 122,583 |
-| 15 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 121,724 |
-| 16 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 119,420 |
-| 17 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,125 |
-| 18 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 95,716 |
-| 19 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 92,191 |
-| 20 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 82,254 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 490,216 |
+| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395,677 |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 316,913 |
+| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291,200 |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268,495 |
+| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 231,205 |
+| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 205,233 |
+| 8 | [anthropics/skills](https://github.com/anthropics/skills) | 204,644 |
+| 9 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 159,304 |
+| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 159,185 |
+| 11 | [stablyai/orca](https://github.com/stablyai/orca) | 157,806 |
+| 12 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,325 |
+| 13 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 125,859 |
+| 14 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 122,823 |
+| 15 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 121,832 |
+| 16 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 119,662 |
+| 17 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,335 |
+| 18 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 96,120 |
+| 19 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 92,362 |
+| 20 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 82,474 |
 
 ## 开发者工具
 
@@ -135,17 +137,24 @@
 
 | # | 仓库 | 创建时间（UTC） | 星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 2026-11-30 | 1,159 | 292.1 |
-| 2 | [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 2026-11-28 | 512 | 83.2 |
-| 3 | [maam00/fujikit](https://github.com/maam00/fujikit) | 2026-11-30 | 236 | 58.8 |
-| 4 | [Kemerd/Broadside-RT](https://github.com/Kemerd/Broadside-RT) | 2026-11-29 | 228 | 43.1 |
-| 5 | [Licoy/huncrow](https://github.com/Licoy/huncrow) | 2026-11-30 | 160 | 37.2 |
-| 6 | [shifulegend/claude-ready](https://github.com/shifulegend/claude-ready) | 2026-11-28 | 159 | 27.5 |
-| 7 | [dwisiswant0/git-coworktree](https://github.com/dwisiswant0/git-coworktree) | 2026-11-27 | 136 | 19.5 |
-| 8 | [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) ⚠ | 2026-12-04 | 211 | 211.0 |
-| 9 | [CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community) ⚠ | 2026-12-04 | 210 | 210.0 |
-| 10 | [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) ⚠ | 2026-12-04 | 210 | 210.0 |
-| 11 | [Beingmogutter/t3code-extended](https://github.com/Beingmogutter/t3code-extended) ⚠ | 2026-12-04 | 208 | 208.0 |
+| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | 2026-11-30 | 1,162 | 232.9 |
+| 2 | [maam00/fujikit](https://github.com/maam00/fujikit) | 2026-11-30 | 238 | 47.3 |
+| 3 | [Kemerd/Broadside-RT](https://github.com/Kemerd/Broadside-RT) | 2026-11-29 | 228 | 36.1 |
+| 4 | [Licoy/huncrow](https://github.com/Licoy/huncrow) | 2026-11-30 | 172 | 32.3 |
+| 5 | [CEPV281106/tenorshare-4ukey-tool](https://github.com/CEPV281106/tenorshare-4ukey-tool) | 2026-12-01 | 119 | 28.2 |
+| 6 | [Superdib9/tenorshare-4ukey-utility](https://github.com/Superdib9/tenorshare-4ukey-utility) | 2026-12-01 | 119 | 28.2 |
+| 7 | [Vidurangi/landr-plugin-bundle](https://github.com/Vidurangi/landr-plugin-bundle) | 2026-12-01 | 119 | 28.1 |
+| 8 | [ha1nti/anydesk-remote-desktop](https://github.com/ha1nti/anydesk-remote-desktop) | 2026-12-01 | 117 | 27.6 |
+| 9 | [shifulegend/claude-ready](https://github.com/shifulegend/claude-ready) | 2026-11-28 | 164 | 24.1 |
+| 10 | [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) ⚠ | 2026-12-04 | 214 | 129.4 |
+| 11 | [CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community) ⚠ | 2026-12-04 | 209 | 126.3 |
+| 12 | [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) ⚠ | 2026-12-04 | 209 | 126.3 |
+| 13 | [Beingmogutter/t3code-extended](https://github.com/Beingmogutter/t3code-extended) ⚠ | 2026-12-04 | 207 | 125.1 |
+| 14 | [aaaaaaaaa999/burning-studio](https://github.com/aaaaaaaaa999/burning-studio) ⚠ | 2026-12-01 | 120 | 28.3 |
+| 15 | [ravboynit222/systemcare-pro](https://github.com/ravboynit222/systemcare-pro) ⚠ | 2026-12-01 | 119 | 28.2 |
+| 16 | [vishalkaravadara07/ccleaner-pro-utility](https://github.com/vishalkaravadara07/ccleaner-pro-utility) ⚠ | 2026-12-01 | 119 | 28.1 |
+
+⚠ = 疑似破解 / 盗版 / 激活工具类仓库（按名称或描述规则识别，规则见 [docs/CATEGORIES.md](docs/CATEGORIES.md)）。这类仓库照常收录，但一律排在所有正常项目之后，也不会出现在各类榜首里。
 
 ⚠（刷星迹象）= 星多却几乎没人 fork、账号刚注册、或 fork 数接近星数，规则见 [docs/ANTI_ABUSE.md](docs/ANTI_ABUSE.md)。照常收录，但排在所有正常项目之后，也不会当榜首。明显刷榜的（批量克隆、假关注等）直接剔除。
 
@@ -153,53 +162,53 @@
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed) | +631 | 90.1 | 96,377 |
-| 2 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | +417 | 59.6 | 70,777 |
-| 3 | [astral-sh/uv](https://github.com/astral-sh/uv) | +393 | 56.1 | 92,993 |
-| 4 | [oven-sh/bun](https://github.com/oven-sh/bun) | +333 | 47.6 | 97,241 |
-| 5 | [cli/cli](https://github.com/cli/cli) | +269 | 38.4 | 47,498 |
-| 6 | [jdx/mise](https://github.com/jdx/mise) | +247 | 35.3 | 36,800 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix) | +221 | 31.6 | 47,252 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome) | +130 | 18.6 | 26,346 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed) | +630 | 90.0 | 96,429 |
+| 2 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | +423 | 60.4 | 70,802 |
+| 3 | [astral-sh/uv](https://github.com/astral-sh/uv) | +407 | 58.1 | 93,021 |
+| 4 | [oven-sh/bun](https://github.com/oven-sh/bun) | +324 | 46.3 | 97,249 |
+| 5 | [jdx/mise](https://github.com/jdx/mise) | +259 | 37.0 | 36,819 |
+| 6 | [cli/cli](https://github.com/cli/cli) | +255 | 36.4 | 47,515 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix) | +230 | 32.9 | 47,280 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome) | +133 | 19.0 | 26,360 |
 
 ### 本月增长最快（近 30 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed) | +4,007 | 133.6 | 96,377 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv) | +1,632 | 54.4 | 92,993 |
-| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | +1,205 | 40.2 | 70,777 |
-| 4 | [jdx/mise](https://github.com/jdx/mise) | +1,133 | 37.8 | 36,800 |
-| 5 | [oven-sh/bun](https://github.com/oven-sh/bun) | +890 | 29.7 | 97,241 |
-| 6 | [cli/cli](https://github.com/cli/cli) | +698 | 23.3 | 47,498 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix) | +581 | 19.4 | 47,252 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome) | +342 | 11.4 | 26,346 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed) | +3,972 | 132.4 | 96,429 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv) | +1,652 | 55.1 | 93,021 |
+| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | +1,230 | 41.0 | 70,802 |
+| 4 | [jdx/mise](https://github.com/jdx/mise) | +1,120 | 37.3 | 36,819 |
+| 5 | [oven-sh/bun](https://github.com/oven-sh/bun) | +893 | 29.8 | 97,249 |
+| 6 | [cli/cli](https://github.com/cli/cli) | +701 | 23.4 | 47,515 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix) | +604 | 20.1 | 47,280 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome) | +351 | 11.7 | 26,360 |
 
 ### 今年增长最快（近 365 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed) | +27,627 | 75.7 | 96,377 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv) | +20,310 | 55.6 | 92,993 |
-| 3 | [oven-sh/bun](https://github.com/oven-sh/bun) | +16,071 | 44.0 | 97,241 |
-| 4 | [jdx/mise](https://github.com/jdx/mise) | +15,397 | 42.2 | 36,800 |
-| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | +13,668 | 37.4 | 70,777 |
-| 6 | [cli/cli](https://github.com/cli/cli) | +6,595 | 18.1 | 47,498 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix) | +6,486 | 17.8 | 47,252 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome) | +4,336 | 11.9 | 26,346 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed) | +27,626 | 75.7 | 96,429 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv) | +20,294 | 55.6 | 93,021 |
+| 3 | [oven-sh/bun](https://github.com/oven-sh/bun) | +15,474 | 42.4 | 97,249 |
+| 4 | [jdx/mise](https://github.com/jdx/mise) | +15,403 | 42.2 | 36,819 |
+| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | +13,682 | 37.5 | 70,802 |
+| 6 | [cli/cli](https://github.com/cli/cli) | +6,613 | 18.1 | 47,515 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix) | +6,505 | 17.8 | 47,280 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome) | +4,329 | 11.9 | 26,360 |
 
 ### 总星标数（历史累计）
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [oven-sh/bun](https://github.com/oven-sh/bun) | 97,241 |
-| 2 | [zed-industries/zed](https://github.com/zed-industries/zed) | 96,377 |
-| 3 | [astral-sh/uv](https://github.com/astral-sh/uv) | 92,993 |
-| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | 70,777 |
-| 5 | [cli/cli](https://github.com/cli/cli) | 47,498 |
-| 6 | [helix-editor/helix](https://github.com/helix-editor/helix) | 47,252 |
-| 7 | [jdx/mise](https://github.com/jdx/mise) | 36,800 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome) | 26,346 |
+| 1 | [oven-sh/bun](https://github.com/oven-sh/bun) | 97,249 |
+| 2 | [zed-industries/zed](https://github.com/zed-industries/zed) | 96,429 |
+| 3 | [astral-sh/uv](https://github.com/astral-sh/uv) | 93,021 |
+| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) | 70,802 |
+| 5 | [cli/cli](https://github.com/cli/cli) | 47,515 |
+| 6 | [helix-editor/helix](https://github.com/helix-editor/helix) | 47,280 |
+| 7 | [jdx/mise](https://github.com/jdx/mise) | 36,819 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome) | 26,360 |
 
 ## 安全
 
@@ -207,59 +216,58 @@
 
 | # | 仓库 | 创建时间（UTC） | 星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | 2026-11-27 | 670 | 96.5 |
 
 ### 本周增长最快（近 7 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +228 | 32.6 | 40,028 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | +222 | 31.7 | 33,556 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | +183 | 26.1 | 18,189 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | +111 | 15.9 | 34,322 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner) | +67 | 9.6 | 11,709 |
-| 6 | [anchore/grype](https://github.com/anchore/grype) | +52 | 7.4 | 13,407 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | +34 | 4.9 | 9,655 |
-| 8 | [securego/gosec](https://github.com/securego/gosec) | +9 | 1.3 | 9,035 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +217 | 31.0 | 40,042 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | +207 | 29.6 | 33,576 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | +182 | 26.0 | 18,203 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | +112 | 16.0 | 34,327 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner) | +73 | 10.4 | 11,715 |
+| 6 | [anchore/grype](https://github.com/anchore/grype) | +48 | 6.9 | 13,410 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | +38 | 5.4 | 9,661 |
+| 8 | [securego/gosec](https://github.com/securego/gosec) | +10 | 1.4 | 9,034 |
 
 ### 本月增长最快（近 30 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +1,106 | 36.9 | 40,028 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | +1,043 | 34.8 | 33,556 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | +762 | 25.4 | 18,189 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | +485 | 16.2 | 34,322 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner) | +336 | 11.2 | 11,709 |
-| 6 | [anchore/grype](https://github.com/anchore/grype) | +243 | 8.1 | 13,407 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | +106 | 3.5 | 9,655 |
-| 8 | [securego/gosec](https://github.com/securego/gosec) | +42 | 1.4 | 9,035 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +1,088 | 36.3 | 40,042 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | +1,048 | 34.9 | 33,576 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | +761 | 25.4 | 18,203 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | +477 | 15.9 | 34,327 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner) | +335 | 11.2 | 11,715 |
+| 6 | [anchore/grype](https://github.com/anchore/grype) | +242 | 8.1 | 13,410 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | +111 | 3.7 | 9,661 |
+| 8 | [securego/gosec](https://github.com/securego/gosec) | +41 | 1.4 | 9,034 |
 
 ### 今年增长最快（近 365 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +10,831 | 29.7 | 40,028 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | +8,166 | 22.4 | 33,556 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | +4,849 | 13.3 | 18,189 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | +3,775 | 10.3 | 34,322 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner) | +3,697 | 10.1 | 11,709 |
-| 6 | [anchore/grype](https://github.com/anchore/grype) | +2,450 | 6.7 | 13,407 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | +1,291 | 3.5 | 9,655 |
-| 8 | [securego/gosec](https://github.com/securego/gosec) | +563 | 1.5 | 9,035 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | +10,834 | 29.7 | 40,042 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | +8,170 | 22.4 | 33,576 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | +4,863 | 13.3 | 18,203 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | +3,775 | 10.3 | 34,327 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner) | +3,696 | 10.1 | 11,715 |
+| 6 | [anchore/grype](https://github.com/anchore/grype) | +2,449 | 6.7 | 13,410 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | +1,297 | 3.6 | 9,661 |
+| 8 | [securego/gosec](https://github.com/securego/gosec) | +558 | 1.5 | 9,034 |
 
 ### 总星标数（历史累计）
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 40,028 |
-| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 34,322 |
-| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 33,556 |
-| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | 18,189 |
-| 5 | [anchore/grype](https://github.com/anchore/grype) | 13,407 |
-| 6 | [google/osv-scanner](https://github.com/google/osv-scanner) | 11,709 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | 9,655 |
-| 8 | [securego/gosec](https://github.com/securego/gosec) | 9,035 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 40,042 |
+| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 34,327 |
+| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 33,576 |
+| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | 18,203 |
+| 5 | [anchore/grype](https://github.com/anchore/grype) | 13,410 |
+| 6 | [google/osv-scanner](https://github.com/google/osv-scanner) | 11,715 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | 9,661 |
+| 8 | [securego/gosec](https://github.com/securego/gosec) | 9,034 |
 
 ## Web / 前端
 
@@ -267,10 +275,16 @@
 
 | # | 仓库 | 创建时间（UTC） | 星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) | 2026-12-01 | 265 | 74.5 |
-| 2 | [duyunzhoudyz/CV-Tailor](https://github.com/duyunzhoudyz/CV-Tailor) | 2026-11-29 | 137 | 27.9 |
-| 3 | [designs-here/designs.here](https://github.com/designs-here/designs.here) | 2026-11-29 | 113 | 21.1 |
-| 4 | [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) ⚠ | 2026-12-02 | 213 | 123.2 |
+| 1 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) | 2026-12-01 | 283 | 61.8 |
+| 2 | [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste) | 2026-12-03 | 100 | 43.4 |
+| 3 | [tobitears/ai-app-builder](https://github.com/tobitears/ai-app-builder) | 2026-12-01 | 120 | 28.3 |
+| 4 | [Dayaalamfarab1/open-higgsfield-ai-generator](https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator) | 2026-11-30 | 119 | 24.4 |
+| 5 | [Korkedo/flux-ai-image-generator](https://github.com/Korkedo/flux-ai-image-generator) | 2026-11-30 | 119 | 24.4 |
+| 6 | [duyunzhoudyz/CV-Tailor](https://github.com/duyunzhoudyz/CV-Tailor) | 2026-11-29 | 144 | 24.3 |
+| 7 | [designs-here/designs.here](https://github.com/designs-here/designs.here) | 2026-11-29 | 114 | 17.9 |
+| 8 | [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) ⚠ | 2026-12-05 | 172 | 172.0 |
+| 9 | [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) ⚠ | 2026-12-02 | 212 | 77.1 |
+| 10 | [ammarkassabli/ai-site-cloner](https://github.com/ammarkassabli/ai-site-cloner) ⚠ | 2026-11-30 | 120 | 24.5 |
 
 ⚠（刷星迹象）= 星多却几乎没人 fork、账号刚注册、或 fork 数接近星数，规则见 [docs/ANTI_ABUSE.md](docs/ANTI_ABUSE.md)。照常收录，但排在所有正常项目之后，也不会当榜首。明显刷榜的（批量克隆、假关注等）直接剔除。
 
@@ -278,53 +292,53 @@
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | +792 | 113.1 | 129,967 |
-| 2 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +455 | 65.0 | 90,232 |
-| 3 | [facebook/react](https://github.com/facebook/react) | +376 | 53.7 | 252,731 |
-| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | +347 | 49.6 | 99,144 |
-| 5 | [vercel/next.js](https://github.com/vercel/next.js) | +311 | 44.4 | 143,980 |
-| 6 | [withastro/astro](https://github.com/withastro/astro) | +272 | 38.9 | 64,502 |
-| 7 | [vuejs/core](https://github.com/vuejs/core) | +263 | 37.6 | 55,304 |
-| 8 | [tanstack/query](https://github.com/tanstack/query) | +173 | 24.7 | 50,826 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | +768 | 109.7 | 130,015 |
+| 2 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +452 | 64.6 | 90,249 |
+| 3 | [facebook/react](https://github.com/facebook/react) | +374 | 53.4 | 252,421 |
+| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | +330 | 47.1 | 99,146 |
+| 5 | [vercel/next.js](https://github.com/vercel/next.js) | +299 | 42.7 | 143,961 |
+| 6 | [withastro/astro](https://github.com/withastro/astro) | +272 | 38.9 | 64,527 |
+| 7 | [vuejs/core](https://github.com/vuejs/core) | +254 | 36.3 | 55,283 |
+| 8 | [tanstack/query](https://github.com/tanstack/query) | +176 | 25.1 | 50,841 |
 
 ### 本月增长最快（近 30 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | +2,862 | 95.4 | 129,967 |
-| 2 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +1,842 | 61.4 | 90,232 |
-| 3 | [facebook/react](https://github.com/facebook/react) | +1,523 | 50.8 | 252,731 |
-| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | +1,268 | 42.3 | 99,144 |
-| 5 | [vercel/next.js](https://github.com/vercel/next.js) | +923 | 30.8 | 143,980 |
-| 6 | [withastro/astro](https://github.com/withastro/astro) | +878 | 29.3 | 64,502 |
-| 7 | [vuejs/core](https://github.com/vuejs/core) | +579 | 19.3 | 55,304 |
-| 8 | [tanstack/query](https://github.com/tanstack/query) | +354 | 11.8 | 50,826 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | +2,841 | 94.7 | 130,015 |
+| 2 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +1,862 | 62.1 | 90,249 |
+| 3 | [facebook/react](https://github.com/facebook/react) | +1,479 | 49.3 | 252,421 |
+| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | +1,274 | 42.5 | 99,146 |
+| 5 | [withastro/astro](https://github.com/withastro/astro) | +886 | 29.5 | 64,527 |
+| 6 | [vercel/next.js](https://github.com/vercel/next.js) | +862 | 28.7 | 143,961 |
+| 7 | [vuejs/core](https://github.com/vuejs/core) | +565 | 18.8 | 55,283 |
+| 8 | [tanstack/query](https://github.com/tanstack/query) | +373 | 12.4 | 50,841 |
 
 ### 今年增长最快（近 365 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | +30,764 | 84.3 | 129,967 |
-| 2 | [facebook/react](https://github.com/facebook/react) | +15,338 | 42.0 | 252,731 |
-| 3 | [withastro/astro](https://github.com/withastro/astro) | +10,765 | 29.5 | 64,502 |
-| 4 | [vercel/next.js](https://github.com/vercel/next.js) | +10,470 | 28.7 | 143,980 |
-| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | +9,174 | 25.1 | 99,144 |
-| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +6,471 | 17.7 | 90,232 |
-| 7 | [vuejs/core](https://github.com/vuejs/core) | +3,832 | 10.5 | 55,304 |
-| 8 | [tanstack/query](https://github.com/tanstack/query) | +3,760 | 10.3 | 50,826 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | +30,767 | 84.3 | 130,015 |
+| 2 | [facebook/react](https://github.com/facebook/react) | +14,983 | 41.0 | 252,421 |
+| 3 | [withastro/astro](https://github.com/withastro/astro) | +10,781 | 29.5 | 64,527 |
+| 4 | [vercel/next.js](https://github.com/vercel/next.js) | +10,408 | 28.5 | 143,961 |
+| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | +9,161 | 25.1 | 99,146 |
+| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | +6,482 | 17.8 | 90,249 |
+| 7 | [vuejs/core](https://github.com/vuejs/core) | +3,809 | 10.4 | 55,283 |
+| 8 | [tanstack/query](https://github.com/tanstack/query) | +3,768 | 10.3 | 50,841 |
 
 ### 总星标数（历史累计）
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [facebook/react](https://github.com/facebook/react) | 252,731 |
-| 2 | [vercel/next.js](https://github.com/vercel/next.js) | 143,980 |
-| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 129,967 |
-| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | 99,144 |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,232 |
-| 6 | [withastro/astro](https://github.com/withastro/astro) | 64,502 |
-| 7 | [vuejs/core](https://github.com/vuejs/core) | 55,304 |
-| 8 | [tanstack/query](https://github.com/tanstack/query) | 50,826 |
+| 1 | [facebook/react](https://github.com/facebook/react) | 252,421 |
+| 2 | [vercel/next.js](https://github.com/vercel/next.js) | 143,961 |
+| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 130,015 |
+| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | 99,146 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,249 |
+| 6 | [withastro/astro](https://github.com/withastro/astro) | 64,527 |
+| 7 | [vuejs/core](https://github.com/vuejs/core) | 55,283 |
+| 8 | [tanstack/query](https://github.com/tanstack/query) | 50,841 |
 
 ## 基础设施
 
@@ -337,53 +351,53 @@
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | +416 | 59.4 | 129,221 |
-| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | +378 | 54.0 | 79,975 |
-| 3 | [docker/compose](https://github.com/docker/compose) | +335 | 47.9 | 39,248 |
-| 4 | [grafana/grafana](https://github.com/grafana/grafana) | +323 | 46.1 | 78,476 |
-| 5 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | +304 | 43.4 | 68,175 |
-| 6 | [traefik/traefik](https://github.com/traefik/traefik) | +237 | 33.9 | 65,969 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | +155 | 22.1 | 50,500 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | +45 | 6.4 | 25,984 |
+| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | +404 | 57.7 | 128,925 |
+| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | +369 | 52.7 | 80,001 |
+| 3 | [docker/compose](https://github.com/docker/compose) | +342 | 48.9 | 39,257 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | +296 | 42.3 | 68,193 |
+| 5 | [grafana/grafana](https://github.com/grafana/grafana) | +294 | 42.0 | 78,465 |
+| 6 | [traefik/traefik](https://github.com/traefik/traefik) | +221 | 31.6 | 65,977 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | +144 | 20.6 | 50,500 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | +45 | 6.4 | 25,981 |
 
 ### 本月增长最快（近 30 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | +1,338 | 44.6 | 68,175 |
-| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | +1,332 | 44.4 | 79,975 |
-| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | +1,116 | 37.2 | 129,221 |
-| 4 | [grafana/grafana](https://github.com/grafana/grafana) | +940 | 31.3 | 78,476 |
-| 5 | [docker/compose](https://github.com/docker/compose) | +710 | 23.7 | 39,248 |
-| 6 | [traefik/traefik](https://github.com/traefik/traefik) | +570 | 19.0 | 65,969 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | +420 | 14.0 | 50,500 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | +171 | 5.7 | 25,984 |
+| 1 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | +1,342 | 44.7 | 68,193 |
+| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | +1,323 | 44.1 | 80,001 |
+| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | +1,100 | 36.7 | 128,925 |
+| 4 | [grafana/grafana](https://github.com/grafana/grafana) | +897 | 29.9 | 78,465 |
+| 5 | [docker/compose](https://github.com/docker/compose) | +714 | 23.8 | 39,257 |
+| 6 | [traefik/traefik](https://github.com/traefik/traefik) | +576 | 19.2 | 65,977 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | +412 | 13.7 | 50,500 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | +168 | 5.6 | 25,981 |
 
 ### 今年增长最快（近 365 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | +12,575 | 34.5 | 79,975 |
-| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | +11,596 | 31.8 | 129,221 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana) | +8,260 | 22.6 | 78,476 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | +7,305 | 20.0 | 68,175 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik) | +6,624 | 18.1 | 65,969 |
-| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | +3,950 | 10.8 | 50,500 |
-| 7 | [docker/compose](https://github.com/docker/compose) | +3,116 | 8.5 | 39,248 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | +2,075 | 5.7 | 25,984 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | +12,599 | 34.5 | 80,001 |
+| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | +11,214 | 30.7 | 128,925 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana) | +8,228 | 22.5 | 78,465 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | +7,310 | 20.0 | 68,193 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik) | +6,584 | 18.0 | 65,977 |
+| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | +3,951 | 10.8 | 50,500 |
+| 7 | [docker/compose](https://github.com/docker/compose) | +3,126 | 8.6 | 39,257 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | +2,044 | 5.6 | 25,981 |
 
 ### 总星标数（历史累计）
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 129,221 |
-| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 79,975 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana) | 78,476 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68,175 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik) | 65,969 |
+| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128,925 |
+| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80,001 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana) | 78,465 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68,193 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik) | 65,977 |
 | 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | 50,500 |
-| 7 | [docker/compose](https://github.com/docker/compose) | 39,248 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | 25,984 |
+| 7 | [docker/compose](https://github.com/docker/compose) | 39,257 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi) | 25,981 |
 
 ## 设计 / 创意
 
@@ -391,57 +405,58 @@
 
 | # | 仓库 | 创建时间（UTC） | 星标 | 星标/天 |
 |---|---|---|---:|---:|
+| 1 | [palash-alt/youtube-ai-video-editing-system](https://github.com/palash-alt/youtube-ai-video-editing-system) | 2026-12-01 | 121 | 28.7 |
 
 ### 本周增长最快（近 7 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | +553 | 79.0 | 136,895 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot) | +372 | 53.1 | 63,144 |
-| 3 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | +257 | 36.7 | 26,277 |
-| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | +192 | 27.4 | 32,790 |
-| 5 | [jgraph/drawio](https://github.com/jgraph/drawio) | +138 | 19.7 | 9,740 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | +106 | 15.1 | 43,113 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | +35 | 5.0 | 7,897 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | +552 | 78.9 | 136,937 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot) | +361 | 51.6 | 63,184 |
+| 3 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | +257 | 36.7 | 26,296 |
+| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | +190 | 27.1 | 32,813 |
+| 5 | [jgraph/drawio](https://github.com/jgraph/drawio) | +132 | 18.9 | 9,753 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | +104 | 14.9 | 43,120 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | +29 | 4.1 | 7,900 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios) | +0 | 0.0 | 43 |
 
 ### 本月增长最快（近 30 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | +1,943 | 64.8 | 136,895 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot) | +1,225 | 40.8 | 63,144 |
-| 3 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | +791 | 26.4 | 26,277 |
-| 4 | [jgraph/drawio](https://github.com/jgraph/drawio) | +595 | 19.8 | 9,740 |
-| 5 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | +483 | 16.1 | 32,790 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | +458 | 15.3 | 43,113 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | +148 | 4.9 | 7,897 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | +1,933 | 64.4 | 136,937 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot) | +1,224 | 40.8 | 63,184 |
+| 3 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | +772 | 25.7 | 26,296 |
+| 4 | [jgraph/drawio](https://github.com/jgraph/drawio) | +585 | 19.5 | 9,753 |
+| 5 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | +483 | 16.1 | 32,813 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | +457 | 15.2 | 43,120 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | +145 | 4.8 | 7,900 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios) | +0 | 0.0 | 43 |
 
 ### 今年增长最快（近 365 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | +26,721 | 73.2 | 136,895 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot) | +20,874 | 57.2 | 63,144 |
-| 3 | [jgraph/drawio](https://github.com/jgraph/drawio) | +6,836 | 18.7 | 9,740 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | +6,644 | 18.2 | 26,277 |
-| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | +4,344 | 11.9 | 43,113 |
-| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | +2,150 | 5.9 | 7,897 |
-| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | +1,505 | 4.1 | 32,790 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | +26,692 | 73.1 | 136,937 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot) | +20,851 | 57.1 | 63,184 |
+| 3 | [jgraph/drawio](https://github.com/jgraph/drawio) | +6,831 | 18.7 | 9,753 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | +6,649 | 18.2 | 26,296 |
+| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | +4,348 | 11.9 | 43,120 |
+| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | +2,146 | 5.9 | 7,900 |
+| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | +1,523 | 4.2 | 32,813 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios) | +1 | 0.0 | 43 |
 
 ### 总星标数（历史累计）
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,895 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot) | 63,144 |
-| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | 43,113 |
-| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | 32,790 |
-| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 26,277 |
-| 6 | [jgraph/drawio](https://github.com/jgraph/drawio) | 9,740 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | 7,897 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,937 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot) | 63,184 |
+| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | 43,120 |
+| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | 32,813 |
+| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) | 26,296 |
+| 6 | [jgraph/drawio](https://github.com/jgraph/drawio) | 9,753 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) | 7,900 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios) | 43 |
 
 ## 数据
@@ -450,57 +465,58 @@
 
 | # | 仓库 | 创建时间（UTC） | 星标 | 星标/天 |
 |---|---|---|---:|---:|
+| 1 | [contrastdata/lakeserve](https://github.com/contrastdata/lakeserve) | 2026-12-03 | 105 | 43.7 |
 
 ### 本周增长最快（近 7 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +348 | 49.7 | 43,733 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | +190 | 27.1 | 51,356 |
-| 3 | [pola-rs/polars](https://github.com/pola-rs/polars) | +179 | 25.6 | 40,711 |
-| 4 | [apache/kafka](https://github.com/apache/kafka) | +128 | 18.3 | 34,408 |
-| 5 | [apache/superset](https://github.com/apache/superset) | +115 | 16.4 | 75,793 |
-| 6 | [apache/arrow](https://github.com/apache/arrow) | +70 | 10.0 | 17,426 |
-| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | +32 | 4.6 | 14,250 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +332 | 47.4 | 43,761 |
+| 2 | [pola-rs/polars](https://github.com/pola-rs/polars) | +188 | 26.9 | 40,736 |
+| 3 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | +187 | 26.7 | 51,380 |
+| 4 | [apache/kafka](https://github.com/apache/kafka) | +123 | 17.6 | 34,411 |
+| 5 | [apache/superset](https://github.com/apache/superset) | +109 | 15.6 | 75,802 |
+| 6 | [apache/arrow](https://github.com/apache/arrow) | +72 | 10.3 | 17,437 |
+| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | +33 | 4.7 | 14,253 |
 | 8 | [jupyter/notebook](https://github.com/jupyter/notebook) | +14 | 2.0 | 13,497 |
 
 ### 本月增长最快（近 30 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +994 | 33.1 | 43,733 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | +683 | 22.8 | 51,356 |
-| 3 | [pola-rs/polars](https://github.com/pola-rs/polars) | +500 | 16.7 | 40,711 |
-| 4 | [apache/superset](https://github.com/apache/superset) | +476 | 15.9 | 75,793 |
-| 5 | [apache/kafka](https://github.com/apache/kafka) | +348 | 11.6 | 34,408 |
-| 6 | [apache/arrow](https://github.com/apache/arrow) | +162 | 5.4 | 17,426 |
-| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | +146 | 4.9 | 14,250 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook) | +44 | 1.5 | 13,497 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +994 | 33.1 | 43,761 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | +696 | 23.2 | 51,380 |
+| 3 | [pola-rs/polars](https://github.com/pola-rs/polars) | +513 | 17.1 | 40,736 |
+| 4 | [apache/superset](https://github.com/apache/superset) | +477 | 15.9 | 75,802 |
+| 5 | [apache/kafka](https://github.com/apache/kafka) | +343 | 11.4 | 34,411 |
+| 6 | [apache/arrow](https://github.com/apache/arrow) | +170 | 5.7 | 17,437 |
+| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | +146 | 4.9 | 14,253 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook) | +41 | 1.4 | 13,497 |
 
 ### 今年增长最快（近 365 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +9,650 | 26.4 | 43,733 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | +7,593 | 20.8 | 51,356 |
-| 3 | [apache/superset](https://github.com/apache/superset) | +7,396 | 20.3 | 75,793 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars) | +4,854 | 13.3 | 40,711 |
-| 5 | [apache/kafka](https://github.com/apache/kafka) | +3,373 | 9.2 | 34,408 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | +2,462 | 6.7 | 14,250 |
-| 7 | [apache/arrow](https://github.com/apache/arrow) | +1,362 | 3.7 | 17,426 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook) | +841 | 2.3 | 13,497 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +9,664 | 26.5 | 43,761 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | +7,595 | 20.8 | 51,380 |
+| 3 | [apache/superset](https://github.com/apache/superset) | +7,390 | 20.2 | 75,802 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars) | +4,865 | 13.3 | 40,736 |
+| 5 | [apache/kafka](https://github.com/apache/kafka) | +3,370 | 9.2 | 34,411 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | +2,457 | 6.7 | 14,253 |
+| 7 | [apache/arrow](https://github.com/apache/arrow) | +1,365 | 3.7 | 17,437 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook) | +837 | 2.3 | 13,497 |
 
 ### 总星标数（历史累计）
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [apache/superset](https://github.com/apache/superset) | 75,793 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51,356 |
-| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | 43,733 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars) | 40,711 |
-| 5 | [apache/kafka](https://github.com/apache/kafka) | 34,408 |
-| 6 | [apache/arrow](https://github.com/apache/arrow) | 17,426 |
-| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | 14,250 |
+| 1 | [apache/superset](https://github.com/apache/superset) | 75,802 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51,380 |
+| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | 43,761 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars) | 40,736 |
+| 5 | [apache/kafka](https://github.com/apache/kafka) | 34,411 |
+| 6 | [apache/arrow](https://github.com/apache/arrow) | 17,437 |
+| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | 14,253 |
 | 8 | [jupyter/notebook](https://github.com/jupyter/notebook) | 13,497 |
 
 ## 缺失数据
