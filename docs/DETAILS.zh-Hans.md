@@ -117,42 +117,36 @@
 
 | 项目 | 表里的一句话 | 完整介绍 |
 |---|---|---|
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |  | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |  | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server |
 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) |  | Game-Anything: Play Games. Learn Anything |
-| [d3xvn/pawn](https://github.com/d3xvn/pawn) |  | A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark |
+| [DominikScholz/walzer](https://github.com/DominikScholz/walzer) |  | The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-lic… |
 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) |  | Blender MCP, in Rust. 20x faster tool calls. |
-| [sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) |  | 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0 |
-| [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) |  | AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. |
+| [chengqing198-lang/paper-ai-detector](https://github.com/chengqing198-lang/paper-ai-detector) |  | HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese &amp; bilingual scientific AI-risk detector, paragraph-adaptive… |
+| [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) |  | Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage) |
 | [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) |  | 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0） |
+| [d3xvn/pawn](https://github.com/d3xvn/pawn) |  | A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark |
+| [sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) |  | 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0 |
+| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) |  | Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD |
+| [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) |  | AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. |
 | [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) |  | Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension. |
-| [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) |  | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
-| [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) |  | JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com / Trading Portal: https://www.jastxmarket.com/ /Bo… |
 | [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) |  | Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies… |
 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) |  | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS. |
-| [kuraneko1/gemini-desktop-commander-mcp](https://github.com/kuraneko1/gemini-desktop-commander-mcp) |  | Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化） |
-| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) |  | Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD |
-| [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) |  | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
-| [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste) |  | Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists. |
-| [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield) |  | Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts… |
+| [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) |  | JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com / Trading Portal: https://www.jastxmarket.com/ /Bo… |
 | [boracomet/go-anything](https://github.com/boracomet/go-anything) |  | Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Ko… |
-| [zellige-ai/basinkv](https://github.com/zellige-ai/basinkv) |  | Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1 |
-| [NandhaKishorM/sthiti](https://github.com/NandhaKishorM/sthiti) |  | A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence… |
+| [kuraneko1/gemini-desktop-commander-mcp](https://github.com/kuraneko1/gemini-desktop-commander-mcp) |  | Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化） |
+| [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste) |  | Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists. |
+| [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) |  | The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. |
+| [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield) |  | Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts… |
 | [sustawsenttechnologies/.code](https://github.com/sustawsenttechnologies/.code) |  | .code 18 (2018) is a complete development environment for Windows. Write, build, run and package applications in 16 languages from one IDE, with native compile… |
-| [CEPV281106/tenorshare-4ukey-tool](https://github.com/CEPV281106/tenorshare-4ukey-tool) |  | Tenorshare 4uKey Tool: Device Access Utility with Passcode and Screen Access |
-| [Superdib9/tenorshare-4ukey-utility](https://github.com/Superdib9/tenorshare-4ukey-utility) |  | Tenorshare 4Ukey Utility: Desktop Device Access Recovery and Credential Reset Tool |
-| [Vidurangi/landr-plugin-bundle](https://github.com/Vidurangi/landr-plugin-bundle) |  | Landr Plugin Bundle automation script for streamlined plugin setup and use |
-| [ha1nti/anydesk-remote-desktop](https://github.com/ha1nti/anydesk-remote-desktop) |  | AnyDesk Remote Desktop: Cross-Platform Remote Access with Low-Latency Sessions and Secure Connection |
+| [sungkue/FormFrame](https://github.com/sungkue/FormFrame) |  | Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional 5.5x OpenGL GPU): Forma modeling, auto-rig, NPR ink wash, silhouette mocap, cine… |
+| [veristack-ai/.github](https://github.com/veristack-ai/.github) |  | Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack. |
 | [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) |  | Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK an… |
 | [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) |  | Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build. |
-| [aaaaaaaaa999/burning-studio](https://github.com/aaaaaaaaa999/burning-studio) |  | Burning Studio: Desktop Disc Authoring and Media Production Suite |
-| [ravboynit222/systemcare-pro](https://github.com/ravboynit222/systemcare-pro) |  | SystemCare Pro: Complete Standalone Desktop Suite with All Features Pre-Enabled and Ready to Run |
-| [vishalkaravadara07/ccleaner-pro-utility](https://github.com/vishalkaravadara07/ccleaner-pro-utility) |  | CCleaner Pro Utility: Desktop System Optimization and Cleanup Tool |
+| [mocasus/relay-hub](https://github.com/mocasus/relay-hub) |  | Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord |
 | [matheusmongarde/pulse](https://github.com/matheusmongarde/pulse) |  | 🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com corpo 3D, WhatsApp com IA, financeiro, CRM e o site d… |
-| [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) |  | A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI. |
-| [tobitears/ai-app-builder](https://github.com/tobitears/ai-app-builder) |  | AI App Builder: Ideas into Web Apps with AI |
+| [boraiks/circuitplan.com](https://github.com/boraiks/circuitplan.com) |  | Snap your schematic. Build it on a breadboard, step by step. |
 | [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) |  | Lightweight Discord client mod with 200+ plugins: message logging, themes, fake nitro, folders, silent typing. Installer plus portable archive with the Vesktop… |
 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) |  | Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an int… |
 | [Garume/MeatMotion](https://github.com/Garume/MeatMotion) |  | Fast, seekable tweens and sequences for Unity 6.3+, with a LitMotion-compatible API. Open source, MIT. |
-| [palash-alt/youtube-ai-video-editing-system](https://github.com/palash-alt/youtube-ai-video-editing-system) |  | Shape raw footage into polished stories with an AI-driven visual workflow |
 | [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill) |  | Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles,… |
-| [contrastdata/lakeserve](https://github.com/contrastdata/lakeserve) |  | Lakeserve: Ultrafast, realtime database on Iceberg, Spark Connect compatible. |
+| [contrastdata/lakeserve](https://github.com/contrastdata/lakeserve) |  | Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snowflake. Spark Connect compatible, written in Rust. |
