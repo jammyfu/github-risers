@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T19:09:27Z",
-  "today_utc": "2026-12-08",
+  "generated_at": "2026-12-09T21:51:15Z",
+  "today_utc": "2026-12-09",
   "slot": {
     "name": "pt",
     "id": "pt-0000",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "label": "Los Angeles 00:00",
     "tz": "America/Los_Angeles"
   },
@@ -18,40 +18,43 @@
     {
       "name": "morluto/rea",
       "ok": true,
-      "stars": 493527,
+      "stars": 494633,
       "created_at": "2026-04-14T00:51:32Z",
       "archived": false,
       "github_description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 8169,
+          "gained": 8006,
           "effective_days": 7,
-          "per_day": 1167.0,
+          "per_day": 1143.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 53204,
+          "gained": 51272,
           "effective_days": 30,
-          "per_day": 1773.467,
+          "per_day": 1709.067,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 492867,
-          "effective_days": 238,
-          "per_day": 2070.87,
+          "gained": 493994,
+          "effective_days": 239,
+          "per_day": 2066.921,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 493527,
+      "history_total": 494633,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 8376
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 50996
+          "since": "2026-11-09",
+          "delta": 48529
         },
         "year": null
       },
@@ -60,40 +63,43 @@
     {
       "name": "anomalyco/opencode",
       "ok": true,
-      "stars": 231831,
+      "stars": 232051,
       "created_at": "2025-04-30T20:08:00Z",
       "archived": false,
       "github_description": "The open source coding agent.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 1633,
+          "gained": 1613,
           "effective_days": 7,
-          "per_day": 233.286,
+          "per_day": 230.429,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 7472,
+          "gained": 7409,
           "effective_days": 30,
-          "per_day": 249.067,
+          "per_day": 246.967,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 196300,
+          "gained": 196230,
           "effective_days": 365,
-          "per_day": 537.808,
+          "per_day": 537.616,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 1546
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 6414
+          "since": "2026-11-09",
+          "delta": 6429
         },
         "year": null
       },
@@ -102,40 +108,43 @@
     {
       "name": "stablyai/orca",
       "ok": true,
-      "stars": 166138,
+      "stars": 169237,
       "created_at": "2026-03-17T03:28:57Z",
       "archived": false,
       "github_description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 16829,
+          "gained": 17721,
           "effective_days": 7,
-          "per_day": 2404.143,
+          "per_day": 2531.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 46688,
+          "gained": 48879,
           "effective_days": 30,
-          "per_day": 1556.267,
+          "per_day": 1629.3,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 164613,
-          "effective_days": 266,
-          "per_day": 618.846,
+          "gained": 167657,
+          "effective_days": 267,
+          "per_day": 627.929,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 166138,
+      "history_total": 169238,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 19409
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 47157
+          "since": "2026-11-09",
+          "delta": 49079
         },
         "year": null
       },
@@ -144,40 +153,43 @@
     {
       "name": "cloudflare/security-audit-skill",
       "ok": true,
-      "stars": 83323,
+      "stars": 83601,
       "created_at": "2026-06-18T14:08:44Z",
       "archived": false,
       "github_description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 2483,
+          "gained": 2174,
           "effective_days": 7,
-          "per_day": 354.714,
+          "per_day": 310.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 17411,
+          "gained": 16548,
           "effective_days": 30,
-          "per_day": 580.367,
+          "per_day": 551.6,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 83185,
-          "effective_days": 173,
-          "per_day": 480.838,
+          "gained": 83431,
+          "effective_days": 174,
+          "per_day": 479.489,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 83323,
+      "history_total": 83600,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 2329
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 16940
+          "since": "2026-11-09",
+          "delta": 15916
         },
         "year": null
       },
@@ -186,40 +198,43 @@
     {
       "name": "heygen-com/hyperframes",
       "ok": true,
-      "stars": 97483,
+      "stars": 97937,
       "created_at": "2026-03-10T01:51:06Z",
       "archived": false,
       "github_description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 3785,
+          "gained": 3476,
           "effective_days": 7,
-          "per_day": 540.714,
+          "per_day": 496.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 16913,
+          "gained": 16767,
           "effective_days": 30,
-          "per_day": 563.767,
+          "per_day": 558.9,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 97250,
-          "effective_days": 273,
-          "per_day": 356.227,
+          "gained": 97679,
+          "effective_days": 274,
+          "per_day": 356.493,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 97483,
+      "history_total": 97937,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 3722
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 16639
+          "since": "2026-11-09",
+          "delta": 16418
         },
         "year": null
       },
@@ -228,40 +243,43 @@
     {
       "name": "DietrichGebert/ponytail",
       "ok": true,
-      "stars": 207167,
+      "stars": 207837,
       "created_at": "2026-06-12T00:52:37Z",
       "archived": false,
       "github_description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 4552,
+          "gained": 4441,
           "effective_days": 7,
-          "per_day": 650.286,
+          "per_day": 634.429,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 21074,
+          "gained": 21091,
           "effective_days": 30,
-          "per_day": 702.467,
+          "per_day": 703.033,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 206830,
-          "effective_days": 179,
-          "per_day": 1155.475,
+          "gained": 207442,
+          "effective_days": 180,
+          "per_day": 1152.456,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 207167,
+      "history_total": 207836,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 4791
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 20482
+          "since": "2026-11-09",
+          "delta": 20390
         },
         "year": null
       },
@@ -270,40 +288,43 @@
     {
       "name": "Graphify-Labs/graphify",
       "ok": true,
-      "stars": 158537,
+      "stars": 159068,
       "created_at": "2026-04-03T15:49:07Z",
       "archived": false,
       "github_description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 2852,
+          "gained": 2898,
           "effective_days": 7,
-          "per_day": 407.429,
+          "per_day": 414.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 14771,
+          "gained": 14733,
           "effective_days": 30,
-          "per_day": 492.367,
+          "per_day": 491.1,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 158288,
-          "effective_days": 249,
-          "per_day": 635.695,
+          "gained": 158782,
+          "effective_days": 250,
+          "per_day": 635.128,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 158537,
+      "history_total": 159068,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 3130
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 14285
+          "since": "2026-11-09",
+          "delta": 14186
         },
         "year": null
       },
@@ -312,40 +333,43 @@
     {
       "name": "openclaw/openclaw",
       "ok": true,
-      "stars": 395861,
+      "stars": 395933,
       "created_at": "2025-11-24T10:16:47Z",
       "archived": false,
       "github_description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 775,
+          "gained": 744,
           "effective_days": 7,
-          "per_day": 110.714,
+          "per_day": 106.286,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 3374,
+          "gained": 3338,
           "effective_days": 30,
-          "per_day": 112.467,
+          "per_day": 111.267,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 395536,
+          "gained": 395580,
           "effective_days": 365,
-          "per_day": 1083.66,
+          "per_day": 1083.781,
           "young": false
         }
       },
       "history_complete": true,
-      "history_total": 395861,
+      "history_total": 395933,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 404
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 1683
+          "since": "2026-11-09",
+          "delta": 1697
         },
         "year": null
       },
@@ -354,40 +378,43 @@
     {
       "name": "deepseek-ai/deepseek-harness",
       "ok": true,
-      "stars": 292311,
+      "stars": 292710,
       "created_at": "2026-08-13T11:56:32Z",
       "archived": false,
       "github_description": "DeepSeek Harness: Everything is a Plugin.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 2972,
+          "gained": 2876,
           "effective_days": 7,
-          "per_day": 424.571,
+          "per_day": 410.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 17360,
+          "gained": 16852,
           "effective_days": 30,
-          "per_day": 578.667,
+          "per_day": 561.733,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 292104,
-          "effective_days": 117,
-          "per_day": 2496.615,
+          "gained": 292490,
+          "effective_days": 118,
+          "per_day": 2478.729,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 292311,
+      "history_total": 292710,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 2906
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 16103
+          "since": "2026-11-09",
+          "delta": 15485
         },
         "year": null
       },
@@ -396,40 +423,43 @@
     {
       "name": "affaan-m/ECC",
       "ok": true,
-      "stars": 319362,
+      "stars": 320185,
       "created_at": "2026-01-18T00:51:51Z",
       "archived": false,
       "github_description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 5208,
+          "gained": 5263,
           "effective_days": 7,
-          "per_day": 744.0,
+          "per_day": 751.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 20656,
+          "gained": 21083,
           "effective_days": 30,
-          "per_day": 688.533,
+          "per_day": 702.767,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 318782,
-          "effective_days": 324,
-          "per_day": 983.895,
+          "gained": 319724,
+          "effective_days": 325,
+          "per_day": 983.766,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 319362,
+      "history_total": 320185,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 5542
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 19909
+          "since": "2026-11-09",
+          "delta": 20126
         },
         "year": null
       },
@@ -438,40 +468,43 @@
     {
       "name": "yetone/magpie",
       "ok": true,
-      "stars": 46910,
+      "stars": 47243,
       "created_at": "2026-09-23T16:22:35Z",
       "archived": false,
       "github_description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 2902,
+          "gained": 2608,
           "effective_days": 7,
-          "per_day": 414.571,
+          "per_day": 372.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 15198,
+          "gained": 14811,
           "effective_days": 30,
-          "per_day": 506.6,
+          "per_day": 493.7,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 46740,
-          "effective_days": 76,
-          "per_day": 615.0,
+          "gained": 47077,
+          "effective_days": 77,
+          "per_day": 611.39,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 46910,
+      "history_total": 47243,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 2780
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 14801
+          "since": "2026-11-09",
+          "delta": 14216
         },
         "year": null
       },
@@ -480,40 +513,43 @@
     {
       "name": "Panniantong/Agent-Reach",
       "ok": true,
-      "stars": 118696,
+      "stars": 119050,
       "created_at": "2026-02-24T02:10:24Z",
       "archived": false,
       "github_description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 2256,
+          "gained": 2420,
           "effective_days": 7,
-          "per_day": 322.286,
+          "per_day": 345.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 8787,
+          "gained": 8878,
           "effective_days": 30,
-          "per_day": 292.9,
+          "per_day": 295.933,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 118434,
-          "effective_days": 287,
-          "per_day": 412.662,
+          "gained": 118854,
+          "effective_days": 288,
+          "per_day": 412.688,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 118696,
+      "history_total": 119050,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 2542
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 8518
+          "since": "2026-11-09",
+          "delta": 8509
         },
         "year": null
       },
@@ -522,40 +558,43 @@
     {
       "name": "Leonxlnx/taste-skill",
       "ok": true,
-      "stars": 127101,
+      "stars": 127581,
       "created_at": "2026-02-19T21:44:05Z",
       "archived": false,
       "github_description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 3270,
+          "gained": 3138,
           "effective_days": 7,
-          "per_day": 467.143,
+          "per_day": 448.286,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 15627,
+          "gained": 15611,
           "effective_days": 30,
-          "per_day": 520.9,
+          "per_day": 520.367,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 126920,
-          "effective_days": 292,
-          "per_day": 434.658,
+          "gained": 127324,
+          "effective_days": 293,
+          "per_day": 434.553,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 127101,
+      "history_total": 127581,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 3359
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 15220
+          "since": "2026-11-09",
+          "delta": 15183
         },
         "year": null
       },
@@ -564,40 +603,43 @@
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "ok": true,
-      "stars": 161103,
+      "stars": 161678,
       "created_at": "2025-11-30T11:36:31Z",
       "archived": false,
       "github_description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 4422,
+          "gained": 4345,
           "effective_days": 7,
-          "per_day": 631.714,
+          "per_day": 620.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 14735,
+          "gained": 14837,
           "effective_days": 30,
-          "per_day": 491.167,
+          "per_day": 494.567,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 160072,
+          "gained": 160567,
           "effective_days": 365,
-          "per_day": 438.553,
+          "per_day": 439.91,
           "young": false
         }
       },
       "history_complete": true,
-      "history_total": 161103,
+      "history_total": 161678,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 4637
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 14343
+          "since": "2026-11-09",
+          "delta": 14417
         },
         "year": null
       },
@@ -606,40 +648,43 @@
     {
       "name": "cheaper-inference/OmniRoute",
       "ok": true,
-      "stars": 92975,
+      "stars": 93219,
       "created_at": "2026-02-13T12:38:31Z",
       "archived": false,
       "github_description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 1473,
+          "gained": 1492,
           "effective_days": 7,
-          "per_day": 210.429,
+          "per_day": 213.143,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 7842,
+          "gained": 7785,
           "effective_days": 30,
-          "per_day": 261.4,
+          "per_day": 259.5,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 92864,
-          "effective_days": 298,
-          "per_day": 311.624,
+          "gained": 93065,
+          "effective_days": 299,
+          "per_day": 311.254,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 92975,
+      "history_total": 93219,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 1529
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 7388
+          "since": "2026-11-09",
+          "delta": 7315
         },
         "year": null
       },
@@ -648,40 +693,43 @@
     {
       "name": "paperclipai/paperclip",
       "ok": true,
-      "stars": 120460,
+      "stars": 120717,
       "created_at": "2026-03-02T15:01:51Z",
       "archived": false,
       "github_description": "The open-source app everyone uses to manage agents at work",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 1890,
+          "gained": 1896,
           "effective_days": 7,
-          "per_day": 270.0,
+          "per_day": 270.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 8596,
+          "gained": 8540,
           "effective_days": 30,
-          "per_day": 286.533,
+          "per_day": 284.667,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 120312,
-          "effective_days": 281,
-          "per_day": 428.157,
+          "gained": 120579,
+          "effective_days": 282,
+          "per_day": 427.585,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 120460,
+      "history_total": 120717,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 1964
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 8265
+          "since": "2026-11-09",
+          "delta": 8161
         },
         "year": null
       },
@@ -690,40 +738,43 @@
     {
       "name": "farion1231/cc-switch",
       "ok": true,
-      "stars": 159920,
+      "stars": 160165,
       "created_at": "2025-08-04T14:16:16Z",
       "archived": false,
       "github_description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 1659,
+          "gained": 1607,
           "effective_days": 7,
-          "per_day": 237.0,
+          "per_day": 229.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 7985,
+          "gained": 7955,
           "effective_days": 30,
-          "per_day": 266.167,
+          "per_day": 265.167,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 154069,
+          "gained": 154217,
           "effective_days": 365,
-          "per_day": 422.107,
+          "per_day": 422.512,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 1598
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 7217
+          "since": "2026-11-09",
+          "delta": 7132
         },
         "year": null
       },
@@ -732,40 +783,43 @@
     {
       "name": "NousResearch/hermes-agent",
       "ok": true,
-      "stars": 269268,
+      "stars": 269646,
       "created_at": "2025-07-22T22:22:28Z",
       "archived": false,
       "github_description": "The agent that grows with you",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 2006,
+          "gained": 2089,
           "effective_days": 7,
-          "per_day": 286.571,
+          "per_day": 298.429,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 8761,
+          "gained": 8800,
           "effective_days": 30,
-          "per_day": 292.033,
+          "per_day": 293.333,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 269091,
+          "gained": 269425,
           "effective_days": 365,
-          "per_day": 737.236,
+          "per_day": 738.151,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 2090
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 7636
+          "since": "2026-11-09",
+          "delta": 7655
         },
         "year": null
       },
@@ -774,40 +828,43 @@
     {
       "name": "NVIDIA/SkillSpector",
       "ok": true,
-      "stars": 29192,
+      "stars": 29296,
       "created_at": "2026-03-21T00:28:43Z",
       "archived": false,
       "github_description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 823,
+          "gained": 768,
           "effective_days": 7,
-          "per_day": 117.571,
+          "per_day": 109.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 4377,
+          "gained": 4332,
           "effective_days": 30,
-          "per_day": 145.9,
+          "per_day": 144.4,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 29147,
-          "effective_days": 262,
-          "per_day": 111.248,
+          "gained": 29235,
+          "effective_days": 263,
+          "per_day": 111.16,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 29192,
+      "history_total": 29296,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 825
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 4323
+          "since": "2026-11-09",
+          "delta": 4265
         },
         "year": null
       },
@@ -816,40 +873,43 @@
     {
       "name": "addyosmani/agent-skills",
       "ok": true,
-      "stars": 123526,
+      "stars": 123787,
       "created_at": "2026-02-15T20:20:26Z",
       "archived": false,
       "github_description": "Production-grade engineering skills for AI coding agents.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 1827,
+          "gained": 1817,
           "effective_days": 7,
-          "per_day": 261.0,
+          "per_day": 259.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 9864,
+          "gained": 9792,
           "effective_days": 30,
-          "per_day": 328.8,
+          "per_day": 326.4,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 123393,
-          "effective_days": 296,
-          "per_day": 416.868,
+          "gained": 123632,
+          "effective_days": 297,
+          "per_day": 416.269,
           "young": true
         }
       },
       "history_complete": true,
-      "history_total": 123526,
+      "history_total": 123786,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 1892
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 9508
+          "since": "2026-11-09",
+          "delta": 9364
         },
         "year": null
       },
@@ -858,40 +918,43 @@
     {
       "name": "thedotmack/claude-mem",
       "ok": true,
-      "stars": 122242,
+      "stars": 122357,
       "created_at": "2025-08-31T20:50:03Z",
       "archived": false,
       "github_description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 1307,
+          "gained": 1148,
           "effective_days": 7,
-          "per_day": 186.714,
+          "per_day": 164.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 8110,
+          "gained": 7759,
           "effective_days": 30,
-          "per_day": 270.333,
+          "per_day": 258.633,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 121364,
+          "gained": 121330,
           "effective_days": 365,
-          "per_day": 332.504,
+          "per_day": 332.411,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 1136
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 7540
+          "since": "2026-11-09",
+          "delta": 7076
         },
         "year": null
       },
@@ -900,40 +963,43 @@
     {
       "name": "anthropics/skills",
       "ok": true,
-      "stars": 205845,
+      "stars": 206349,
       "created_at": "2025-09-22T15:53:31Z",
       "archived": false,
       "github_description": "Public repository for Agent Skills",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 2862,
+          "gained": 2820,
           "effective_days": 7,
-          "per_day": 408.857,
+          "per_day": 402.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 17249,
+          "gained": 16682,
           "effective_days": 30,
-          "per_day": 574.967,
+          "per_day": 556.067,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 186497,
+          "gained": 186757,
           "effective_days": 365,
-          "per_day": 510.951,
+          "per_day": 511.663,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 3041
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 16648
+          "since": "2026-11-09",
+          "delta": 15812
         },
         "year": null
       },
@@ -942,40 +1008,43 @@
     {
       "name": "astral-sh/uv",
       "ok": true,
-      "stars": 93189,
+      "stars": 93150,
       "created_at": "2023-10-02T20:24:11Z",
       "archived": false,
       "github_description": "An extremely fast Python package and project manager, written in Rust.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 392,
+          "gained": 383,
           "effective_days": 7,
-          "per_day": 56.0,
+          "per_day": 54.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1670,
+          "gained": 1623,
           "effective_days": 30,
-          "per_day": 55.667,
+          "per_day": 54.1,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 20262,
+          "gained": 20168,
           "effective_days": 365,
-          "per_day": 55.512,
+          "per_day": 55.255,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 305
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 1424
+          "since": "2026-11-09",
+          "delta": 1344
         },
         "year": null
       },
@@ -984,39 +1053,42 @@
     {
       "name": "oven-sh/bun",
       "ok": true,
-      "stars": 97381,
+      "stars": 97406,
       "created_at": "2021-04-14T00:48:17Z",
       "archived": false,
       "github_description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 310,
+          "gained": 286,
           "effective_days": 7,
-          "per_day": 44.286,
+          "per_day": 40.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 971,
+          "gained": 965,
           "effective_days": 30,
-          "per_day": 32.367,
+          "per_day": 32.167,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 14885,
+          "gained": 14796,
           "effective_days": 365,
-          "per_day": 40.781,
+          "per_day": 40.537,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 253
+        },
         "month": {
-          "since": "2026-11-08",
+          "since": "2026-11-09",
           "delta": 678
         },
         "year": null
@@ -1026,40 +1098,43 @@
     {
       "name": "biomejs/biome",
       "ok": true,
-      "stars": 26414,
+      "stars": 26423,
       "created_at": "2023-07-27T20:30:22Z",
       "archived": false,
       "github_description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 141,
+          "gained": 140,
           "effective_days": 7,
-          "per_day": 20.143,
+          "per_day": 20.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 397,
+          "gained": 396,
           "effective_days": 30,
-          "per_day": 13.233,
+          "per_day": 13.2,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 4342,
+          "gained": 4328,
           "effective_days": 365,
-          "per_day": 11.896,
+          "per_day": 11.858,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 134
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 356
+          "since": "2026-11-09",
+          "delta": 355
         },
         "year": null
       },
@@ -1068,40 +1143,43 @@
     {
       "name": "zed-industries/zed",
       "ok": true,
-      "stars": 96559,
+      "stars": 96625,
       "created_at": "2021-02-20T03:01:06Z",
       "archived": false,
       "github_description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 535,
+          "gained": 491,
           "effective_days": 7,
-          "per_day": 76.429,
+          "per_day": 70.143,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 2556,
+          "gained": 2457,
           "effective_days": 30,
-          "per_day": 85.2,
+          "per_day": 81.9,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 27601,
+          "gained": 27589,
           "effective_days": 365,
-          "per_day": 75.619,
+          "per_day": 75.586,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 456
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 2125
+          "since": "2026-11-09",
+          "delta": 2057
         },
         "year": null
       },
@@ -1110,40 +1188,43 @@
     {
       "name": "helix-editor/helix",
       "ok": true,
-      "stars": 47340,
+      "stars": 47362,
       "created_at": "2020-06-01T04:26:56Z",
       "archived": false,
       "github_description": "A post-modern modal text editor.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 228,
+          "gained": 219,
           "effective_days": 7,
-          "per_day": 32.571,
+          "per_day": 31.286,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 626,
+          "gained": 632,
           "effective_days": 30,
-          "per_day": 20.867,
+          "per_day": 21.067,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 6534,
+          "gained": 6536,
           "effective_days": 365,
-          "per_day": 17.901,
+          "per_day": 17.907,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 208
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 423
+          "since": "2026-11-09",
+          "delta": 438
         },
         "year": null
       },
@@ -1152,7 +1233,7 @@
     {
       "name": "jdx/mise",
       "ok": true,
-      "stars": 36891,
+      "stars": 36916,
       "created_at": "2023-01-09T14:44:21Z",
       "archived": false,
       "github_description": "dev tools, env vars, task runner",
@@ -1166,26 +1247,29 @@
         },
         "month": {
           "window_days": 30,
-          "gained": 1048,
+          "gained": 1037,
           "effective_days": 30,
-          "per_day": 34.933,
+          "per_day": 34.567,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 15390,
+          "gained": 15382,
           "effective_days": 365,
-          "per_day": 42.164,
+          "per_day": 42.142,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 205
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 962
+          "since": "2026-11-09",
+          "delta": 941
         },
         "year": null
       },
@@ -1194,40 +1278,43 @@
     {
       "name": "cli/cli",
       "ok": true,
-      "stars": 47609,
+      "stars": 47636,
       "created_at": "2019-10-03T15:24:53Z",
       "archived": false,
       "github_description": "GitHub’s official command line tool",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 263,
+          "gained": 254,
           "effective_days": 7,
-          "per_day": 37.571,
+          "per_day": 36.286,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 768,
+          "gained": 769,
           "effective_days": 30,
-          "per_day": 25.6,
+          "per_day": 25.633,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 6666,
+          "gained": 6670,
           "effective_days": 365,
-          "per_day": 18.263,
+          "per_day": 18.274,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 233
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 693
+          "since": "2026-11-09",
+          "delta": 701
         },
         "year": null
       },
@@ -1236,40 +1323,43 @@
     {
       "name": "BurntSushi/ripgrep",
       "ok": true,
-      "stars": 70958,
+      "stars": 71023,
       "created_at": "2016-03-11T02:02:33Z",
       "archived": false,
       "github_description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 371,
+          "gained": 381,
           "effective_days": 7,
-          "per_day": 53.0,
+          "per_day": 54.429,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1265,
+          "gained": 1287,
           "effective_days": 30,
-          "per_day": 42.167,
+          "per_day": 42.9,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 13757,
+          "gained": 13788,
           "effective_days": 365,
-          "per_day": 37.69,
+          "per_day": 37.775,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 388
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 1065
+          "since": "2026-11-09",
+          "delta": 1086
         },
         "year": null
       },
@@ -1278,40 +1368,43 @@
     {
       "name": "aquasecurity/trivy",
       "ok": true,
-      "stars": 40095,
+      "stars": 40118,
       "created_at": "2019-04-11T01:01:07Z",
       "archived": false,
       "github_description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 176,
+          "gained": 169,
           "effective_days": 7,
-          "per_day": 25.143,
+          "per_day": 24.143,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1030,
+          "gained": 1019,
           "effective_days": 30,
-          "per_day": 34.333,
+          "per_day": 33.967,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 10696,
+          "gained": 10679,
           "effective_days": 365,
-          "per_day": 29.304,
+          "per_day": 29.258,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 170
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 979
+          "since": "2026-11-09",
+          "delta": 960
         },
         "year": null
       },
@@ -1320,40 +1413,43 @@
     {
       "name": "anchore/grype",
       "ok": true,
-      "stars": 13431,
+      "stars": 13436,
       "created_at": "2020-05-26T13:44:38Z",
       "archived": false,
       "github_description": "A vulnerability scanner for container images and filesystems",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 49,
+          "gained": 47,
           "effective_days": 7,
-          "per_day": 7.0,
+          "per_day": 6.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 232,
+          "gained": 230,
           "effective_days": 30,
-          "per_day": 7.733,
+          "per_day": 7.667,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 2438,
+          "gained": 2434,
           "effective_days": 365,
-          "per_day": 6.679,
+          "per_day": 6.668,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 49
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 220
+          "since": "2026-11-09",
+          "delta": 210
         },
         "year": null
       },
@@ -1362,40 +1458,43 @@
     {
       "name": "semgrep/semgrep",
       "ok": true,
-      "stars": 18258,
+      "stars": 18273,
       "created_at": "2019-12-13T09:29:54Z",
       "archived": false,
       "github_description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 152,
+          "gained": 139,
           "effective_days": 7,
-          "per_day": 21.714,
+          "per_day": 19.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 725,
+          "gained": 724,
           "effective_days": 30,
-          "per_day": 24.167,
+          "per_day": 24.133,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 4894,
+          "gained": 4896,
           "effective_days": 365,
-          "per_day": 13.408,
+          "per_day": 13.414,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 144
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 707
+          "since": "2026-11-09",
+          "delta": 705
         },
         "year": null
       },
@@ -1404,40 +1503,43 @@
     {
       "name": "projectdiscovery/nuclei",
       "ok": true,
-      "stars": 33635,
+      "stars": 33661,
       "created_at": "2020-04-03T18:47:11Z",
       "archived": false,
       "github_description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 176,
+          "gained": 169,
           "effective_days": 7,
-          "per_day": 25.143,
+          "per_day": 24.143,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1032,
+          "gained": 1016,
           "effective_days": 30,
-          "per_day": 34.4,
+          "per_day": 33.867,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 8148,
+          "gained": 8128,
           "effective_days": 365,
-          "per_day": 22.323,
+          "per_day": 22.268,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 169
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 959
+          "since": "2026-11-09",
+          "delta": 934
         },
         "year": null
       },
@@ -1446,23 +1548,23 @@
     {
       "name": "falcosecurity/falco",
       "ok": true,
-      "stars": 9670,
+      "stars": 9676,
       "created_at": "2016-01-19T21:58:12Z",
       "archived": false,
       "github_description": "Cloud Native Runtime Security",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 37,
+          "gained": 39,
           "effective_days": 7,
-          "per_day": 5.286,
+          "per_day": 5.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 112,
+          "gained": 113,
           "effective_days": 30,
-          "per_day": 3.733,
+          "per_day": 3.767,
           "young": false
         },
         "year": {
@@ -1476,10 +1578,13 @@
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 42
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 109
+          "since": "2026-11-09",
+          "delta": 112
         },
         "year": null
       },
@@ -1488,40 +1593,43 @@
     {
       "name": "google/osv-scanner",
       "ok": true,
-      "stars": 11738,
+      "stars": 11748,
       "created_at": "2022-11-14T01:05:20Z",
       "archived": false,
       "github_description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 67,
+          "gained": 63,
           "effective_days": 7,
-          "per_day": 9.571,
+          "per_day": 9.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 301,
+          "gained": 294,
           "effective_days": 30,
-          "per_day": 10.033,
+          "per_day": 9.8,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 3698,
+          "gained": 3700,
           "effective_days": 365,
-          "per_day": 10.132,
+          "per_day": 10.137,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 67
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 285
+          "since": "2026-11-09",
+          "delta": 276
         },
         "year": null
       },
@@ -1530,7 +1638,7 @@
     {
       "name": "securego/gosec",
       "ok": true,
-      "stars": 9038,
+      "stars": 9037,
       "created_at": "2016-07-18T18:01:08Z",
       "archived": false,
       "github_description": "Go security checker",
@@ -1551,19 +1659,22 @@
         },
         "year": {
           "window_days": 365,
-          "gained": 557,
+          "gained": 556,
           "effective_days": 365,
-          "per_day": 1.526,
+          "per_day": 1.523,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 6
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 37
+          "since": "2026-11-09",
+          "delta": 35
         },
         "year": null
       },
@@ -1572,10 +1683,505 @@
     {
       "name": "OWASP/CheatSheetSeries",
       "ok": true,
-      "stars": 34379,
+      "stars": 34389,
       "created_at": "2018-12-21T14:26:43Z",
       "archived": false,
       "github_description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 103,
+          "effective_days": 7,
+          "per_day": 14.714,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 455,
+          "effective_days": 30,
+          "per_day": 15.167,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 3803,
+          "effective_days": 365,
+          "per_day": 10.419,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 108
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 409
+        },
+        "year": null
+      },
+      "category": "security"
+    },
+    {
+      "name": "vercel/next.js",
+      "ok": true,
+      "stars": 144060,
+      "created_at": "2016-10-05T23:32:51Z",
+      "archived": false,
+      "github_description": "The React Framework",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 222,
+          "effective_days": 7,
+          "per_day": 31.714,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 865,
+          "effective_days": 30,
+          "per_day": 28.833,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 10245,
+          "effective_days": 365,
+          "per_day": 28.068,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 157
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 623
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "facebook/react",
+      "ok": true,
+      "stars": 252489,
+      "created_at": "2013-05-24T16:15:54Z",
+      "archived": false,
+      "github_description": "The library for web and native user interfaces.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 286,
+          "effective_days": 7,
+          "per_day": 40.857,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 1205,
+          "effective_days": 30,
+          "per_day": 40.167,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 14743,
+          "effective_days": 365,
+          "per_day": 40.392,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": -536
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 50
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "vuejs/core",
+      "ok": true,
+      "stars": 55224,
+      "created_at": "2018-06-12T13:49:36Z",
+      "archived": false,
+      "github_description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 110,
+          "effective_days": 7,
+          "per_day": 15.714,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 467,
+          "effective_days": 30,
+          "per_day": 15.567,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 3724,
+          "effective_days": 365,
+          "per_day": 10.203,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": -9
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 346
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "sveltejs/svelte",
+      "ok": true,
+      "stars": 90283,
+      "created_at": "2016-11-20T18:13:05Z",
+      "archived": false,
+      "github_description": "web development for the rest of us",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 271,
+          "effective_days": 7,
+          "per_day": 38.714,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 1859,
+          "effective_days": 30,
+          "per_day": 61.967,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 6486,
+          "effective_days": 365,
+          "per_day": 17.77,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 168
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 1606
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "withastro/astro",
+      "ok": true,
+      "stars": 64665,
+      "created_at": "2021-03-15T17:19:47Z",
+      "archived": false,
+      "github_description": "The web framework for content-driven websites.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 275,
+          "effective_days": 7,
+          "per_day": 39.286,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 918,
+          "effective_days": 30,
+          "per_day": 30.6,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 10837,
+          "effective_days": 365,
+          "per_day": 29.69,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 267
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 820
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "tailwindlabs/tailwindcss",
+      "ok": true,
+      "stars": 99241,
+      "created_at": "2017-10-06T14:59:14Z",
+      "archived": false,
+      "github_description": "A utility-first CSS framework for rapid UI development.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 202,
+          "effective_days": 7,
+          "per_day": 28.857,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 854,
+          "effective_days": 30,
+          "per_day": 28.467,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 9199,
+          "effective_days": 365,
+          "per_day": 25.203,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 175
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 583
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "shadcn-ui/ui",
+      "ok": true,
+      "stars": 130362,
+      "created_at": "2023-01-04T12:43:27Z",
+      "archived": false,
+      "github_description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 635,
+          "effective_days": 7,
+          "per_day": 90.714,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 2853,
+          "effective_days": 30,
+          "per_day": 95.1,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 30893,
+          "effective_days": 365,
+          "per_day": 84.638,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 661
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 2653
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "tanstack/query",
+      "ok": true,
+      "stars": 50897,
+      "created_at": "2019-09-10T19:23:58Z",
+      "archived": false,
+      "github_description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 149,
+          "effective_days": 7,
+          "per_day": 21.286,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 415,
+          "effective_days": 30,
+          "per_day": 13.833,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 3768,
+          "effective_days": 365,
+          "per_day": 10.323,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 135
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 353
+        },
+        "year": null
+      },
+      "category": "web"
+    },
+    {
+      "name": "kubernetes/kubernetes",
+      "ok": true,
+      "stars": 128934,
+      "created_at": "2014-06-06T22:56:04Z",
+      "archived": false,
+      "github_description": "Production-Grade Container Scheduling and Management",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 245,
+          "effective_days": 7,
+          "per_day": 35.0,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 957,
+          "effective_days": 30,
+          "per_day": 31.9,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 11127,
+          "effective_days": 365,
+          "per_day": 30.485,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": -546
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": -17
+        },
+        "year": null
+      },
+      "category": "infra"
+    },
+    {
+      "name": "docker/compose",
+      "ok": true,
+      "stars": 39252,
+      "created_at": "2013-12-09T11:40:58Z",
+      "archived": false,
+      "github_description": "Define and run multi-container applications with Docker",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 164,
+          "effective_days": 7,
+          "per_day": 23.429,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 647,
+          "effective_days": 30,
+          "per_day": 21.567,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 3106,
+          "effective_days": 365,
+          "per_day": 8.51,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 67
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 592
+        },
+        "year": null
+      },
+      "category": "infra"
+    },
+    {
+      "name": "hashicorp/terraform",
+      "ok": true,
+      "stars": 50543,
+      "created_at": "2014-03-13T22:25:48Z",
+      "archived": false,
+      "github_description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "growth": {
         "week": {
           "window_days": 7,
@@ -1586,488 +2192,29 @@
         },
         "month": {
           "window_days": 30,
-          "gained": 469,
+          "gained": 406,
           "effective_days": 30,
-          "per_day": 15.633,
+          "per_day": 13.533,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 3797,
+          "gained": 3956,
           "effective_days": 365,
-          "per_day": 10.403,
+          "per_day": 10.838,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 436
-        },
-        "year": null
-      },
-      "category": "security"
-    },
-    {
-      "name": "vercel/next.js",
-      "ok": true,
-      "stars": 144039,
-      "created_at": "2016-10-05T23:32:51Z",
-      "archived": false,
-      "github_description": "The React Framework",
-      "growth": {
         "week": {
-          "window_days": 7,
-          "gained": 239,
-          "effective_days": 7,
-          "per_day": 34.143,
-          "young": false
+          "since": "2026-12-02",
+          "delta": 98
         },
         "month": {
-          "window_days": 30,
-          "gained": 870,
-          "effective_days": 30,
-          "per_day": 29.0,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 10276,
-          "effective_days": 365,
-          "per_day": 28.153,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 620
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "facebook/react",
-      "ok": true,
-      "stars": 252529,
-      "created_at": "2013-05-24T16:15:54Z",
-      "archived": false,
-      "github_description": "The library for web and native user interfaces.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 302,
-          "effective_days": 7,
-          "per_day": 43.143,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 1267,
-          "effective_days": 30,
-          "per_day": 42.233,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 14821,
-          "effective_days": 365,
-          "per_day": 40.605,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 121
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "vuejs/core",
-      "ok": true,
-      "stars": 55305,
-      "created_at": "2018-06-12T13:49:36Z",
-      "archived": false,
-      "github_description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 161,
-          "effective_days": 7,
-          "per_day": 23.0,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 562,
-          "effective_days": 30,
-          "per_day": 18.733,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 3812,
-          "effective_days": 365,
-          "per_day": 10.444,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 449
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "sveltejs/svelte",
-      "ok": true,
-      "stars": 90339,
-      "created_at": "2016-11-20T18:13:05Z",
-      "archived": false,
-      "github_description": "web development for the rest of us",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 318,
-          "effective_days": 7,
-          "per_day": 45.429,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 1919,
-          "effective_days": 30,
-          "per_day": 63.967,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 6551,
-          "effective_days": 365,
-          "per_day": 17.948,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 1671
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "withastro/astro",
-      "ok": true,
-      "stars": 64638,
-      "created_at": "2021-03-15T17:19:47Z",
-      "archived": false,
-      "github_description": "The web framework for content-driven websites.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 268,
-          "effective_days": 7,
-          "per_day": 38.286,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 903,
-          "effective_days": 30,
-          "per_day": 30.1,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 10812,
-          "effective_days": 365,
-          "per_day": 29.622,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 824
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "tailwindlabs/tailwindcss",
-      "ok": true,
-      "stars": 99224,
-      "created_at": "2017-10-06T14:59:14Z",
-      "archived": false,
-      "github_description": "A utility-first CSS framework for rapid UI development.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 239,
-          "effective_days": 7,
-          "per_day": 34.143,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 901,
-          "effective_days": 30,
-          "per_day": 30.033,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 9202,
-          "effective_days": 365,
-          "per_day": 25.211,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 578
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "shadcn-ui/ui",
-      "ok": true,
-      "stars": 130254,
-      "created_at": "2023-01-04T12:43:27Z",
-      "archived": false,
-      "github_description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 690,
-          "effective_days": 7,
-          "per_day": 98.571,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 2850,
-          "effective_days": 30,
-          "per_day": 95.0,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 30862,
-          "effective_days": 365,
-          "per_day": 84.553,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 2635
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "tanstack/query",
-      "ok": true,
-      "stars": 50892,
-      "created_at": "2019-09-10T19:23:58Z",
-      "archived": false,
-      "github_description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 163,
-          "effective_days": 7,
-          "per_day": 23.286,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 410,
-          "effective_days": 30,
-          "per_day": 13.667,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 3775,
-          "effective_days": 365,
-          "per_day": 10.342,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 354
-        },
-        "year": null
-      },
-      "category": "web"
-    },
-    {
-      "name": "kubernetes/kubernetes",
-      "ok": true,
-      "stars": 128997,
-      "created_at": "2014-06-06T22:56:04Z",
-      "archived": false,
-      "github_description": "Production-Grade Container Scheduling and Management",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 301,
-          "effective_days": 7,
-          "per_day": 43.0,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 1050,
-          "effective_days": 30,
-          "per_day": 35.0,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 11218,
-          "effective_days": 365,
-          "per_day": 30.734,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 78
-        },
-        "year": null
-      },
-      "category": "infra"
-    },
-    {
-      "name": "docker/compose",
-      "ok": true,
-      "stars": 39319,
-      "created_at": "2013-12-09T11:40:58Z",
-      "archived": false,
-      "github_description": "Define and run multi-container applications with Docker",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 221,
-          "effective_days": 7,
-          "per_day": 31.571,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 738,
-          "effective_days": 30,
-          "per_day": 24.6,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 3184,
-          "effective_days": 365,
-          "per_day": 8.723,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 675
-        },
-        "year": null
-      },
-      "category": "infra"
-    },
-    {
-      "name": "hashicorp/terraform",
-      "ok": true,
-      "stars": 50533,
-      "created_at": "2014-03-13T22:25:48Z",
-      "archived": false,
-      "github_description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 119,
-          "effective_days": 7,
-          "per_day": 17.0,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 409,
-          "effective_days": 30,
-          "per_day": 13.633,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 3959,
-          "effective_days": 365,
-          "per_day": 10.847,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 368
+          "since": "2026-11-09",
+          "delta": 366
         },
         "year": null
       },
@@ -2076,40 +2223,43 @@
     {
       "name": "pulumi/pulumi",
       "ok": true,
-      "stars": 25993,
+      "stars": 25997,
       "created_at": "2016-10-31T21:02:47Z",
       "archived": false,
       "github_description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 43,
+          "gained": 35,
           "effective_days": 7,
-          "per_day": 6.143,
+          "per_day": 5.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 172,
+          "gained": 170,
           "effective_days": 30,
-          "per_day": 5.733,
+          "per_day": 5.667,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 2038,
+          "gained": 2025,
           "effective_days": 365,
-          "per_day": 5.584,
+          "per_day": 5.548,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 27
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 142
+          "since": "2026-11-09",
+          "delta": 145
         },
         "year": null
       },
@@ -2118,40 +2268,43 @@
     {
       "name": "caddyserver/caddy",
       "ok": true,
-      "stars": 80120,
+      "stars": 80160,
       "created_at": "2015-01-13T19:45:03Z",
       "archived": false,
       "github_description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 342,
+          "gained": 336,
           "effective_days": 7,
-          "per_day": 48.857,
+          "per_day": 48.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1327,
+          "gained": 1334,
           "effective_days": 30,
-          "per_day": 44.233,
+          "per_day": 44.467,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 12649,
+          "gained": 12666,
           "effective_days": 365,
-          "per_day": 34.655,
+          "per_day": 34.701,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 331
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 1231
+          "since": "2026-11-09",
+          "delta": 1236
         },
         "year": null
       },
@@ -2160,94 +2313,10 @@
     {
       "name": "traefik/traefik",
       "ok": true,
-      "stars": 66059,
+      "stars": 66082,
       "created_at": "2015-09-13T19:04:02Z",
       "archived": false,
       "github_description": "The Cloud Native Application Proxy",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 206,
-          "effective_days": 7,
-          "per_day": 29.429,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 628,
-          "effective_days": 30,
-          "per_day": 20.933,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 6540,
-          "effective_days": 365,
-          "per_day": 17.918,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 567
-        },
-        "year": null
-      },
-      "category": "infra"
-    },
-    {
-      "name": "prometheus/prometheus",
-      "ok": true,
-      "stars": 68360,
-      "created_at": "2012-11-24T11:14:12Z",
-      "archived": false,
-      "github_description": "The Prometheus monitoring system and time series database.",
-      "growth": {
-        "week": {
-          "window_days": 7,
-          "gained": 266,
-          "effective_days": 7,
-          "per_day": 38.0,
-          "young": false
-        },
-        "month": {
-          "window_days": 30,
-          "gained": 987,
-          "effective_days": 30,
-          "per_day": 32.9,
-          "young": false
-        },
-        "year": {
-          "window_days": 365,
-          "gained": 7387,
-          "effective_days": 365,
-          "per_day": 20.238,
-          "young": false
-        }
-      },
-      "history_complete": false,
-      "history_total": null,
-      "snapshot_check": {
-        "week": null,
-        "month": {
-          "since": "2026-11-08",
-          "delta": 814
-        },
-        "year": null
-      },
-      "category": "infra"
-    },
-    {
-      "name": "grafana/grafana",
-      "ok": true,
-      "stars": 78544,
-      "created_at": "2013-12-11T15:59:56Z",
-      "archived": false,
-      "github_description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
       "growth": {
         "week": {
           "window_days": 7,
@@ -2258,26 +2327,119 @@
         },
         "month": {
           "window_days": 30,
-          "gained": 910,
+          "gained": 642,
           "effective_days": 30,
-          "per_day": 30.333,
+          "per_day": 21.4,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 8252,
+          "gained": 6530,
           "effective_days": 365,
-          "per_day": 22.608,
+          "per_day": 17.89,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 197
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 786
+          "since": "2026-11-09",
+          "delta": 578
+        },
+        "year": null
+      },
+      "category": "infra"
+    },
+    {
+      "name": "prometheus/prometheus",
+      "ok": true,
+      "stars": 68492,
+      "created_at": "2012-11-24T11:14:12Z",
+      "archived": false,
+      "github_description": "The Prometheus monitoring system and time series database.",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 405,
+          "effective_days": 7,
+          "per_day": 57.857,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 1081,
+          "effective_days": 30,
+          "per_day": 36.033,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 7539,
+          "effective_days": 365,
+          "per_day": 20.655,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 404
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 907
+        },
+        "year": null
+      },
+      "category": "infra"
+    },
+    {
+      "name": "grafana/grafana",
+      "ok": true,
+      "stars": 78571,
+      "created_at": "2013-12-11T15:59:56Z",
+      "archived": false,
+      "github_description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
+      "growth": {
+        "week": {
+          "window_days": 7,
+          "gained": 207,
+          "effective_days": 7,
+          "per_day": 29.571,
+          "young": false
+        },
+        "month": {
+          "window_days": 30,
+          "gained": 924,
+          "effective_days": 30,
+          "per_day": 30.8,
+          "young": false
+        },
+        "year": {
+          "window_days": 365,
+          "gained": 8276,
+          "effective_days": 365,
+          "per_day": 22.674,
+          "young": false
+        }
+      },
+      "history_complete": false,
+      "history_total": null,
+      "snapshot_check": {
+        "week": {
+          "since": "2026-12-02",
+          "delta": 178
+        },
+        "month": {
+          "since": "2026-11-09",
+          "delta": 783
         },
         "year": null
       },
@@ -2286,40 +2448,43 @@
     {
       "name": "excalidraw/excalidraw",
       "ok": true,
-      "stars": 137117,
+      "stars": 137170,
       "created_at": "2020-01-02T01:04:43Z",
       "archived": false,
       "github_description": "Virtual whiteboard for sketching hand-drawn like diagrams",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 470,
+          "gained": 460,
           "effective_days": 7,
-          "per_day": 67.143,
+          "per_day": 65.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1947,
+          "gained": 1953,
           "effective_days": 30,
-          "per_day": 64.9,
+          "per_day": 65.1,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 26682,
+          "gained": 26668,
           "effective_days": 365,
-          "per_day": 73.101,
+          "per_day": 73.063,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 454
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 1794
+          "since": "2026-11-09",
+          "delta": 1777
         },
         "year": null
       },
@@ -2328,40 +2493,43 @@
     {
       "name": "penpot/penpot",
       "ok": true,
-      "stars": 63298,
+      "stars": 63344,
       "created_at": "2015-12-29T22:09:07Z",
       "archived": false,
       "github_description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 312,
+          "gained": 294,
           "effective_days": 7,
-          "per_day": 44.571,
+          "per_day": 42.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1243,
+          "gained": 1249,
           "effective_days": 30,
-          "per_day": 41.433,
+          "per_day": 41.633,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 20882,
+          "gained": 20893,
           "effective_days": 365,
-          "per_day": 57.211,
+          "per_day": 57.241,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 295
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 1118
+          "since": "2026-11-09",
+          "delta": 1131
         },
         "year": null
       },
@@ -2370,40 +2538,43 @@
     {
       "name": "jgraph/drawio",
       "ok": true,
-      "stars": 9808,
+      "stars": 9823,
       "created_at": "2016-09-06T12:59:15Z",
       "archived": false,
       "github_description": "draw.io is a JavaScript, client-side editor for general diagramming.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 133,
+          "gained": 125,
           "effective_days": 7,
-          "per_day": 19.0,
+          "per_day": 17.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 585,
+          "gained": 583,
           "effective_days": 30,
-          "per_day": 19.5,
+          "per_day": 19.433,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 6858,
+          "gained": 6857,
           "effective_days": 365,
-          "per_day": 18.789,
+          "per_day": 18.786,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 127
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 560
+          "since": "2026-11-09",
+          "delta": 551
         },
         "year": null
       },
@@ -2442,9 +2613,12 @@
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 0
+        },
         "month": {
-          "since": "2026-11-08",
+          "since": "2026-11-09",
           "delta": 0
         },
         "year": null
@@ -2454,40 +2628,43 @@
     {
       "name": "airbnb/lottie-web",
       "ok": true,
-      "stars": 32849,
+      "stars": 32855,
       "created_at": "2015-02-20T21:02:59Z",
       "archived": false,
       "github_description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 119,
+          "gained": 109,
           "effective_days": 7,
-          "per_day": 17.0,
+          "per_day": 15.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 508,
+          "gained": 510,
           "effective_days": 30,
-          "per_day": 16.933,
+          "per_day": 17.0,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 1561,
+          "gained": 1562,
           "effective_days": 365,
-          "per_day": 4.277,
+          "per_day": 4.279,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 98
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 472
+          "since": "2026-11-09",
+          "delta": 468
         },
         "year": null
       },
@@ -2496,23 +2673,23 @@
     {
       "name": "saadeghi/daisyui",
       "ok": true,
-      "stars": 43139,
+      "stars": 43150,
       "created_at": "2020-11-28T22:57:27Z",
       "archived": false,
       "github_description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 102,
+          "gained": 93,
           "effective_days": 7,
-          "per_day": 14.571,
+          "per_day": 13.286,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 459,
+          "gained": 461,
           "effective_days": 30,
-          "per_day": 15.3,
+          "per_day": 15.367,
           "young": false
         },
         "year": {
@@ -2526,10 +2703,13 @@
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 81
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 375
+          "since": "2026-11-09",
+          "delta": 374
         },
         "year": null
       },
@@ -2538,40 +2718,43 @@
     {
       "name": "lucide-icons/lucide",
       "ok": true,
-      "stars": 26373,
+      "stars": 26409,
       "created_at": "2020-06-08T15:36:21Z",
       "archived": false,
       "github_description": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. ",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 217,
+          "gained": 204,
           "effective_days": 7,
-          "per_day": 31.0,
+          "per_day": 29.143,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 795,
+          "gained": 798,
           "effective_days": 30,
-          "per_day": 26.5,
+          "per_day": 26.6,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 6686,
+          "gained": 6689,
           "effective_days": 365,
-          "per_day": 18.318,
+          "per_day": 18.326,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 212
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 738
+          "since": "2026-11-09",
+          "delta": 745
         },
         "year": null
       },
@@ -2580,39 +2763,42 @@
     {
       "name": "phosphor-icons/homepage",
       "ok": true,
-      "stars": 7921,
+      "stars": 7928,
       "created_at": "2020-07-14T21:45:56Z",
       "archived": false,
       "github_description": "The homepage of Phosphor Icons, a flexible icon family for everyone",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 33,
+          "gained": 36,
           "effective_days": 7,
-          "per_day": 4.714,
+          "per_day": 5.143,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 157,
+          "gained": 161,
           "effective_days": 30,
-          "per_day": 5.233,
+          "per_day": 5.367,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 2158,
+          "gained": 2160,
           "effective_days": 365,
-          "per_day": 5.912,
+          "per_day": 5.918,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 38
+        },
         "month": {
-          "since": "2026-11-08",
+          "since": "2026-11-09",
           "delta": 143
         },
         "year": null
@@ -2622,40 +2808,43 @@
     {
       "name": "duckdb/duckdb",
       "ok": true,
-      "stars": 43869,
+      "stars": 43914,
       "created_at": "2018-06-26T15:04:45Z",
       "archived": false,
       "github_description": "DuckDB is a high-performance analytical database system",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 335,
+          "gained": 312,
           "effective_days": 7,
-          "per_day": 47.857,
+          "per_day": 44.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 1002,
+          "gained": 1021,
           "effective_days": 30,
-          "per_day": 33.4,
+          "per_day": 34.033,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 9725,
+          "gained": 9739,
           "effective_days": 365,
-          "per_day": 26.644,
+          "per_day": 26.682,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 318
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 955
+          "since": "2026-11-09",
+          "delta": 980
         },
         "year": null
       },
@@ -2664,40 +2853,43 @@
     {
       "name": "pola-rs/polars",
       "ok": true,
-      "stars": 40799,
+      "stars": 40810,
       "created_at": "2020-05-13T19:45:33Z",
       "archived": false,
       "github_description": "Extremely fast Query Engine for DataFrames, written in Rust",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 199,
+          "gained": 181,
           "effective_days": 7,
-          "per_day": 28.429,
+          "per_day": 25.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 569,
+          "gained": 574,
           "effective_days": 30,
-          "per_day": 18.967,
+          "per_day": 19.133,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 4895,
+          "gained": 4884,
           "effective_days": 365,
-          "per_day": 13.411,
+          "per_day": 13.381,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 174
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 514
+          "since": "2026-11-09",
+          "delta": 521
         },
         "year": null
       },
@@ -2706,40 +2898,43 @@
     {
       "name": "apache/arrow",
       "ok": true,
-      "stars": 17491,
+      "stars": 17495,
       "created_at": "2016-02-17T08:00:23Z",
       "archived": false,
       "github_description": "Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 103,
+          "gained": 98,
           "effective_days": 7,
-          "per_day": 14.714,
+          "per_day": 14.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 219,
+          "gained": 224,
           "effective_days": 30,
-          "per_day": 7.3,
+          "per_day": 7.467,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 1408,
+          "gained": 1413,
           "effective_days": 365,
-          "per_day": 3.858,
+          "per_day": 3.871,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 102
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 213
+          "since": "2026-11-09",
+          "delta": 217
         },
         "year": null
       },
@@ -2748,40 +2943,43 @@
     {
       "name": "dbt-labs/dbt-core",
       "ok": true,
-      "stars": 14268,
+      "stars": 14270,
       "created_at": "2016-03-10T02:38:00Z",
       "archived": false,
       "github_description": "dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 38,
+          "gained": 32,
           "effective_days": 7,
-          "per_day": 5.429,
+          "per_day": 4.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 149,
+          "gained": 145,
           "effective_days": 30,
-          "per_day": 4.967,
+          "per_day": 4.833,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 2459,
+          "gained": 2453,
           "effective_days": 365,
-          "per_day": 6.737,
+          "per_day": 6.721,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 30
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 135
+          "since": "2026-11-09",
+          "delta": 132
         },
         "year": null
       },
@@ -2790,40 +2988,43 @@
     {
       "name": "apache/superset",
       "ok": true,
-      "stars": 75841,
+      "stars": 75867,
       "created_at": "2015-07-21T18:55:34Z",
       "archived": false,
       "github_description": "Apache Superset is a Data Visualization and Data Exploration Platform",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 101,
+          "gained": 111,
           "effective_days": 7,
-          "per_day": 14.429,
+          "per_day": 15.857,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 470,
+          "gained": 488,
           "effective_days": 30,
-          "per_day": 15.667,
+          "per_day": 16.267,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 7394,
+          "gained": 7398,
           "effective_days": 365,
-          "per_day": 20.258,
+          "per_day": 20.268,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 96
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 391
+          "since": "2026-11-09",
+          "delta": 413
         },
         "year": null
       },
@@ -2832,40 +3033,43 @@
     {
       "name": "ClickHouse/ClickHouse",
       "ok": true,
-      "stars": 51465,
+      "stars": 51488,
       "created_at": "2016-06-02T08:28:18Z",
       "archived": false,
       "github_description": "ClickHouse® is a real-time analytics database management system",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 199,
+          "gained": 207,
           "effective_days": 7,
-          "per_day": 28.429,
+          "per_day": 29.571,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 709,
+          "gained": 718,
           "effective_days": 30,
-          "per_day": 23.633,
+          "per_day": 23.933,
           "young": false
         },
         "year": {
           "window_days": 365,
-          "gained": 7604,
+          "gained": 7607,
           "effective_days": 365,
-          "per_day": 20.833,
+          "per_day": 20.841,
           "young": false
         }
       },
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 201
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 646
+          "since": "2026-11-09",
+          "delta": 652
         },
         "year": null
       },
@@ -2874,23 +3078,23 @@
     {
       "name": "apache/kafka",
       "ok": true,
-      "stars": 34468,
+      "stars": 34470,
       "created_at": "2011-08-15T18:06:16Z",
       "archived": false,
       "github_description": "Apache Kafka - A distributed event streaming platform",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 80,
+          "gained": 84,
           "effective_days": 7,
-          "per_day": 11.429,
+          "per_day": 12.0,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 358,
+          "gained": 360,
           "effective_days": 30,
-          "per_day": 11.933,
+          "per_day": 12.0,
           "young": false
         },
         "year": {
@@ -2904,10 +3108,13 @@
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 70
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 274
+          "since": "2026-11-09",
+          "delta": 275
         },
         "year": null
       },
@@ -2916,23 +3123,23 @@
     {
       "name": "jupyter/notebook",
       "ok": true,
-      "stars": 13502,
+      "stars": 13505,
       "created_at": "2015-04-09T06:58:03Z",
       "archived": false,
       "github_description": "Jupyter Interactive Notebook",
       "growth": {
         "week": {
           "window_days": 7,
-          "gained": 13,
+          "gained": 12,
           "effective_days": 7,
-          "per_day": 1.857,
+          "per_day": 1.714,
           "young": false
         },
         "month": {
           "window_days": 30,
-          "gained": 47,
+          "gained": 48,
           "effective_days": 30,
-          "per_day": 1.567,
+          "per_day": 1.6,
           "young": false
         },
         "year": {
@@ -2946,10 +3153,13 @@
       "history_complete": false,
       "history_total": null,
       "snapshot_check": {
-        "week": null,
+        "week": {
+          "since": "2026-12-02",
+          "delta": 10
+        },
         "month": {
-          "since": "2026-11-08",
-          "delta": 41
+          "since": "2026-11-09",
+          "delta": 43
         },
         "year": null
       },
@@ -2959,143 +3169,122 @@
   "newcomers": {
     "ok": true,
     "window_days": 7,
-    "since": "2026-12-01T19:09:27Z",
+    "since": "2026-12-02T21:51:15Z",
     "min_stars": 100,
     "top_n": 20,
     "categories": {
       "ai": {
         "category": "ai",
         "window_days": 7,
-        "since": "2026-12-01T19:09:27Z",
+        "since": "2026-12-02T21:51:15Z",
         "min_stars": 100,
         "top_n": 20,
         "queries": [
           {
             "label": "topic:ai",
-            "q": "topic:ai created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:ai created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 11
+            "total": 16
           },
           {
             "label": "topic:artificial-intelligence",
-            "q": "topic:artificial-intelligence created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:artificial-intelligence created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 0
+            "total": 4
           },
           {
             "label": "topic:llm",
-            "q": "topic:llm created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:llm created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 10
+            "total": 18
           },
           {
             "label": "topic:large-language-models",
-            "q": "topic:large-language-models created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:large-language-models created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 0
+            "total": 5
           },
           {
             "label": "topic:llm-agent",
-            "q": "topic:llm-agent created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:llm-agent created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:ai-agents",
-            "q": "topic:ai-agents created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:ai-agents created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 10
+            "total": 17
           },
           {
             "label": "topic:ai-agent",
-            "q": "topic:ai-agent created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:ai-agent created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 5
           },
           {
             "label": "topic:mcp",
-            "q": "topic:mcp created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:mcp created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 13
+            "total": 14
           },
           {
             "label": "topic:mcp-server",
-            "q": "topic:mcp-server created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:mcp-server created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 4
+            "total": 6
           },
           {
             "label": "topic:claude-code",
-            "q": "topic:claude-code created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:claude-code created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 13
+            "total": 14
           },
           {
             "label": "topic:generative-ai",
-            "q": "topic:generative-ai created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:generative-ai created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
+            "ok": true,
+            "total": 12
+          },
+          {
+            "label": "topic:machine-learning",
+            "q": "topic:machine-learning created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 4
           },
           {
-            "label": "topic:machine-learning",
-            "q": "topic:machine-learning created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
-            "ok": true,
-            "total": 2
-          },
-          {
             "label": "topic:deep-learning",
-            "q": "topic:deep-learning created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:deep-learning created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:rag",
-            "q": "topic:rag created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:rag created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 0
+            "total": 2
           },
           {
             "label": "topic:vibe-coding",
-            "q": "topic:vibe-coding created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:vibe-coding created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 1
+            "total": 0
           }
         ],
-        "candidates_seen": 40,
+        "candidates_seen": 51,
         "ok": true,
         "excluded_duplicates": [],
         "items": [
-          {
-            "name": "wrong-nebula/sculta",
-            "repo_id": 1481116531,
-            "url": "https://github.com/wrong-nebula/sculta",
-            "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-            "language": "Rust",
-            "stars": 13737,
-            "created_at": "2026-12-02T18:09:07Z",
-            "age_days": 6.04,
-            "per_day": 2273.6,
-            "topics": [
-              "3d",
-              "3mf",
-              "ai-agents",
-              "cad",
-              "gltf",
-              "mcp",
-              "rust",
-              "step"
-            ]
-          },
           {
             "name": "HKUDS/Game-Anything",
             "repo_id": 1485412935,
             "url": "https://github.com/HKUDS/Game-Anything",
             "description": "Game-Anything: Play Games. Learn Anything",
             "language": "JavaScript",
-            "stars": 3479,
+            "stars": 4588,
             "created_at": "2026-12-06T05:12:35Z",
-            "age_days": 2.58,
-            "per_day": 1347.8,
+            "age_days": 3.69,
+            "per_day": 1242.2,
             "topics": [
               "agentic-ai",
               "ai-agents",
@@ -3110,15 +3299,42 @@
             ]
           },
           {
+            "name": "erkamyaman/sleepytoken",
+            "repo_id": 1488346047,
+            "url": "https://github.com/erkamyaman/sleepytoken",
+            "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+            "language": "Rust",
+            "stars": 511,
+            "created_at": "2026-12-08T11:07:44Z",
+            "age_days": 1.45,
+            "per_day": 353.2,
+            "topics": [
+              "ai",
+              "ai-agents",
+              "automation",
+              "claude-code",
+              "cli",
+              "codex",
+              "coding-agents",
+              "gemini-cli",
+              "grok",
+              "llm",
+              "overnight",
+              "productivity",
+              "rust",
+              "tokens"
+            ]
+          },
+          {
             "name": "DominikScholz/walzer",
             "repo_id": 1487695960,
             "url": "https://github.com/DominikScholz/walzer",
             "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-lic…",
             "language": "TypeScript",
-            "stars": 369,
+            "stars": 635,
             "created_at": "2026-12-07T22:52:50Z",
-            "age_days": 1.0,
-            "per_day": 369.0,
+            "age_days": 1.96,
+            "per_day": 324.4,
             "topics": [
               "ai",
               "audio",
@@ -3132,15 +3348,46 @@
             ]
           },
           {
+            "name": "Misakago/langcore-live2d-studio",
+            "repo_id": 1489850156,
+            "url": "https://github.com/Misakago/langcore-live2d-studio",
+            "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Age…",
+            "language": "TypeScript",
+            "stars": 255,
+            "created_at": "2026-12-09T12:17:22Z",
+            "age_days": 1.0,
+            "per_day": 255.0,
+            "topics": [
+              "2d-animation",
+              "agent-skills",
+              "ai-agent",
+              "anime",
+              "arkit",
+              "avatar",
+              "cloudflare-workers",
+              "face-tracking",
+              "gemini",
+              "live2d",
+              "mediapipe",
+              "nano-banana-3",
+              "physics",
+              "react",
+              "typescript",
+              "vtuber",
+              "webgl2",
+              "zero-sdk"
+            ]
+          },
+          {
             "name": "EL4CTEO/rust-blender-mcp",
             "repo_id": 1482595583,
             "url": "https://github.com/EL4CTEO/rust-blender-mcp",
             "description": "Blender MCP, in Rust. 20x faster tool calls.",
             "language": "Rust",
-            "stars": 979,
+            "stars": 1146,
             "created_at": "2026-12-03T19:33:16Z",
-            "age_days": 4.98,
-            "per_day": 196.4,
+            "age_days": 6.1,
+            "per_day": 188.0,
             "topics": [
               "3d",
               "3d-modeling",
@@ -3160,15 +3407,55 @@
             ]
           },
           {
+            "name": "aporiafox/AI-Xue",
+            "repo_id": 1483042315,
+            "url": "https://github.com/aporiafox/AI-Xue",
+            "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese V…",
+            "language": "Typst",
+            "stars": 773,
+            "created_at": "2026-12-04T04:57:01Z",
+            "age_days": 5.7,
+            "per_day": 135.5,
+            "topics": [
+              "ai",
+              "chinese",
+              "education",
+              "high-school",
+              "llm",
+              "textbook",
+              "typst"
+            ]
+          },
+          {
+            "name": "NVlabs/nanolize",
+            "repo_id": 1483717271,
+            "url": "https://github.com/NVlabs/nanolize",
+            "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+            "language": "Python",
+            "stars": 692,
+            "created_at": "2026-12-04T16:03:58Z",
+            "age_days": 5.24,
+            "per_day": 132.0,
+            "topics": [
+              "ai-agents",
+              "claude-code",
+              "codex",
+              "coding-agents",
+              "llm",
+              "mcp",
+              "token-efficiency"
+            ]
+          },
+          {
             "name": "chengqing198-lang/paper-ai-detector",
             "repo_id": 1486932279,
             "url": "https://github.com/chengqing198-lang/paper-ai-detector",
             "description": "HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese &amp; bilingual scientific AI-risk detector, paragraph-adaptive…",
             "language": "Python",
-            "stars": 261,
+            "stars": 273,
             "created_at": "2026-12-07T11:12:36Z",
-            "age_days": 1.33,
-            "per_day": 196.1,
+            "age_days": 2.44,
+            "per_day": 111.7,
             "topics": [
               "1d-cnn",
               "academic-publishing",
@@ -3184,15 +3471,51 @@
             ]
           },
           {
+            "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+            "repo_id": 1484917399,
+            "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+            "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+            "language": "TypeScript",
+            "stars": 447,
+            "created_at": "2026-12-05T17:10:52Z",
+            "age_days": 4.19,
+            "per_day": 106.6,
+            "topics": [
+              "claude-code",
+              "codex",
+              "remotion",
+              "skills",
+              "video-editing"
+            ]
+          },
+          {
+            "name": "d3xvn/pawn",
+            "repo_id": 1485651011,
+            "url": "https://github.com/d3xvn/pawn",
+            "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+            "language": "Python",
+            "stars": 346,
+            "created_at": "2026-12-06T10:39:07Z",
+            "age_days": 3.47,
+            "per_day": 99.8,
+            "topics": [
+              "ai",
+              "chess",
+              "chess-engine",
+              "llm",
+              "transformers"
+            ]
+          },
+          {
             "name": "machina-exm/machinas-ugc-studio",
             "repo_id": 1487294805,
             "url": "https://github.com/machina-exm/machinas-ugc-studio",
             "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
             "language": "TypeScript",
-            "stars": 180,
+            "stars": 222,
             "created_at": "2026-12-07T16:15:18Z",
-            "age_days": 1.12,
-            "per_day": 160.6,
+            "age_days": 2.23,
+            "per_day": 99.4,
             "topics": [
               "ai-agents",
               "ai-ugc",
@@ -3204,91 +3527,15 @@
             ]
           },
           {
-            "name": "aporiafox/AI-Xue",
-            "repo_id": 1483042315,
-            "url": "https://github.com/aporiafox/AI-Xue",
-            "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-            "language": "Typst",
-            "stars": 686,
-            "created_at": "2026-12-04T04:57:01Z",
-            "age_days": 4.59,
-            "per_day": 149.4,
-            "topics": [
-              "ai",
-              "chinese",
-              "education",
-              "high-school",
-              "llm",
-              "textbook",
-              "typst"
-            ]
-          },
-          {
-            "name": "d3xvn/pawn",
-            "repo_id": 1485651011,
-            "url": "https://github.com/d3xvn/pawn",
-            "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-            "language": "Python",
-            "stars": 322,
-            "created_at": "2026-12-06T10:39:07Z",
-            "age_days": 2.35,
-            "per_day": 136.8,
-            "topics": [
-              "ai",
-              "chess",
-              "chess-engine",
-              "llm",
-              "transformers"
-            ]
-          },
-          {
-            "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
-            "repo_id": 1484917399,
-            "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
-            "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
-            "language": "TypeScript",
-            "stars": 417,
-            "created_at": "2026-12-05T17:10:52Z",
-            "age_days": 3.08,
-            "per_day": 135.3,
-            "topics": [
-              "claude-code",
-              "codex",
-              "remotion",
-              "skills",
-              "video-editing"
-            ]
-          },
-          {
-            "name": "NVlabs/nanolize",
-            "repo_id": 1483717271,
-            "url": "https://github.com/NVlabs/nanolize",
-            "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
-            "language": "Python",
-            "stars": 409,
-            "created_at": "2026-12-04T16:03:58Z",
-            "age_days": 4.13,
-            "per_day": 99.1,
-            "topics": [
-              "ai-agents",
-              "claude-code",
-              "codex",
-              "coding-agents",
-              "llm",
-              "mcp",
-              "token-efficiency"
-            ]
-          },
-          {
             "name": "agnogad/ohmyrust",
             "repo_id": 1485088641,
             "url": "https://github.com/agnogad/ohmyrust",
             "description": "AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
             "language": "Rust",
-            "stars": 289,
+            "stars": 314,
             "created_at": "2026-12-05T20:30:32Z",
-            "age_days": 2.94,
-            "per_day": 98.2,
+            "age_days": 4.06,
+            "per_day": 77.4,
             "topics": [
               "agent-skill",
               "antigravity",
@@ -3302,24 +3549,25 @@
             ]
           },
           {
-            "name": "sidharthrajaram/walle",
-            "repo_id": 1479882595,
-            "url": "https://github.com/sidharthrajaram/walle",
-            "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
-            "language": "Swift",
-            "stars": 576,
-            "created_at": "2026-12-01T21:06:56Z",
-            "age_days": 6.92,
-            "per_day": 83.3,
+            "name": "mingzi206-gh/GemBridge",
+            "repo_id": 1485631751,
+            "url": "https://github.com/mingzi206-gh/GemBridge",
+            "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and aut…",
+            "language": "Python",
+            "stars": 233,
+            "created_at": "2026-12-06T10:15:39Z",
+            "age_days": 3.48,
+            "per_day": 66.9,
             "topics": [
-              "claude-code",
-              "claude-skills",
-              "codex",
-              "codex-skill",
-              "coding-agents",
-              "skills",
-              "space-optimization",
-              "storage"
+              "ai-agents",
+              "antigravity",
+              "developer-tools",
+              "gemini",
+              "mcp",
+              "oauth2",
+              "sqlite",
+              "tailscale",
+              "tailscale-funnel"
             ]
           },
           {
@@ -3328,10 +3576,10 @@
             "url": "https://github.com/DrCintas/quantum-safe",
             "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies…",
             "language": "Python",
-            "stars": 274,
+            "stars": 308,
             "created_at": "2026-12-05T04:43:34Z",
-            "age_days": 3.6,
-            "per_day": 76.1,
+            "age_days": 4.71,
+            "per_day": 65.3,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -3346,36 +3594,57 @@
             ]
           },
           {
-            "name": "matheusmongarde/zapflow",
-            "repo_id": 1480095863,
-            "url": "https://github.com/matheusmongarde/zapflow",
-            "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
-            "language": "JavaScript",
-            "stars": 463,
-            "created_at": "2026-12-02T01:45:35Z",
-            "age_days": 6.72,
-            "per_day": 68.8,
+            "name": "Justin-sky/experience-engine-skill",
+            "repo_id": 1486428561,
+            "url": "https://github.com/Justin-sky/experience-engine-skill",
+            "description": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex,…",
+            "language": "PowerShell",
+            "stars": 178,
+            "created_at": "2026-12-07T02:05:16Z",
+            "age_days": 2.82,
+            "per_day": 63.0,
             "topics": [
-              "ai-agents",
-              "baileys",
-              "brasil",
-              "chatbot",
-              "claude",
-              "crm",
-              "kanban",
-              "mcp",
-              "nodejs",
-              "open-source",
-              "openai",
-              "pix",
-              "react",
-              "self-hosted",
-              "sqlite",
-              "typescript",
-              "whatsapp",
-              "whatsapp-api",
-              "whatsapp-bot",
-              "whatsapp-crm"
+              "agent-skills",
+              "antigravity",
+              "claude-code",
+              "codex",
+              "cursor",
+              "designing-games",
+              "game-design",
+              "gemini-cli"
+            ]
+          },
+          {
+            "name": "kaomei/explainer-video",
+            "repo_id": 1485695793,
+            "url": "https://github.com/kaomei/explainer-video",
+            "description": "Turn one prompt into 1080p 3D launch videos &amp; faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code,…",
+            "language": "HTML",
+            "stars": 180,
+            "created_at": "2026-12-06T11:32:02Z",
+            "age_days": 3.43,
+            "per_day": 52.5,
+            "topics": [
+              "agent-skills",
+              "claude-code",
+              "claude-skills",
+              "code-animation",
+              "codex",
+              "codex-skill",
+              "cursor",
+              "data-visualization",
+              "explainer-video",
+              "faceless-youtube",
+              "google-antigravity",
+              "manim",
+              "mcp-server",
+              "motion-graphics",
+              "product-launch",
+              "remotion",
+              "threejs",
+              "video-generation",
+              "webgl",
+              "youtube-automation"
             ]
           },
           {
@@ -3384,10 +3653,10 @@
             "url": "https://github.com/nazribenla/jastxmarket",
             "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com / Trading Portal: https://www.jastxmarket.com/ /Bo…",
             "language": "TypeScript",
-            "stars": 220,
+            "stars": 221,
             "created_at": "2026-12-05T05:08:53Z",
-            "age_days": 3.58,
-            "per_day": 61.4,
+            "age_days": 4.7,
+            "per_day": 47.1,
             "topics": [
               "ai-agents",
               "algorithmic-trading",
@@ -3407,66 +3676,15 @@
             ]
           },
           {
-            "name": "boracomet/go-anything",
-            "repo_id": 1480955049,
-            "url": "https://github.com/boracomet/go-anything",
-            "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Ko…",
-            "language": "Go",
-            "stars": 305,
-            "created_at": "2026-12-02T15:53:40Z",
-            "age_days": 6.14,
-            "per_day": 49.7,
-            "topics": [
-              "agent-skills",
-              "claude-code",
-              "cli",
-              "code-migration",
-              "codex",
-              "ffi",
-              "golang",
-              "java",
-              "javascript",
-              "mcp",
-              "migration",
-              "napi",
-              "performance",
-              "porting",
-              "pyo3",
-              "python",
-              "rewrite",
-              "ruby",
-              "rust",
-              "typescript"
-            ]
-          },
-          {
-            "name": "kuraneko1/gemini-desktop-commander-mcp",
-            "repo_id": 1484164857,
-            "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
-            "description": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
-            "language": "Python",
-            "stars": 186,
-            "created_at": "2026-12-05T00:51:42Z",
-            "age_days": 3.76,
-            "per_day": 49.4,
-            "topics": [
-              "desktop-commander",
-              "gemini",
-              "mcp",
-              "oauth2",
-              "tailscale"
-            ]
-          },
-          {
             "name": "ethanplusai/designtaste",
             "repo_id": 1481865329,
             "url": "https://github.com/ethanplusai/designtaste",
             "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
             "language": "JavaScript",
-            "stars": 249,
+            "stars": 303,
             "created_at": "2026-12-03T08:39:35Z",
-            "age_days": 5.44,
-            "per_day": 45.8,
+            "age_days": 6.55,
+            "per_day": 46.3,
             "topics": [
               "ai-agents",
               "chatgpt",
@@ -3491,32 +3709,26 @@
             ]
           },
           {
-            "name": "pihedy/laravel-cobol",
-            "repo_id": 1481145363,
-            "url": "https://github.com/pihedy/laravel-cobol",
-            "description": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
-            "language": "COBOL",
-            "stars": 258,
-            "created_at": "2026-12-02T18:35:13Z",
-            "age_days": 6.02,
-            "per_day": 42.8,
+            "name": "michaelheina/threejs-cinematic-skill-for-agents",
+            "repo_id": 1483612983,
+            "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+            "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
+            "language": "JavaScript",
+            "stars": 221,
+            "created_at": "2026-12-04T14:33:25Z",
+            "age_days": 5.3,
+            "per_day": 41.7,
             "topics": [
-              "ai",
-              "ai-first",
-              "benchmark",
-              "cobol",
-              "framework",
-              "gnucobol",
-              "laravel",
-              "laravel-cobol",
-              "laravel-multiverse",
-              "mainframe",
-              "open-source",
-              "parody",
-              "retrocomputing",
-              "satire",
-              "vibe-coding",
-              "web-framework"
+              "agent-skills",
+              "ai-agents",
+              "cinematic",
+              "claude",
+              "codex",
+              "glsl",
+              "post-processing",
+              "threejs",
+              "volumetric-clouds",
+              "webgl"
             ]
           },
           {
@@ -3525,10 +3737,10 @@
             "url": "https://github.com/synvia-corp/Open-Higgsfield",
             "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts…",
             "language": "JavaScript",
-            "stars": 202,
+            "stars": 234,
             "created_at": "2026-12-04T00:36:38Z",
-            "age_days": 4.77,
-            "per_day": 42.3,
+            "age_days": 5.89,
+            "per_day": 39.8,
             "topics": [
               "ai-agent",
               "ai-video",
@@ -3553,20 +3765,24 @@
         ],
         "suspicious_in_board": 0,
         "anti_abuse": {
-          "dropped_count": 2,
+          "dropped_count": 3,
           "by_reason": {
-            "watch-farm": 2
+            "watch-farm": 3
           },
           "clusters": [],
           "bulk_sample": [],
           "dropped": [
             {
+              "name": "keirioriawy1989/freelane",
+              "reason": "watch-farm:119 watchers/177 stars"
+            },
+            {
               "name": "liebridunin1973/meshmuse",
-              "reason": "watch-farm:521 watchers/746 stars"
+              "reason": "watch-farm:848 watchers/1416 stars"
             },
             {
               "name": "onuncapca1973/patchmind-free-api-for-blender",
-              "reason": "watch-farm:423 watchers/610 stars"
+              "reason": "watch-farm:489 watchers/713 stars"
             }
           ]
         }
@@ -3574,66 +3790,133 @@
       "devtools": {
         "category": "devtools",
         "window_days": 7,
-        "since": "2026-12-01T19:09:27Z",
+        "since": "2026-12-02T21:51:15Z",
         "min_stars": 100,
         "top_n": 20,
         "queries": [
           {
             "label": "topic:cli",
-            "q": "topic:cli created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:cli created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 3
           },
           {
             "label": "topic:developer-tools",
-            "q": "topic:developer-tools created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:developer-tools created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 4
+            "total": 9
           },
           {
             "label": "topic:devtools",
-            "q": "topic:devtools created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:devtools created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:lsp",
-            "q": "topic:lsp created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:lsp created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:package-manager",
-            "q": "topic:package-manager created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:package-manager created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:linter",
-            "q": "topic:linter created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:linter created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:formatter",
-            "q": "topic:formatter created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:formatter created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:build-tool",
-            "q": "topic:build-tool created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:build-tool created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           }
         ],
-        "candidates_seen": 7,
+        "candidates_seen": 12,
         "ok": true,
         "excluded_duplicates": [
           "agnogad/ohmyrust",
-          "boracomet/go-anything"
+          "erkamyaman/sleepytoken",
+          "mingzi206-gh/GemBridge"
         ],
         "items": [
+          {
+            "name": "shegongkuAPI/sgk-api-docs",
+            "repo_id": 1489985304,
+            "url": "https://github.com/shegongkuAPI/sgk-api-docs",
+            "description": "聚合了百亿级真实泄露数据的查询API",
+            "language": "Python",
+            "stars": 165,
+            "created_at": "2026-12-09T14:10:13Z",
+            "age_days": 1.0,
+            "per_day": 165.0,
+            "topics": [
+              "api-docs",
+              "api-documentation",
+              "api-reference",
+              "chinese-api",
+              "data-dictionary",
+              "developer-tools",
+              "field-dictionary",
+              "fuzzy-search",
+              "json-api",
+              "llms-txt",
+              "osint",
+              "osint-api",
+              "pagination",
+              "pinyin-search",
+              "rest-api",
+              "search-api",
+              "sgk",
+              "sgk-api",
+              "shegongku",
+              "shegongku-api"
+            ]
+          },
+          {
+            "name": "kaigames331-ship-it/fiddler-everywhere-desamir",
+            "repo_id": 1489990366,
+            "url": "https://github.com/kaigames331-ship-it/fiddler-everywhere-desamir",
+            "description": "Capture and inspect HTTP, HTTPS, WebSocket and gRPC traffic — edit requests with breakpoints.",
+            "language": "HTML",
+            "stars": 107,
+            "created_at": "2026-12-09T14:14:14Z",
+            "age_days": 1.0,
+            "per_day": 107.0,
+            "topics": [
+              "api-client",
+              "code-editor",
+              "database-client",
+              "debugger",
+              "desktop-app",
+              "dev-tools",
+              "developer-tools",
+              "diff-tool",
+              "everywhere",
+              "fiddler",
+              "fiddler-everywhere",
+              "git-client",
+              "ide",
+              "rest-client",
+              "sql-client",
+              "text-editor",
+              "windows",
+              "windows-10",
+              "windows-11",
+              "windows-app"
+            ]
+          },
           {
             "name": "sustawsenttechnologies/.code",
             "repo_id": 1485296910,
@@ -3642,8 +3925,8 @@
             "language": "C#",
             "stars": 123,
             "created_at": "2026-12-06T02:00:03Z",
-            "age_days": 2.71,
-            "per_day": 45.3,
+            "age_days": 3.83,
+            "per_day": 32.1,
             "topics": [
               "compiler",
               "csharp",
@@ -3665,10 +3948,10 @@
             "url": "https://github.com/sungkue/FormFrame",
             "description": "Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional 5.5x OpenGL GPU): Forma modeling, auto-rig, NPR ink wash, silhouette mocap, cine…",
             "language": "Rust",
-            "stars": 102,
+            "stars": 131,
             "created_at": "2026-12-03T20:28:56Z",
-            "age_days": 4.94,
-            "per_day": 20.6,
+            "age_days": 6.06,
+            "per_day": 21.6,
             "topics": [
               "3d",
               "ai-agents",
@@ -3691,10 +3974,10 @@
             "url": "https://github.com/veristack-ai/.github",
             "description": "Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack.",
             "language": null,
-            "stars": 241,
+            "stars": 236,
             "created_at": "2026-12-07T17:31:47Z",
-            "age_days": 1.07,
-            "per_day": 225.7,
+            "age_days": 2.18,
+            "per_day": 108.2,
             "topics": [
               "api",
               "api-platform",
@@ -3714,7 +3997,41 @@
               "synthetic-identity",
               "veristack"
             ],
-            "suspicious": "low-fork:241 stars/1 forks"
+            "suspicious": "low-fork:236 stars/1 forks"
+          },
+          {
+            "name": "yzshy857-cmd/sonyvegas",
+            "repo_id": 1490046745,
+            "url": "https://github.com/yzshy857-cmd/sonyvegas",
+            "description": "Trim timeline clips, ripple adjacent events, and preview stacked effects in Sonyvegas.",
+            "language": "HTML",
+            "stars": 108,
+            "created_at": "2026-12-09T14:58:27Z",
+            "age_days": 1.0,
+            "per_day": 108.0,
+            "topics": [
+              "automation",
+              "borisfx-plugin-free",
+              "developer-tools",
+              "guide-setup-sonyvegas",
+              "how-to-install-sonyvegas",
+              "how-to-setup-sonyvegas",
+              "open-source",
+              "python",
+              "scripts",
+              "software-engineering",
+              "sony-vegas-crack-2026",
+              "sony-vegas-cracked-2026",
+              "sony-vegas-professional",
+              "sony-vegas-professional-crack",
+              "sony-vegas-professional-cracked",
+              "sony-vegas-professional-free",
+              "sony-vegas-windows",
+              "sonysoftware",
+              "video-editing-for-professionals",
+              "video-editor-2026"
+            ],
+            "suspicious": "phrase:crack"
           },
           {
             "name": "NinjaStation/phonebox-pro",
@@ -3722,10 +4039,10 @@
             "url": "https://github.com/NinjaStation/phonebox-pro",
             "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK an…",
             "language": null,
-            "stars": 223,
+            "stars": 224,
             "created_at": "2026-12-04T00:15:58Z",
-            "age_days": 4.79,
-            "per_day": 46.6,
+            "age_days": 5.9,
+            "per_day": 38.0,
             "topics": [
               "android",
               "automation",
@@ -3748,8 +4065,8 @@
             "language": null,
             "stars": 206,
             "created_at": "2026-12-04T00:15:53Z",
-            "age_days": 4.79,
-            "per_day": 43.0,
+            "age_days": 5.9,
+            "per_day": 34.9,
             "topics": [
               "ai-agent",
               "cli",
@@ -3763,75 +4080,108 @@
             "suspicious": "new-owner"
           }
         ],
-        "suspicious_in_board": 3,
+        "suspicious_in_board": 4,
         "anti_abuse": {
-          "dropped_count": 0,
-          "by_reason": {},
+          "dropped_count": 1,
+          "by_reason": {
+            "clone-cluster": 1
+          },
           "clusters": [],
-          "bulk_sample": [],
+          "bulk_sample": [
+            "keirioriawy1989/freelane"
+          ],
           "dropped": []
         }
       },
       "security": {
         "category": "security",
         "window_days": 7,
-        "since": "2026-12-01T19:09:27Z",
+        "since": "2026-12-02T21:51:15Z",
         "min_stars": 100,
         "top_n": 20,
         "queries": [
           {
             "label": "topic:cybersecurity",
-            "q": "topic:cybersecurity created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:cybersecurity created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 0
+            "total": 1
           },
           {
             "label": "topic:vulnerability",
-            "q": "topic:vulnerability created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:vulnerability created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:sast",
-            "q": "topic:sast created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:sast created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:devops-security",
-            "q": "topic:devops-security created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:devops-security created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:supply-chain-security",
-            "q": "topic:supply-chain-security created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:supply-chain-security created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:container-security",
-            "q": "topic:container-security created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:container-security created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:pentest",
-            "q": "topic:pentest created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:pentest created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:infosec",
-            "q": "topic:infosec created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:infosec created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           }
         ],
-        "candidates_seen": 0,
+        "candidates_seen": 1,
         "ok": true,
         "excluded_duplicates": [],
-        "items": [],
+        "items": [
+          {
+            "name": "nixx121/spoof-pc-script",
+            "repo_id": 1489966293,
+            "url": "https://github.com/nixx121/spoof-pc-script",
+            "description": "Spoof Pc Script hides touch sensors and switches Roblox to keyboard/mouse input",
+            "language": "HTML",
+            "stars": 109,
+            "created_at": "2026-12-09T13:55:13Z",
+            "age_days": 1.0,
+            "per_day": 109.0,
+            "topics": [
+              "caller-id",
+              "cybersecurity",
+              "device-fingerprint",
+              "disk-serial-changer",
+              "dma",
+              "hardware-information",
+              "kernel-bypass",
+              "latency-fix",
+              "mac-address-generator",
+              "memory-forensics",
+              "open-hardware",
+              "patchguard-bypass",
+              "privacy-tool",
+              "security-research",
+              "windows-security"
+            ]
+          }
+        ],
         "suspicious_in_board": 0,
         "anti_abuse": {
           "dropped_count": 0,
@@ -3844,58 +4194,58 @@
       "web": {
         "category": "web",
         "window_days": 7,
-        "since": "2026-12-01T19:09:27Z",
+        "since": "2026-12-02T21:51:15Z",
         "min_stars": 100,
         "top_n": 20,
         "queries": [
           {
             "label": "topic:frontend",
-            "q": "topic:frontend created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:frontend created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 1
           },
           {
             "label": "topic:react",
-            "q": "topic:react created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:react created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
+            "ok": true,
+            "total": 7
+          },
+          {
+            "label": "topic:vue",
+            "q": "topic:vue created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 4
           },
           {
-            "label": "topic:vue",
-            "q": "topic:vue created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
-            "ok": true,
-            "total": 0
-          },
-          {
             "label": "topic:svelte",
-            "q": "topic:svelte created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:svelte created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 0
+            "total": 4
           },
           {
             "label": "topic:css",
-            "q": "topic:css created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:css created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 1
           },
           {
             "label": "topic:nextjs",
-            "q": "topic:nextjs created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:nextjs created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 1
+            "total": 3
           },
           {
             "label": "topic:tailwind",
-            "q": "topic:tailwind created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:tailwind created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           }
         ],
-        "candidates_seen": 7,
+        "candidates_seen": 10,
         "ok": true,
         "excluded_duplicates": [
+          "Misakago/langcore-live2d-studio",
           "ethanplusai/designtaste",
-          "matheusmongarde/zapflow",
           "nazribenla/jastxmarket"
         ],
         "items": [
@@ -3905,10 +4255,10 @@
             "url": "https://github.com/mocasus/relay-hub",
             "description": "Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord",
             "language": "TypeScript",
-            "stars": 337,
+            "stars": 341,
             "created_at": "2026-12-06T13:46:05Z",
-            "age_days": 2.22,
-            "per_day": 151.5,
+            "age_days": 3.34,
+            "per_day": 102.2,
             "topics": [
               "auto-post",
               "automation",
@@ -3938,10 +4288,10 @@
             "url": "https://github.com/matheusmongarde/pulse",
             "description": "🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com corpo 3D, WhatsApp com IA, financeiro, CRM e o site d…",
             "language": "TypeScript",
-            "stars": 245,
+            "stars": 270,
             "created_at": "2026-12-05T15:33:13Z",
-            "age_days": 3.15,
-            "per_day": 77.8,
+            "age_days": 4.26,
+            "per_day": 63.3,
             "topics": [
               "agenda",
               "brasil",
@@ -3966,35 +4316,140 @@
             ]
           },
           {
-            "name": "boraiks/circuitplan.com",
-            "repo_id": 1481168471,
-            "url": "https://github.com/boraiks/circuitplan.com",
-            "description": "Snap your schematic. Build it on a breadboard, step by step.",
-            "language": "TypeScript",
-            "stars": 111,
-            "created_at": "2026-12-02T18:56:07Z",
-            "age_days": 6.01,
-            "per_day": 18.5,
+            "name": "Manevoappraise/TanStack-AI-SDK",
+            "repo_id": 1489916287,
+            "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
+            "description": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
+            "language": null,
+            "stars": 116,
+            "created_at": "2026-12-09T13:14:34Z",
+            "age_days": 1.0,
+            "per_day": 116.0,
             "topics": [
-              "arduino",
-              "breadboard",
-              "circuit",
-              "circuit-diagram",
-              "edtech",
-              "education",
-              "electrical-engineering-student",
-              "electronics",
-              "electronics-education",
-              "esp32",
-              "kicad",
-              "ltspice",
-              "pinout",
-              "raspberry-pi",
+              "ai",
+              "ai-agents",
+              "ai-sdk",
+              "anthropic",
+              "chatbot",
+              "function-calling",
+              "gemini",
+              "generative-ai",
+              "llm",
+              "multimodal",
+              "openai",
               "react",
-              "schematic",
-              "threejs",
-              "typescript"
-            ]
+              "solidjs",
+              "streaming",
+              "svelte",
+              "tanstack",
+              "tool-calling",
+              "typescript",
+              "typescript-sdk",
+              "vue"
+            ],
+            "suspicious": "new-owner"
+          },
+          {
+            "name": "MayorBurst81/TanStack-AI-Toolkit",
+            "repo_id": 1489916291,
+            "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+            "description": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+            "language": null,
+            "stars": 116,
+            "created_at": "2026-12-09T13:14:34Z",
+            "age_days": 1.0,
+            "per_day": 116.0,
+            "topics": [
+              "ai",
+              "ai-agents",
+              "ai-sdk",
+              "anthropic",
+              "chatbot",
+              "function-calling",
+              "gemini",
+              "generative-ai",
+              "llm",
+              "multimodal",
+              "openai",
+              "react",
+              "solidjs",
+              "streaming",
+              "svelte",
+              "tanstack",
+              "tool-calling",
+              "typescript",
+              "typescript-sdk",
+              "vue"
+            ],
+            "suspicious": "new-owner"
+          },
+          {
+            "name": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+            "repo_id": 1489916338,
+            "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+            "description": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+            "language": null,
+            "stars": 116,
+            "created_at": "2026-12-09T13:14:37Z",
+            "age_days": 1.0,
+            "per_day": 116.0,
+            "topics": [
+              "ai-agents",
+              "ai-sdk",
+              "angular",
+              "anthropic",
+              "artificial-intelligence",
+              "chatbot",
+              "gemini",
+              "generative-ai",
+              "generative-ui",
+              "javascript",
+              "language-model",
+              "llm",
+              "nextjs",
+              "nodejs",
+              "openai",
+              "react",
+              "svelte",
+              "typescript",
+              "vercel",
+              "vue"
+            ],
+            "suspicious": "new-owner"
+          },
+          {
+            "name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+            "repo_id": 1489916727,
+            "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+            "description": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.",
+            "language": null,
+            "stars": 116,
+            "created_at": "2026-12-09T13:14:57Z",
+            "age_days": 1.0,
+            "per_day": 116.0,
+            "topics": [
+              "ai-agents",
+              "ai-sdk",
+              "angular",
+              "anthropic",
+              "artificial-intelligence",
+              "chatbot",
+              "gemini",
+              "generative-ai",
+              "generative-ui",
+              "javascript",
+              "language-model",
+              "llm",
+              "nextjs",
+              "nodejs",
+              "openai",
+              "react",
+              "svelte",
+              "typescript",
+              "vercel",
+              "vue"
+            ],
+            "suspicious": "new-owner"
           },
           {
             "name": "shellleechsalvage/Vencord",
@@ -4004,8 +4459,8 @@
             "language": null,
             "stars": 205,
             "created_at": "2026-12-02T21:56:30Z",
-            "age_days": 5.88,
-            "per_day": 34.8,
+            "age_days": 7.0,
+            "per_day": 29.3,
             "topics": [
               "client-mod",
               "css",
@@ -4031,7 +4486,7 @@
             "suspicious": "new-owner"
           }
         ],
-        "suspicious_in_board": 1,
+        "suspicious_in_board": 5,
         "anti_abuse": {
           "dropped_count": 0,
           "by_reason": {},
@@ -4043,73 +4498,106 @@
       "infra": {
         "category": "infra",
         "window_days": 7,
-        "since": "2026-12-01T19:09:27Z",
+        "since": "2026-12-02T21:51:15Z",
         "min_stars": 100,
         "top_n": 20,
         "queries": [
           {
             "label": "topic:kubernetes",
-            "q": "topic:kubernetes created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:kubernetes created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:docker",
-            "q": "topic:docker created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:docker created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 1
+            "total": 4
           },
           {
             "label": "topic:devops",
-            "q": "topic:devops created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:devops created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:infrastructure",
-            "q": "topic:infrastructure created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:infrastructure created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:terraform",
-            "q": "topic:terraform created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:terraform created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:observability",
-            "q": "topic:observability created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:observability created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:containers",
-            "q": "topic:containers created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:containers created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:sre",
-            "q": "topic:sre created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:sre created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           }
         ],
-        "candidates_seen": 1,
+        "candidates_seen": 4,
         "ok": true,
         "excluded_duplicates": [],
         "items": [
+          {
+            "name": "Future-Proof-DS/mlops-for-data-scientists",
+            "repo_id": 1486012502,
+            "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
+            "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidentl…",
+            "language": "Python",
+            "stars": 106,
+            "created_at": "2026-12-06T17:03:52Z",
+            "age_days": 3.2,
+            "per_day": 33.1,
+            "topics": [
+              "ci-cd",
+              "data-drift",
+              "data-science",
+              "docker",
+              "evidently",
+              "experiment-tracking",
+              "fastapi",
+              "github-actions",
+              "machine-learning",
+              "machine-learning-engineering",
+              "mlflow",
+              "mlops",
+              "mlops-course",
+              "mlops-project",
+              "model-deployment",
+              "model-monitoring",
+              "model-registry",
+              "python",
+              "tutorial",
+              "uv"
+            ]
+          },
           {
             "name": "sarvarbekabdupattoyev/dictator-win",
             "repo_id": 1482049523,
             "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
             "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an int…",
             "language": "Python",
-            "stars": 818,
+            "stars": 821,
             "created_at": "2026-12-03T11:33:09Z",
-            "age_days": 5.32,
-            "per_day": 153.8,
+            "age_days": 6.43,
+            "per_day": 127.7,
             "topics": [
               "agent-memory",
               "ai-agent",
@@ -4125,10 +4613,78 @@
               "windows",
               "windows-automation"
             ],
-            "suspicious": "low-fork:818 stars/5 forks"
+            "suspicious": "low-fork:821 stars/7 forks"
+          },
+          {
+            "name": "PentagonHunterSpike/GPT-Crawler-Knowledge",
+            "repo_id": 1489916786,
+            "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
+            "description": "GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.",
+            "language": null,
+            "stars": 116,
+            "created_at": "2026-12-09T13:15:00Z",
+            "age_days": 1.0,
+            "per_day": 116.0,
+            "topics": [
+              "ai",
+              "chatgpt",
+              "custom-gpt",
+              "data-extraction",
+              "docker",
+              "documentation",
+              "express",
+              "generative-ai",
+              "gpt-crawler",
+              "json",
+              "knowledge-base",
+              "large-language-models",
+              "llm",
+              "nodejs",
+              "openai",
+              "swagger",
+              "typescript",
+              "web-crawler",
+              "web-scraping",
+              "website-crawling"
+            ],
+            "suspicious": "new-owner"
+          },
+          {
+            "name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+            "repo_id": 1489917005,
+            "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+            "description": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
+            "language": null,
+            "stars": 116,
+            "created_at": "2026-12-09T13:15:11Z",
+            "age_days": 1.0,
+            "per_day": 116.0,
+            "topics": [
+              "ai",
+              "chatgpt",
+              "custom-gpt",
+              "data-extraction",
+              "docker",
+              "documentation",
+              "express",
+              "generative-ai",
+              "gpt-crawler",
+              "json",
+              "knowledge-base",
+              "large-language-models",
+              "llm",
+              "nodejs",
+              "openai",
+              "swagger",
+              "typescript",
+              "web-crawler",
+              "web-scraping",
+              "website-crawling"
+            ],
+            "suspicious": "new-owner"
           }
         ],
-        "suspicious_in_board": 1,
+        "suspicious_in_board": 3,
         "anti_abuse": {
           "dropped_count": 0,
           "by_reason": {},
@@ -4140,57 +4696,112 @@
       "design": {
         "category": "design",
         "window_days": 7,
-        "since": "2026-12-01T19:09:27Z",
+        "since": "2026-12-02T21:51:15Z",
         "min_stars": 100,
         "top_n": 20,
         "queries": [
           {
             "label": "topic:design-system",
-            "q": "topic:design-system created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:design-system created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:figma",
-            "q": "topic:figma created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:figma created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:animation",
-            "q": "topic:animation created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:animation created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 2
+            "total": 6
           },
           {
             "label": "topic:svg",
-            "q": "topic:svg created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:svg created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
-            "total": 0
+            "total": 1
           },
           {
             "label": "topic:ui-design",
-            "q": "topic:ui-design created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:ui-design created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 1
           }
         ],
-        "candidates_seen": 3,
+        "candidates_seen": 8,
         "ok": true,
         "excluded_duplicates": [
           "ethanplusai/designtaste"
         ],
         "items": [
           {
+            "name": "jreyes08682-code/krita-noleven-art-studio",
+            "repo_id": 1489974886,
+            "url": "https://github.com/jreyes08682-code/krita-noleven-art-studio",
+            "description": "Paint pressure-sensitive strokes and animate frame-by-frame in Krita Noleven Art Studio.",
+            "language": "HTML",
+            "stars": 107,
+            "created_at": "2026-12-09T14:01:59Z",
+            "age_days": 1.0,
+            "per_day": 107.0,
+            "topics": [
+              "animation",
+              "color-grading",
+              "digital-art",
+              "drawing",
+              "graphic-design",
+              "illustration",
+              "image-analysis",
+              "image-conversion",
+              "image-editing",
+              "image-editor",
+              "image-manipulation",
+              "image-processing",
+              "photo",
+              "photo-editing",
+              "photo-editor",
+              "photo-management",
+              "photography",
+              "photoshop",
+              "psd",
+              "raw"
+            ]
+          },
+          {
+            "name": "lurkar/just-add-z",
+            "repo_id": 1486674021,
+            "url": "https://github.com/lurkar/just-add-z",
+            "description": "A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready exports. No Blender needed.",
+            "language": "JavaScript",
+            "stars": 152,
+            "created_at": "2026-12-07T07:06:32Z",
+            "age_days": 2.61,
+            "per_day": 58.1,
+            "topics": [
+              "3d",
+              "animation",
+              "claude-code",
+              "claude-code-plugin",
+              "gamedev",
+              "image-to-3d",
+              "mixamo",
+              "rigging",
+              "vfx"
+            ]
+          },
+          {
             "name": "Garume/MeatMotion",
             "repo_id": 1484532717,
             "url": "https://github.com/Garume/MeatMotion",
             "description": "Fast, seekable tweens and sequences for Unity 6.3+, with a LitMotion-compatible API. Open source, MIT.",
             "language": "C#",
-            "stars": 160,
+            "stars": 163,
             "created_at": "2026-12-05T09:57:12Z",
-            "age_days": 3.38,
-            "per_day": 47.3,
+            "age_days": 4.5,
+            "per_day": 36.3,
             "topics": [
               "animation",
               "burst",
@@ -4215,15 +4826,83 @@
             ]
           },
           {
+            "name": "Lewis-brc/illustrator-rakalor-vector-design",
+            "repo_id": 1489975856,
+            "url": "https://github.com/Lewis-brc/illustrator-rakalor-vector-design",
+            "description": "Illustrator Rakalor Vector Design draws clean silhouettes and reshapes editable paths.",
+            "language": "HTML",
+            "stars": 108,
+            "created_at": "2026-12-09T14:02:48Z",
+            "age_days": 1.0,
+            "per_day": 108.0,
+            "topics": [
+              "bezier-curves",
+              "curves",
+              "digital-art",
+              "drawing",
+              "fonts",
+              "graphic-design",
+              "icons",
+              "illustration",
+              "illustrator",
+              "logo",
+              "logo-design",
+              "shapes",
+              "svg",
+              "svg-editor",
+              "typography",
+              "vector",
+              "vector-art",
+              "vector-editor",
+              "vector-graphics",
+              "visual-design"
+            ],
+            "suspicious": "commercial-software name:illustrator"
+          },
+          {
+            "name": "tupanaelpepe60-png/after-effects-bebamar-motion-design",
+            "repo_id": 1489981626,
+            "url": "https://github.com/tupanaelpepe60-png/after-effects-bebamar-motion-design",
+            "description": "Animate titles and track footage with After Effects Bebamar Motion Design",
+            "language": "HTML",
+            "stars": 106,
+            "created_at": "2026-12-09T14:07:20Z",
+            "age_days": 1.0,
+            "per_day": 106.0,
+            "topics": [
+              "3d",
+              "3d-animation",
+              "3d-rendering",
+              "after-effects",
+              "animation",
+              "compositing",
+              "computer-graphics",
+              "digital-art",
+              "expressions",
+              "keyframe-animation",
+              "motion",
+              "motion-design",
+              "motion-graphics",
+              "rendering",
+              "rotoscoping",
+              "typography",
+              "vfx",
+              "video-editing",
+              "video-production",
+              "visualization"
+            ],
+            "suspicious": "commercial-software name:after-effects"
+          },
+          {
             "name": "remi-kailli/blender-procedural-animation-skill",
             "repo_id": 1481902280,
             "url": "https://github.com/remi-kailli/blender-procedural-animation-skill",
             "description": "Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles,…",
             "language": "Python",
-            "stars": 117,
+            "stars": 139,
             "created_at": "2026-12-03T09:14:09Z",
-            "age_days": 5.41,
-            "per_day": 21.6,
+            "age_days": 6.53,
+            "per_day": 21.3,
             "topics": [
               "3d",
               "agent-skills",
@@ -4235,61 +4914,68 @@
             "suspicious": "new-owner"
           }
         ],
-        "suspicious_in_board": 1,
+        "suspicious_in_board": 3,
         "anti_abuse": {
-          "dropped_count": 0,
-          "by_reason": {},
+          "dropped_count": 1,
+          "by_reason": {
+            "watch-farm": 1
+          },
           "clusters": [],
           "bulk_sample": [],
-          "dropped": []
+          "dropped": [
+            {
+              "name": "veymasriahrad1987/tweenery-anim",
+              "reason": "watch-farm:68 watchers/102 stars"
+            }
+          ]
         }
       },
       "data": {
         "category": "data",
         "window_days": 7,
-        "since": "2026-12-01T19:09:27Z",
+        "since": "2026-12-02T21:51:15Z",
         "min_stars": 100,
         "top_n": 20,
         "queries": [
           {
             "label": "topic:database",
-            "q": "topic:database created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:database created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 1
           },
           {
             "label": "topic:etl",
-            "q": "topic:etl created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:etl created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:data-engineering",
-            "q": "topic:data-engineering created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:data-engineering created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:sql",
-            "q": "topic:sql created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:sql created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 1
           },
           {
             "label": "topic:olap",
-            "q": "topic:olap created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:olap created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 1
           },
           {
             "label": "topic:dataframe",
-            "q": "topic:dataframe created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:dataframe created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           },
           {
             "label": "topic:big-data",
-            "q": "topic:big-data created:>=2026-12-01T19:09:27Z stars:>=100 fork:false archived:false",
+            "q": "topic:big-data created:>=2026-12-02T21:51:15Z stars:>=100 fork:false archived:false",
             "ok": true,
             "total": 0
           }
@@ -4304,10 +4990,10 @@
             "url": "https://github.com/contrastdata/lakeserve",
             "description": "Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse, DuckDB and Snowflake. Spark Connect compatible, written in Rust.",
             "language": "Rust",
-            "stars": 132,
+            "stars": 147,
             "created_at": "2026-12-03T06:19:36Z",
-            "age_days": 5.53,
-            "per_day": 23.8,
+            "age_days": 6.65,
+            "per_day": 22.1,
             "topics": [
               "analytics",
               "apache-arrow",
@@ -4341,8 +5027,8 @@
       }
     },
     "anti_abuse": {
-      "owner_lookups": 40,
-      "dropped_total": 2
+      "owner_lookups": 56,
+      "dropped_total": 5
     },
     "error": null
   },

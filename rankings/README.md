@@ -6,6 +6,7 @@ Latest: [`latest/rankings.md`](../latest/rankings.md) · [`latest/stats.json`](.
 
 | Date | Slot | Fetched (UTC) | #1 new (7 days) | #1 this week | #1 this month | #1 this year | Snapshot |
 |---|---|---|---|---|---|---|---|
+| 2026-12-09 | Los Angeles 00:00 (`pt-0000`) | 2026-12-09T21:51:15Z | HKUDS/Game-Anything (1,242/day) | stablyai/orca (2,532/day) | morluto/rea (1,709/day) | deepseek-ai/deepseek-harness (2,479/day) | [2026-12-09/pt-0000](2026-12-09/pt-0000/rankings.md) · [json](2026-12-09/pt-0000/stats.json) |
 | 2026-12-08 | Los Angeles 00:00 (`pt-0000`) | 2026-12-08T19:09:27Z | wrong-nebula/sculta (2,274/day) | stablyai/orca (2,404/day) | morluto/rea (1,773/day) | deepseek-ai/deepseek-harness (2,497/day) | [2026-12-08/pt-0000](2026-12-08/pt-0000/rankings.md) · [json](2026-12-08/pt-0000/stats.json) |
 | 2026-12-07 | Los Angeles 00:00 (`pt-0000`) | 2026-12-07T20:18:14Z | wrong-nebula/sculta (2,465/day) | stablyai/orca (2,251/day) | morluto/rea (1,833/day) | deepseek-ai/deepseek-harness (2,515/day) | [2026-12-07/pt-0000](2026-12-07/pt-0000/rankings.md) · [json](2026-12-07/pt-0000/stats.json) |
 | 2026-12-06 | Los Angeles 00:00 (`pt-0000`) | 2026-12-06T15:59:38Z | wrong-nebula/forma (2,778/day) | stablyai/orca (2,147/day) | morluto/rea (1,910/day) | deepseek-ai/deepseek-harness (2,534/day) | [2026-12-06/pt-0000](2026-12-06/pt-0000/rankings.md) · [json](2026-12-06/pt-0000/stats.json) |
