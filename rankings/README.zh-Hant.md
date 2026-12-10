@@ -6,6 +6,7 @@
 
 | 日期 | 時段 | 取得時間（UTC） | 新儲存庫第 1 名（7 天） | 本週第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-10 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-10T23:37:41Z | HKUDS/Game-Anything (1,210/天) | stablyai/orca (2,619/天) | stablyai/orca (1,695/天) | deepseek-ai/deepseek-harness (2,461/天) | [2026-12-10/pt-0000](2026-12-10/pt-0000/rankings.zh-Hant.md) · [json](2026-12-10/pt-0000/stats.json) |
 | 2026-12-09 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-09T21:51:15Z | HKUDS/Game-Anything (1,242/天) | stablyai/orca (2,532/天) | morluto/rea (1,709/天) | deepseek-ai/deepseek-harness (2,479/天) | [2026-12-09/pt-0000](2026-12-09/pt-0000/rankings.zh-Hant.md) · [json](2026-12-09/pt-0000/stats.json) |
 | 2026-12-08 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-08T19:09:27Z | wrong-nebula/sculta (2,274/天) | stablyai/orca (2,404/天) | morluto/rea (1,773/天) | deepseek-ai/deepseek-harness (2,497/天) | [2026-12-08/pt-0000](2026-12-08/pt-0000/rankings.zh-Hant.md) · [json](2026-12-08/pt-0000/stats.json) |
 | 2026-12-07 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-07T20:18:14Z | wrong-nebula/sculta (2,465/天) | stablyai/orca (2,251/天) | morluto/rea (1,833/天) | deepseek-ai/deepseek-harness (2,515/天) | [2026-12-07/pt-0000](2026-12-07/pt-0000/rankings.zh-Hant.md) · [json](2026-12-07/pt-0000/stats.json) |

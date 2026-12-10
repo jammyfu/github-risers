@@ -6,6 +6,7 @@
 
 | 날짜 | 슬롯 | 가져온 시각(UTC) | 신규 1위(7일) | 이번 주 1위 | 이번 달 1위 | 올해 1위 | 스냅샷 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-10 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-10T23:37:41Z | HKUDS/Game-Anything (1,210/일) | stablyai/orca (2,619/일) | stablyai/orca (1,695/일) | deepseek-ai/deepseek-harness (2,461/일) | [2026-12-10/pt-0000](2026-12-10/pt-0000/rankings.ko.md) · [json](2026-12-10/pt-0000/stats.json) |
 | 2026-12-09 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-09T21:51:15Z | HKUDS/Game-Anything (1,242/일) | stablyai/orca (2,532/일) | morluto/rea (1,709/일) | deepseek-ai/deepseek-harness (2,479/일) | [2026-12-09/pt-0000](2026-12-09/pt-0000/rankings.ko.md) · [json](2026-12-09/pt-0000/stats.json) |
 | 2026-12-08 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-08T19:09:27Z | wrong-nebula/sculta (2,274/일) | stablyai/orca (2,404/일) | morluto/rea (1,773/일) | deepseek-ai/deepseek-harness (2,497/일) | [2026-12-08/pt-0000](2026-12-08/pt-0000/rankings.ko.md) · [json](2026-12-08/pt-0000/stats.json) |
 | 2026-12-07 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-07T20:18:14Z | wrong-nebula/sculta (2,465/일) | stablyai/orca (2,251/일) | morluto/rea (1,833/일) | deepseek-ai/deepseek-harness (2,515/일) | [2026-12-07/pt-0000](2026-12-07/pt-0000/rankings.ko.md) · [json](2026-12-07/pt-0000/stats.json) |
