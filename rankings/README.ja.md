@@ -6,6 +6,7 @@
 
 | 日付 | スロット | 取得日時（UTC） | 新着 1 位（7 日） | 今週 1 位 | 今月 1 位 | 今年 1 位 | スナップショット |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-11T23:58:31Z | 51bodila/all-uncensored-ai (3,758/日) | stablyai/orca (2,751/日) | stablyai/orca (1,773/日) | deepseek-ai/deepseek-harness (2,444/日) | [2026-12-11/pt-0000](2026-12-11/pt-0000/rankings.ja.md) · [json](2026-12-11/pt-0000/stats.json) |
 | 2026-12-10 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-10T23:37:41Z | HKUDS/Game-Anything (1,210/日) | stablyai/orca (2,619/日) | stablyai/orca (1,695/日) | deepseek-ai/deepseek-harness (2,461/日) | [2026-12-10/pt-0000](2026-12-10/pt-0000/rankings.ja.md) · [json](2026-12-10/pt-0000/stats.json) |
 | 2026-12-09 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-09T21:51:15Z | HKUDS/Game-Anything (1,242/日) | stablyai/orca (2,532/日) | morluto/rea (1,709/日) | deepseek-ai/deepseek-harness (2,479/日) | [2026-12-09/pt-0000](2026-12-09/pt-0000/rankings.ja.md) · [json](2026-12-09/pt-0000/stats.json) |
 | 2026-12-08 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-08T19:09:27Z | wrong-nebula/sculta (2,274/日) | stablyai/orca (2,404/日) | morluto/rea (1,773/日) | deepseek-ai/deepseek-harness (2,497/日) | [2026-12-08/pt-0000](2026-12-08/pt-0000/rankings.ja.md) · [json](2026-12-08/pt-0000/stats.json) |

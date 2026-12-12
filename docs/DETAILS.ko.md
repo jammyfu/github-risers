@@ -117,37 +117,36 @@
 
 | 프로젝트 | 표의 한 줄 | 전체 설명 |
 |---|---|---|
+| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |  | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline,… |
 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) |  | Game-Anything: Play Games. Learn Anything |
 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) |  | Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Age… |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |  | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline,… |
+| [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) |  | Open Factory Spec is an open, declarative specification for building software factories. |
 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) |  | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. |
 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) |  | The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-lic… |
-| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) |  | Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD |
-| [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) |  | Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese V… |
+| [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) |  | Free, login-free X toolkit for AI agents: read posts &amp; comments, search X in 5 languages, track trends &amp; hot lists. No API key, no cookies — Python std… |
+| [papapitufo/atlas](https://github.com/papapitufo/atlas) |  | Claude Code plugin: see a codebase as nested boxes, and what changed |
+| [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) |  | TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. |
 | [sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) |  | 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0 |
 | [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) |  | AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. |
+| [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) |  | Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and aut… |
 | [d3xvn/pawn](https://github.com/d3xvn/pawn) |  | A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark |
 | [chengqing198-lang/paper-ai-detector](https://github.com/chengqing198-lang/paper-ai-detector) |  | HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese &amp; bilingual scientific AI-risk detector, paragraph-adaptive… |
-| [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) |  | Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and aut… |
 | [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) |  | Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage) |
-| [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) |  | TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. |
 | [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) |  | Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies… |
-| [Justin-sky/experience-engine-skill](https://github.com/Justin-sky/experience-engine-skill) |  | The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex,… |
+| [EH-bitcoin/true-story-video](https://github.com/EH-bitcoin/true-story-video) |  | An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer. |
 | [lurkar/just-add-z](https://github.com/lurkar/just-add-z) |  | A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready exports. No Blender needed. |
 | [kaomei/explainer-video](https://github.com/kaomei/explainer-video) |  | Turn one prompt into 1080p 3D launch videos &amp; faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code,… |
-| [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) |  | Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last… |
-| [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) |  | JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com / Trading Portal: https://www.jastxmarket.com/ /Bo… |
-| [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) |  | Open Factory Spec is an open, declarative specification for building software factories. |
+| [AFangTeam/TriBody-Agents](https://github.com/AFangTeam/TriBody-Agents) |  | 免系统权限的三体多 Agent 协同网页监工台（PWA）与 3D 星盘视觉系统。Zero-permission three-body multi-agent cockpit &amp; 3D orbital HUD. |
+| [anshpay/simbox](https://github.com/anshpay/simbox) |  | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS… |
 | [shegongkuAPI/sgk-api-docs](https://github.com/shegongkuAPI/sgk-api-docs) |  | 聚合了百亿级真实泄露数据的查询API |
 | [kaigames331-ship-it/fiddler-everywhere-desamir](https://github.com/kaigames331-ship-it/fiddler-everywhere-desamir) |  | Capture and inspect HTTP, HTTPS, WebSocket and gRPC traffic — edit requests with breakpoints. |
 | [sustawsenttechnologies/.code](https://github.com/sustawsenttechnologies/.code) |  | .code 18 (2018) is a complete development environment for Windows. Write, build, run and package applications in 16 languages from one IDE, with native compile… |
-| [yzshy857-cmd/sonyvegas](https://github.com/yzshy857-cmd/sonyvegas) |  | Trim timeline clips, ripple adjacent events, and preview stacked effects in Sonyvegas. |
-| [veristack-ai/.github](https://github.com/veristack-ai/.github) |  | Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack. |
-| [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) |  | Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build. |
 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |  | NemesIIS-CVE-2026-142748-Exploit |
+| [matheusmongarde/rito](https://github.com/matheusmongarde/rito) |  | Sistema aberto para escritórios de advocacia: prazos, processos (DataJud/DJEN), clientes, WhatsApp, agenda, financeiro e site do escritório. Grátis, MIT. |
 | [mocasus/relay-hub](https://github.com/mocasus/relay-hub) |  | Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord |
-| [matheusmongarde/pulse](https://github.com/matheusmongarde/pulse) |  | 🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com corpo 3D, WhatsApp com IA, financeiro, CRM e o site d… |
 | [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) |  | Winkfold avatar studio and SVG avatar library |
+| [matheusmongarde/pulse](https://github.com/matheusmongarde/pulse) |  | 🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com corpo 3D, WhatsApp com IA, financeiro, CRM e o site d… |
+| [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) |  | JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com / Trading Portal: https://www.jastxmarket.com/ /Bo… |
 | [Manevoappraise/TanStack-AI-SDK](https://github.com/Manevoappraise/TanStack-AI-SDK) |  | TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications. |
 | [MayorBurst81/TanStack-AI-Toolkit](https://github.com/MayorBurst81/TanStack-AI-Toolkit) |  | TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers. |
 | [NavyAccountant/AI-SDK-TypeScript-Toolkit](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit) |  | AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. |
@@ -156,8 +155,8 @@
 | [PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) |  | GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant. |
 | [PentagonHunterSpike/GPT-Crawler-Knowledge](https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge) |  | GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants. |
 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) |  | One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch. |
-| [jreyes08682-code/krita-noleven-art-studio](https://github.com/jreyes08682-code/krita-noleven-art-studio) |  | Paint pressure-sensitive strokes and animate frame-by-frame in Krita Noleven Art Studio. |
 | [antfu/sketch-svg-match](https://github.com/antfu/sketch-svg-match) |  | Freehand sketch and visual similarity matching engine for SVG icons |
+| [jreyes08682-code/krita-noleven-art-studio](https://github.com/jreyes08682-code/krita-noleven-art-studio) |  | Paint pressure-sensitive strokes and animate frame-by-frame in Krita Noleven Art Studio. |
 | [Garume/MeatMotion](https://github.com/Garume/MeatMotion) |  | Fast, seekable tweens and sequences for Unity 6.3+, with a LitMotion-compatible API. Open source, MIT. |
 | [Lewis-brc/illustrator-rakalor-vector-design](https://github.com/Lewis-brc/illustrator-rakalor-vector-design) |  | Illustrator Rakalor Vector Design draws clean silhouettes and reshapes editable paths. |
 | [tupanaelpepe60-png/after-effects-bebamar-motion-design](https://github.com/tupanaelpepe60-png/after-effects-bebamar-motion-design) |  | Animate titles and track footage with After Effects Bebamar Motion Design |
