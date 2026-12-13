@@ -6,6 +6,7 @@
 
 | 日期 | 时段 | 获取时间（UTC） | 新仓库第 1 名（7 天） | 本周第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-13 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-13T22:22:54Z | 51bodila/all-uncensored-ai (1,903/天) | stablyai/orca (2,827/天) | stablyai/orca (1,845/天) | deepseek-ai/deepseek-harness (2,411/天) | [2026-12-13/pt-0000](2026-12-13/pt-0000/rankings.zh-Hans.md) · [json](2026-12-13/pt-0000/stats.json) |
 | 2026-12-12 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-12T22:47:54Z | 51bodila/all-uncensored-ai (2,539/天) | stablyai/orca (2,812/天) | stablyai/orca (1,818/天) | deepseek-ai/deepseek-harness (2,427/天) | [2026-12-12/pt-0000](2026-12-12/pt-0000/rankings.zh-Hans.md) · [json](2026-12-12/pt-0000/stats.json) |
 | 2026-12-11 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-11T23:58:31Z | 51bodila/all-uncensored-ai (3,758/天) | stablyai/orca (2,751/天) | stablyai/orca (1,773/天) | deepseek-ai/deepseek-harness (2,444/天) | [2026-12-11/pt-0000](2026-12-11/pt-0000/rankings.zh-Hans.md) · [json](2026-12-11/pt-0000/stats.json) |
 | 2026-12-10 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-10T23:37:41Z | HKUDS/Game-Anything (1,210/天) | stablyai/orca (2,619/天) | stablyai/orca (1,695/天) | deepseek-ai/deepseek-harness (2,461/天) | [2026-12-10/pt-0000](2026-12-10/pt-0000/rankings.zh-Hans.md) · [json](2026-12-10/pt-0000/stats.json) |

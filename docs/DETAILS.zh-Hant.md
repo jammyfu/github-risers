@@ -118,41 +118,38 @@
 | 專案 | 表裡的一句話 | 完整介紹 |
 |---|---|---|
 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |  | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline,… |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) |  | Game-Anything: Play Games. Learn Anything |
 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) |  | Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Age… |
 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) |  | Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.… |
 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) |  | GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 / Turn macOS Gemini.app into a zero-popup back… |
 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) |  | Open Factory Spec is an open, declarative specification for building software factories. |
 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) |  | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. |
+| [xsser/agx](https://github.com/xsser/agx) |  | 2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Ter… |
 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) |  | The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-lic… |
 | [papapitufo/atlas](https://github.com/papapitufo/atlas) |  | Claude Code plugin: see a codebase as nested boxes, and what changed |
 | [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) |  | Free, login-free X toolkit for AI agents: read posts &amp; comments, search X in 5 languages, track trends &amp; hot lists. No API key, no cookies — Python std… |
 | [51bodila/jailbreak-ai](https://github.com/51bodila/jailbreak-ai) |  | Remove refusals, AI slop, or sycophancy from Claude &amp; GPT &amp; Gemini (currently working, but please read README) + any open weight model in one command &… |
 | [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) |  | TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. |
-| [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) |  | Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and aut… |
-| [d3xvn/pawn](https://github.com/d3xvn/pawn) |  | A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark |
-| [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) |  | Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP &amp; gRPC en… |
+| [priyankavergadia/fde-cookbook](https://github.com/priyankavergadia/fde-cookbook) |  | How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won'… |
+| [Generated-Computers/GCPU](https://github.com/Generated-Computers/GCPU) |  | The operating system for AI agents, running entirely inside the GPU. |
 | [chengqing198-lang/paper-ai-detector](https://github.com/chengqing198-lang/paper-ai-detector) |  | HoloCadence-1D · Paper AI Detector (v2.2.0): Offline CPU content-lexicon-blind English, Chinese &amp; bilingual scientific AI-risk detector, paragraph-adaptive… |
-| [kaomei/explainer-video](https://github.com/kaomei/explainer-video) |  | Turn one prompt into 1080p 3D launch videos &amp; faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code,… |
-| [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) |  | Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage) |
 | [AFangTeam/TriBody-Agents](https://github.com/AFangTeam/TriBody-Agents) |  | Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。 |
+| [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) |  | Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage) |
+| [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) |  | Standalone Android Remote MCP server with embedded Tailscale Funnel, OAuth 2.0, Accessibility tree, and Notification RemoteInput |
 | [lurkar/just-add-z](https://github.com/lurkar/just-add-z) |  | A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready exports. No Blender needed. |
+| [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit) |  | WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control. |
 | [anomalyco/blood](https://github.com/anomalyco/blood) |  | A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. |
 | [anshpay/simbox](https://github.com/anshpay/simbox) |  | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS… |
-| [xsser/agx](https://github.com/xsser/agx) |  | 2x your Antigravity &amp; Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK &amp; Ter… |
+| [Carm1ne6/jailbreak-every-ai](https://github.com/Carm1ne6/jailbreak-every-ai) |  | One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for by… |
 | [shegongkuAPI/sgk-api-docs](https://github.com/shegongkuAPI/sgk-api-docs) |  | 聚合了百亿级真实泄露数据的查询API |
 | [kaigames331-ship-it/fiddler-everywhere-desamir](https://github.com/kaigames331-ship-it/fiddler-everywhere-desamir) |  | Capture and inspect HTTP, HTTPS, WebSocket and gRPC traffic — edit requests with breakpoints. |
-| [sustawsenttechnologies/.code](https://github.com/sustawsenttechnologies/.code) |  | .code 18 (2018) is a complete development environment for Windows. Write, build, run and package applications in 16 languages from one IDE, with native compile… |
+| [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) |  | Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning… |
 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |  | NemesIIS-CVE-2026-142748-Exploit |
-| [mocasus/relay-hub](https://github.com/mocasus/relay-hub) |  | Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord |
-| [matheusmongarde/rito](https://github.com/matheusmongarde/rito) |  | Sistema aberto para escritórios de advocacia: prazos, processos (DataJud/DJEN), clientes, WhatsApp, agenda, financeiro e site do escritório. Grátis, MIT. |
-| [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) |  | Winkfold avatar studio and SVG avatar library |
 | [Falknat/VoxAuth](https://github.com/Falknat/VoxAuth) |  | Confirm logins and actions on your site from your phone — with one swipe. |
+| [matheusmongarde/rito](https://github.com/matheusmongarde/rito) |  | Sistema aberto para escritórios de advocacia: prazos, processos (DataJud/DJEN), clientes, WhatsApp, agenda, financeiro e site do escritório. Grátis, MIT. |
 | [Manevoappraise/TanStack-AI-SDK](https://github.com/Manevoappraise/TanStack-AI-SDK) |  | TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications. |
 | [MayorBurst81/TanStack-AI-Toolkit](https://github.com/MayorBurst81/TanStack-AI-Toolkit) |  | TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers. |
 | [NavyAccountant/AI-SDK-TypeScript-Toolkit](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit) |  | AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. |
 | [PatrolNinjaVelocity/AI-SDK-App-Toolkit](https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit) |  | AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents. |
-| [Future-Proof-DS/mlops-for-data-scientists](https://github.com/Future-Proof-DS/mlops-for-data-scientists) |  | Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidentl… |
 | [PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) |  | GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant. |
 | [PentagonHunterSpike/GPT-Crawler-Knowledge](https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge) |  | GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants. |
 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) |  | One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch. |
