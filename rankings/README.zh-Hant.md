@@ -6,6 +6,7 @@
 
 | 日期 | 時段 | 取得時間（UTC） | 新儲存庫第 1 名（7 天） | 本週第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-14 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-15T02:55:10Z | 51bodila/all-uncensored-ai (1,506/天) | stablyai/orca (2,716/天) | stablyai/orca (1,965/天) | deepseek-ai/deepseek-harness (2,380/天) | [2026-12-14/pt-0000](2026-12-14/pt-0000/rankings.zh-Hant.md) · [json](2026-12-14/pt-0000/stats.json) |
 | 2026-12-13 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-13T22:22:54Z | 51bodila/all-uncensored-ai (1,903/天) | stablyai/orca (2,827/天) | stablyai/orca (1,845/天) | deepseek-ai/deepseek-harness (2,411/天) | [2026-12-13/pt-0000](2026-12-13/pt-0000/rankings.zh-Hant.md) · [json](2026-12-13/pt-0000/stats.json) |
 | 2026-12-12 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-12T22:47:54Z | 51bodila/all-uncensored-ai (2,539/天) | stablyai/orca (2,812/天) | stablyai/orca (1,818/天) | deepseek-ai/deepseek-harness (2,427/天) | [2026-12-12/pt-0000](2026-12-12/pt-0000/rankings.zh-Hant.md) · [json](2026-12-12/pt-0000/stats.json) |
 | 2026-12-11 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-11T23:58:31Z | 51bodila/all-uncensored-ai (3,758/天) | stablyai/orca (2,751/天) | stablyai/orca (1,773/天) | deepseek-ai/deepseek-harness (2,444/天) | [2026-12-11/pt-0000](2026-12-11/pt-0000/rankings.zh-Hant.md) · [json](2026-12-11/pt-0000/stats.json) |

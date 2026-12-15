@@ -6,6 +6,7 @@
 
 | 日付 | スロット | 取得日時（UTC） | 新着 1 位（7 日） | 今週 1 位 | 今月 1 位 | 今年 1 位 | スナップショット |
 |---|---|---|---|---|---|---|---|
+| 2026-12-14 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-15T02:55:10Z | 51bodila/all-uncensored-ai (1,506/日) | stablyai/orca (2,716/日) | stablyai/orca (1,965/日) | deepseek-ai/deepseek-harness (2,380/日) | [2026-12-14/pt-0000](2026-12-14/pt-0000/rankings.ja.md) · [json](2026-12-14/pt-0000/stats.json) |
 | 2026-12-13 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-13T22:22:54Z | 51bodila/all-uncensored-ai (1,903/日) | stablyai/orca (2,827/日) | stablyai/orca (1,845/日) | deepseek-ai/deepseek-harness (2,411/日) | [2026-12-13/pt-0000](2026-12-13/pt-0000/rankings.ja.md) · [json](2026-12-13/pt-0000/stats.json) |
 | 2026-12-12 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-12T22:47:54Z | 51bodila/all-uncensored-ai (2,539/日) | stablyai/orca (2,812/日) | stablyai/orca (1,818/日) | deepseek-ai/deepseek-harness (2,427/日) | [2026-12-12/pt-0000](2026-12-12/pt-0000/rankings.ja.md) · [json](2026-12-12/pt-0000/stats.json) |
 | 2026-12-11 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-11T23:58:31Z | 51bodila/all-uncensored-ai (3,758/日) | stablyai/orca (2,751/日) | stablyai/orca (1,773/日) | deepseek-ai/deepseek-harness (2,444/日) | [2026-12-11/pt-0000](2026-12-11/pt-0000/rankings.ja.md) · [json](2026-12-11/pt-0000/stats.json) |
