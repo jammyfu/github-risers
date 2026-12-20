@@ -6,6 +6,7 @@
 
 | 日期 | 時段 | 取得時間（UTC） | 新儲存庫第 1 名（7 天） | 本週第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-20 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-20T12:55:54Z | walidboulanouar/freefall (6,348/天) | stablyai/orca (2,775/天) | stablyai/orca (2,269/天) | deepseek-ai/deepseek-harness (2,308/天) | [2026-12-20/pt-0000](2026-12-20/pt-0000/rankings.zh-Hant.md) · [json](2026-12-20/pt-0000/stats.json) |
 | 2026-12-19 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-19T12:50:37Z | walidboulanouar/freefall (7,145/天) | stablyai/orca (2,724/天) | stablyai/orca (2,230/天) | deepseek-ai/deepseek-harness (2,323/天) | [2026-12-19/pt-0000](2026-12-19/pt-0000/rankings.zh-Hant.md) · [json](2026-12-19/pt-0000/stats.json) |
 | 2026-12-18 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-18T13:28:30Z | walidboulanouar/freefall (8,081/天) | stablyai/orca (2,755/天) | stablyai/orca (2,191/天) | deepseek-ai/deepseek-harness (2,338/天) | [2026-12-18/pt-0000](2026-12-18/pt-0000/rankings.zh-Hant.md) · [json](2026-12-18/pt-0000/stats.json) |
 | 2026-12-17 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-17T13:51:48Z | walidboulanouar/freefall (9,111/天) | stablyai/orca (2,816/天) | stablyai/orca (2,131/天) | deepseek-ai/deepseek-harness (2,352/天) | [2026-12-17/pt-0000](2026-12-17/pt-0000/rankings.zh-Hant.md) · [json](2026-12-17/pt-0000/stats.json) |
