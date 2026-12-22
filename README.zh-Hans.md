@@ -8,7 +8,7 @@
 
 按每天新增星标（而不是总星标）给 GitHub 仓库排名：AI 在前，其后是开发者工具、安全、Web / 前端、基础设施、设计 / 创意和数据；每天更新。
 
-数据取自 2026-12-21 16:22（UTC）。每天更新。
+数据取自 2026-12-22 14:40（UTC）。每天更新。
 
 **在线榜单：** [网站](https://jammyfu.github.io/github-risers/) · [最新快照](latest/rankings.zh-Hans.md)
 
@@ -24,13 +24,13 @@
 
 | 分类 | 新仓库第 1 名（7 天） | 本周第 1 名 | 本月第 1 名 | 今年第 1 名 | 总星标第 1 名 |
 |---|---|---|---|---|---|
-| **[人工智能](#人工智能)** ★ 主榜 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)<br>5,690/天 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,805/天 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,331/天 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>2,293/天 | [morluto/rea](https://github.com/morluto/rea)<br>506,493 ★ |
-| **[开发者工具](#开发者工具)** | [qybaihe/skyphone](https://github.com/qybaihe/skyphone)<br>275/天 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>89.7/天 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>73.0/天 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.7/天 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>97,515 ★ |
-| **[安全](#安全)** | 无 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>154/天 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>57.7/天 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>31.8/天 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>41,261 ★ |
-| **[Web / 前端](#web--前端)** | [yaojingang/AIChat](https://github.com/yaojingang/AIChat)<br>187/天 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>93.9/天 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>90.6/天 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>82.3/天 | [facebook/react](https://github.com/facebook/react)<br>251,542 ★ |
-| **[基础设施](#基础设施)** | [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint)<br>22.9/天 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>32.6/天 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>36.1/天 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>34.4/天 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>127,849 ★ |
-| **[设计 / 创意](#设计--创意)** | [nocodehack/animation-engine](https://github.com/nocodehack/animation-engine)<br>29.6/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>58.1/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>63.2/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>72.8/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>137,780 ★ |
-| **[数据](#数据)** | 无 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>42.0/天 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>34.9/天 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>26.8/天 | [apache/superset](https://github.com/apache/superset)<br>76,047 ★ |
+| **[人工智能](#人工智能)** ★ 主榜 | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>791/天 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,782/天 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,398/天 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>2,279/天 | [morluto/rea](https://github.com/morluto/rea)<br>507,522 ★ |
+| **[开发者工具](#开发者工具)** | [ftooling/fcode](https://github.com/ftooling/fcode)<br>73.4/天 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>79.6/天 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>73.1/天 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.7/天 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>97,554 ★ |
+| **[安全](#安全)** | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>41.2/天 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>151/天 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>57.8/天 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>31.8/天 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>41,284 ★ |
+| **[Web / 前端](#web--前端)** | [yaojingang/AIChat](https://github.com/yaojingang/AIChat)<br>151/天 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>101/天 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>92.7/天 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>82.4/天 | [facebook/react](https://github.com/facebook/react)<br>251,575 ★ |
+| **[基础设施](#基础设施)** | [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint)<br>22.5/天 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>36.6/天 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>36.8/天 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>34.5/天 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>127,875 ★ |
+| **[设计 / 创意](#设计--创意)** | [nocodehack/animation-engine](https://github.com/nocodehack/animation-engine)<br>32.3/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>63.3/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>64.4/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>73.0/天 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>137,879 ★ |
+| **[数据](#数据)** | 无 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>44.6/天 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>36.4/天 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>26.9/天 | [apache/superset](https://github.com/apache/superset)<br>76,084 ★ |
 
 这里每张榜只列前 10 名，完整的前 20 名见 [latest/rankings.zh-Hans.md](latest/rankings.zh-Hans.md)。
 
@@ -66,39 +66,39 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)<br>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | 2026-12-15<br><sub>6.7 天</sub> | 38,009 | 5,690.1 |
-| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky)<br>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offl… | 2026-12-14<br><sub>6.8 天</sub> | 6,947 | 1,029.2 |
-| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. | 2026-12-18<br><sub>2.8 天</sub> | 2,714 | 966.0 |
-| 4 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)<br>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;… | 2026-12-19<br><sub>1.8 天</sub> | 1,564 | 870.1 |
-| 5 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive)<br>Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio… | 2026-12-15<br><sub>6.3 天</sub> | 4,854 | 773.5 |
-| 6 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)<br>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. | 2026-12-16<br><sub>5.1 天</sub> | 1,807 | 351.3 |
-| 7 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup)<br>Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default… | 2026-12-17<br><sub>4.5 天</sub> | 1,273 | 283.1 |
-| 8 | [nexu-io/opentv](https://github.com/nexu-io/opentv)<br>🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding… | 2026-12-14<br><sub>7.0 天</sub> | 1,957 | 279.9 |
-| 9 | [xuliang2024/lowb](https://github.com/xuliang2024/lowb)<br>AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent… | 2026-12-16<br><sub>5.1 天</sub> | 877 | 173.1 |
-| 10 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)<br>Enterprise Identity, RBAC &amp; Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX &amp; MCP Gateway) | 2026-12-16<br><sub>5.3 天</sub> | 915 | 172.4 |
+| 1 | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies. | 2026-12-18<br><sub>3.7 天</sub> | 2,956 | 790.6 |
+| 2 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)<br>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;… | 2026-12-19<br><sub>2.7 天</sub> | 1,716 | 629.3 |
+| 3 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone)<br>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes… | 2026-12-20<br><sub>1.9 天</sub> | 714 | 372.2 |
+| 4 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)<br>Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. | 2026-12-16<br><sub>6.1 天</sub> | 1,933 | 318.3 |
+| 5 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup)<br>Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default… | 2026-12-17<br><sub>5.4 天</sub> | 1,343 | 247.5 |
+| 6 | [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas)<br>【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligenc… | 2026-12-16<br><sub>6.3 天</sub> | 1,357 | 215.7 |
+| 7 | [xuliang2024/lowb](https://github.com/xuliang2024/lowb)<br>AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent… | 2026-12-16<br><sub>6.0 天</sub> | 990 | 165.1 |
+| 8 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)<br>Enterprise Identity, RBAC &amp; Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX &amp; MCP Gateway) | 2026-12-16<br><sub>6.2 天</sub> | 918 | 147.2 |
+| 9 | [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)<br>Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linu… | 2026-12-18<br><sub>4.6 天</sub> | 566 | 123.6 |
+| 10 | [zhu-j-faceonlive/Chotu-TTS](https://github.com/zhu-j-faceonlive/Chotu-TTS)<br>One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for… | 2026-12-20<br><sub>2.3 天</sub> | 260 | 113.2 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
-
-<a href="https://www.star-history.com/#walidboulanouar/freefall&Date"><img src="https://api.star-history.com/svg?repos=walidboulanouar/freefall&type=Date" width="260" alt="walidboulanouar/freefall 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#saadkamal/opensky&Date"><img src="https://api.star-history.com/svg?repos=saadkamal/opensky&type=Date" width="260" alt="saadkamal/opensky 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#Bndrwe/bob&Date"><img src="https://api.star-history.com/svg?repos=Bndrwe/bob&type=Date" width="260" alt="Bndrwe/bob 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#Sudhendra/pretrain-index&Date"><img src="https://api.star-history.com/svg?repos=Sudhendra/pretrain-index&type=Date" width="260" alt="Sudhendra/pretrain-index 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#lymvista/DeskDive&Date"><img src="https://api.star-history.com/svg?repos=lymvista/DeskDive&type=Date" width="260" alt="lymvista/DeskDive 的星标历史曲线"></a>
+<a href="https://www.star-history.com/#qybaihe/skyphone&Date"><img src="https://api.star-history.com/svg?repos=qybaihe/skyphone&type=Date" width="260" alt="qybaihe/skyphone 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#TiElixir/blender-anything&Date"><img src="https://api.star-history.com/svg?repos=TiElixir/blender-anything&type=Date" width="260" alt="TiElixir/blender-anything 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#web-casa/divemakeup&Date"><img src="https://api.star-history.com/svg?repos=web-casa/divemakeup&type=Date" width="260" alt="web-casa/divemakeup 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#nexu-io/opentv&Date"><img src="https://api.star-history.com/svg?repos=nexu-io/opentv&type=Date" width="260" alt="nexu-io/opentv 的星标历史曲线"></a>
+<a href="https://www.star-history.com/#yushu-ing/MacOverseas&Date"><img src="https://api.star-history.com/svg?repos=yushu-ing/MacOverseas&type=Date" width="260" alt="yushu-ing/MacOverseas 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#xuliang2024/lowb&Date"><img src="https://api.star-history.com/svg?repos=xuliang2024/lowb&type=Date" width="260" alt="xuliang2024/lowb 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#huizhi-ai/AI-IAM&Date"><img src="https://api.star-history.com/svg?repos=huizhi-ai/AI-IAM&type=Date" width="260" alt="huizhi-ai/AI-IAM 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#JoasASantos/artex-arsenal-kit&Date"><img src="https://api.star-history.com/svg?repos=JoasASantos/artex-arsenal-kit&type=Date" width="260" alt="JoasASantos/artex-arsenal-kit 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#zhu-j-faceonlive/Chotu-TTS&Date"><img src="https://api.star-history.com/svg?repos=zhu-j-faceonlive/Chotu-TTS&type=Date" width="260" alt="zhu-j-faceonlive/Chotu-TTS 的星标历史曲线"></a>
 
 </details>
 
@@ -106,31 +106,31 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | +19,632 | 2,804.6 | 201,554 |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>不会剪辑，写网页一样就能出片<br>`人工智能` | +9,017 | 1,288.1 | 111,449 |
-| 3 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | +7,706 | 1,100.9 | 506,493 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | +5,084 | 726.3 | 217,640 |
-| 5 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | +3,744 | 534.9 | 298,278 |
-| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | +3,609 | 515.6 | 326,121 |
-| 7 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>越用越会干活的 AI 助手<br>`人工智能` | +3,474 | 496.3 | 275,119 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>别再让 AI 做出千篇一律的页面<br>`人工智能` | +2,873 | 410.4 | 131,982 |
-| 9 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI 做的界面，看着像专业设计<br>`人工智能` | +2,838 | 405.4 | 166,370 |
-| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大项目看不过来，先看这张地图<br>`人工智能` | +2,743 | 391.9 | 163,495 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | +19,473 | 2,781.9 | 204,207 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | +7,701 | 1,100.1 | 507,522 |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>不会剪辑，写网页一样就能出片<br>`人工智能` | +6,612 | 944.6 | 111,929 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | +4,772 | 681.7 | 218,135 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | +3,707 | 529.6 | 326,631 |
+| 6 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | +3,556 | 508.0 | 298,691 |
+| 7 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>越用越会干活的 AI 助手<br>`人工智能` | +3,173 | 453.3 | 275,397 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>别再让 AI 做出千篇一律的页面<br>`人工智能` | +2,900 | 414.3 | 132,317 |
+| 9 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI 做的界面，看着像专业设计<br>`人工智能` | +2,848 | 406.9 | 166,845 |
+| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大项目看不过来，先看这张地图<br>`人工智能` | +2,744 | 392.0 | 163,828 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
 
 <a href="https://www.star-history.com/#stablyai/orca&Date"><img src="https://api.star-history.com/svg?repos=stablyai/orca&type=Date" width="260" alt="stablyai/orca 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#heygen-com/hyperframes&Date"><img src="https://api.star-history.com/svg?repos=heygen-com/hyperframes&type=Date" width="260" alt="heygen-com/hyperframes 的星标历史曲线"></a>
-
 <a href="https://www.star-history.com/#morluto/rea&Date"><img src="https://api.star-history.com/svg?repos=morluto/rea&type=Date" width="260" alt="morluto/rea 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#heygen-com/hyperframes&Date"><img src="https://api.star-history.com/svg?repos=heygen-com/hyperframes&type=Date" width="260" alt="heygen-com/hyperframes 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#DietrichGebert/ponytail&Date"><img src="https://api.star-history.com/svg?repos=DietrichGebert/ponytail&type=Date" width="260" alt="DietrichGebert/ponytail 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#deepseek-ai/deepseek-harness&Date"><img src="https://api.star-history.com/svg?repos=deepseek-ai/deepseek-harness&type=Date" width="260" alt="deepseek-ai/deepseek-harness 的星标历史曲线"></a>
-
 <a href="https://www.star-history.com/#affaan-m/ECC&Date"><img src="https://api.star-history.com/svg?repos=affaan-m/ECC&type=Date" width="260" alt="affaan-m/ECC 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#deepseek-ai/deepseek-harness&Date"><img src="https://api.star-history.com/svg?repos=deepseek-ai/deepseek-harness&type=Date" width="260" alt="deepseek-ai/deepseek-harness 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#NousResearch/hermes-agent&Date"><img src="https://api.star-history.com/svg?repos=NousResearch/hermes-agent&type=Date" width="260" alt="NousResearch/hermes-agent 的星标历史曲线"></a>
 
@@ -146,16 +146,16 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | +69,933 | 2,331.1 | 201,554 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | +36,012 | 1,200.4 | 506,493 |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>不会剪辑，写网页一样就能出片<br>`人工智能` | +24,050 | 801.7 | 111,449 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | +22,316 | 743.9 | 217,640 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | +19,048 | 634.9 | 326,121 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI 做的界面，看着像专业设计<br>`人工智能` | +14,487 | 482.9 | 166,370 |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | +14,411 | 480.4 | 298,278 |
-| 8 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br>AI 查代码漏洞，另一个 AI 逐条复核<br>`人工智能` | +13,157 | 438.6 | 89,357 |
-| 9 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>别再让 AI 做出千篇一律的页面<br>`人工智能` | +12,853 | 428.4 | 131,982 |
-| 10 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude 技能怎么写，照着官方学<br>`人工智能` | +12,708 | 423.6 | 210,482 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | +71,938 | 2,397.9 | 204,207 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | +35,826 | 1,194.2 | 507,522 |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>不会剪辑，写网页一样就能出片<br>`人工智能` | +24,168 | 805.6 | 111,929 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | +22,174 | 739.1 | 218,135 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | +19,099 | 636.6 | 326,631 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI 做的界面，看着像专业设计<br>`人工智能` | +14,543 | 484.8 | 166,845 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | +14,445 | 481.5 | 298,691 |
+| 8 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br>AI 查代码漏洞，另一个 AI 逐条复核<br>`人工智能` | +12,978 | 432.6 | 89,553 |
+| 9 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>别再让 AI 做出千篇一律的页面<br>`人工智能` | +12,856 | 428.5 | 132,317 |
+| 10 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude 技能怎么写，照着官方学<br>`人工智能` | +12,573 | 419.1 | 210,787 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -186,16 +186,16 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | +298,077 | 2,292.9 †<br><sub>÷130 天</sub> | 298,278 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | +505,985 | 2,015.9 †<br><sub>÷251 天</sub> | 506,493 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | +217,386 | 1,132.2 †<br><sub>÷192 天</sub> | 217,640 |
-| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>能把事做完的 AI 助手，跑在自己设备上<br>`人工智能` | +396,118 | 1,085.3 | 396,571 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | +325,879 | 967.0 †<br><sub>÷337 天</sub> | 326,121 |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>越用越会干活的 AI 助手<br>`人工智能` | +274,979 | 753.4 | 275,119 |
-| 7 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | +200,312 | 718.0 †<br><sub>÷279 天</sub> | 201,554 |
-| 8 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大项目看不过来，先看这张地图<br>`人工智能` | +163,328 | 623.4 †<br><sub>÷262 天</sub> | 163,495 |
-| 9 | [yetone/magpie](https://github.com/yetone/magpie)<br>编程 AI 换模型，额度用完自动续<br>`人工智能` | +50,864 | 571.5 †<br><sub>÷89 天</sub> | 51,012 |
-| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>终端里，有个开源 AI 帮你写代码<br>`人工智能` | +195,878 | 536.7 | 235,005 |
+| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | +298,509 | 2,278.7 †<br><sub>÷131 天</sub> | 298,691 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | +507,086 | 2,012.2 †<br><sub>÷252 天</sub> | 507,522 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | +217,930 | 1,129.2 †<br><sub>÷193 天</sub> | 218,135 |
+| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>能把事做完的 AI 助手，跑在自己设备上<br>`人工智能` | +396,167 | 1,085.4 | 396,615 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | +326,454 | 965.8 †<br><sub>÷338 天</sub> | 326,631 |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>越用越会干活的 AI 助手<br>`人工智能` | +275,298 | 754.2 | 275,397 |
+| 7 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | +203,253 | 725.9 †<br><sub>÷280 天</sub> | 204,207 |
+| 8 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大项目看不过来，先看这张地图<br>`人工智能` | +163,711 | 622.5 †<br><sub>÷263 天</sub> | 163,828 |
+| 9 | [yetone/magpie](https://github.com/yetone/magpie)<br>编程 AI 换模型，额度用完自动续<br>`人工智能` | +51,193 | 568.8 †<br><sub>÷90 天</sub> | 51,289 |
+| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>终端里，有个开源 AI 帮你写代码<br>`人工智能` | +195,906 | 536.7 | 235,274 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -228,16 +228,16 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | 506,493 |
-| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>能把事做完的 AI 助手，跑在自己设备上<br>`人工智能` | 396,571 |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | 326,121 |
-| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | 298,278 |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>越用越会干活的 AI 助手<br>`人工智能` | 275,119 |
-| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>终端里，有个开源 AI 帮你写代码<br>`人工智能` | 235,005 |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | 217,640 |
-| 8 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude 技能怎么写，照着官方学<br>`人工智能` | 210,482 |
-| 9 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | 201,554 |
-| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI 做的界面，看着像专业设计<br>`人工智能` | 166,370 |
+| 1 | [morluto/rea](https://github.com/morluto/rea)<br>让 AI 帮你克隆任何软件<br>`人工智能` | 507,522 |
+| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>能把事做完的 AI 助手，跑在自己设备上<br>`人工智能` | 396,615 |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>给编程 AI 加记忆、技能和安全检查<br>`人工智能` | 326,631 |
+| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>想要什么智能体，用插件自己拼<br>`人工智能` | 298,691 |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>越用越会干活的 AI 助手<br>`人工智能` | 275,397 |
+| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>终端里，有个开源 AI 帮你写代码<br>`人工智能` | 235,274 |
+| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>让 AI 少写废代码，该写的写对<br>`人工智能` | 218,135 |
+| 8 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude 技能怎么写，照着官方学<br>`人工智能` | 210,787 |
+| 9 | [stablyai/orca](https://github.com/stablyai/orca)<br>几个 AI 一起写，谁好用一眼看出<br>`人工智能` | 204,207 |
+| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI 做的界面，看着像专业设计<br>`人工智能` | 166,845 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -272,39 +272,39 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone)<br>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes… | 2026-12-20<br><sub>1.0 天</sub> | 275 | 275.0 |
-| 2 | [binkljinokef/tesla-stock](https://github.com/binkljinokef/tesla-stock)<br>tesla stock analysis CLI: open-source Python tool for TSLA price action, RSI(14), SMA20/50, annualised volatility and max drawdown from bundled daily OHLCV dat… | 2026-12-18<br><sub>2.8 天</sub> | 394 | 138.6 |
-| 3 | [bharinosha/stock-market](https://github.com/bharinosha/stock-market)<br>stock market dashboard in one Python CLI: S&amp;amp;P 500, Nasdaq Composite, Dow Jones Industrial Average, VIX and Hang Seng Index levels plus breadth and sect… | 2026-12-18<br><sub>2.8 天</sub> | 394 | 138.5 |
-| 4 | [joranemla/tradingview](https://github.com/joranemla/tradingview)<br>tradingview-style indicator engine in pure Python: RSI(14), MACD(12,26,9), Bollinger Bands(20,2), ATR(14), SMA/EMA and pivot points on any OHLCV CSV. Open sour… | 2026-12-18<br><sub>2.8 天</sub> | 394 | 138.5 |
-| 5 | [yyexee/nasdaq](https://github.com/yyexee/nasdaq)<br>nasdaq CLI: open-source Python toolkit that reports Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) levels, advance/decline breadth, 1-day and 30-day change, and… | 2026-12-18<br><sub>2.8 天</sub> | 394 | 138.5 |
-| 6 | [biomklfasery/stock-market-news](https://github.com/biomklfasery/stock-market-news)<br>stock market news sentiment CLI: keyword-based headline scoring, top positive and negative movers, and a daily digest from a bundled offline feed. Open-source… | 2026-12-18<br><sub>2.8 天</sub> | 393 | 138.2 |
-| 7 | [khang99kl/dow-jones](https://github.com/khang99kl/dow-jones)<br>dow jones CLI: open-source Python toolkit for the Dow Jones Industrial Average — 30 components, advancers vs decliners breadth, momentum and index snapshot fro… | 2026-12-18<br><sub>2.8 天</sub> | 393 | 138.2 |
-| 8 | [zeeekh35k/nvidia-stock](https://github.com/zeeekh35k/nvidia-stock)<br>nvidia stock analyzer: open-source Python CLI that computes NVDA price change, RSI(14), SMA20/50, max drawdown and 30-day momentum from bundled OHLCV data. Wor… | 2026-12-18<br><sub>2.8 天</sub> | 393 | 138.2 |
-| 9 | [ftooling/fcode](https://github.com/ftooling/fcode)<br>Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | 2026-12-17<br><sub>3.8 天</sub> | 201 | 52.5 |
-| 10 | [erkamyaman/rustify](https://github.com/erkamyaman/rustify)<br>Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything. | 2026-12-17<br><sub>3.9 天</sub> | 203 | 52.3 |
+| 1 | [ftooling/fcode](https://github.com/ftooling/fcode)<br>Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | 2026-12-17<br><sub>4.8 天</sub> | 349 | 73.4 |
+| 2 | [erkamyaman/rustify](https://github.com/erkamyaman/rustify)<br>Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything. | 2026-12-17<br><sub>4.8 天</sub> | 218 | 45.3 |
+| 3 | [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb)<br>ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30… | 2026-12-20<br><sub>2.5 天</sub> | 101 | 40.8 |
+| 4 | [binkljinokef/robo-advisor](https://github.com/binkljinokef/robo-advisor)<br>Robo advisor — open-source allocation &amp; rebalancing CLI: risk survey to ETF allocation to exact rebalance orders. No API key. | 2026-12-17<br><sub>5.5 天</sub> | 216 | 39.7 |
+| 5 | [biomklfasery/stock-valuation](https://github.com/biomklfasery/stock-valuation)<br>Stock valuation — DCF &amp; intrinsic value calculator: per-share value and margin of safety from free cash flow, growth and discount rate. | 2026-12-17<br><sub>5.5 天</sub> | 210 | 38.6 |
+| 6 | [hawerjamon/ai-stock-picker](https://github.com/hawerjamon/ai-stock-picker)<br>AI stock picker — factor scoring CLI: value, quality, momentum, growth and sentiment scores into a ranked US stock shortlist with a why. | 2026-12-17<br><sub>5.5 天</sub> | 210 | 38.6 |
+| 7 | [vunokfertoas/dividend-calculator](https://github.com/vunokfertoas/dividend-calculator)<br>Dividend calculator — DRIP compounding, dividend growth and withholding tax projections in a pure Python CLI. | 2026-12-17<br><sub>5.5 天</sub> | 210 | 38.6 |
+| 8 | [casoukmilert/swing-trading](https://github.com/casoukmilert/swing-trading)<br>Swing trading — breakout &amp; pullback scanner: classify daily OHLCV tickers as breakout, pullback or momentum with RSI(14) and SMA20. | 2026-12-17<br><sub>5.5 天</sub> | 208 | 38.2 |
+| 9 | [zaserbinomk/fundamental-analysis](https://github.com/zaserbinomk/fundamental-analysis)<br>Fundamental analysis — automated stock ratio analysis and scoring: margins, ROE and growth from one CSV into a transparent 0-100 score. | 2026-12-17<br><sub>5.5 天</sub> | 203 | 37.3 |
+| 10 | [khang99kl/options-calculator](https://github.com/khang99kl/options-calculator)<br>Options calculator — Black-Scholes and binomial option pricing with greeks, breakeven and payoff. | 2026-12-17<br><sub>5.4 天</sub> | 200 | 36.8 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
 
-<a href="https://www.star-history.com/#qybaihe/skyphone&Date"><img src="https://api.star-history.com/svg?repos=qybaihe/skyphone&type=Date" width="260" alt="qybaihe/skyphone 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#binkljinokef/tesla-stock&Date"><img src="https://api.star-history.com/svg?repos=binkljinokef/tesla-stock&type=Date" width="260" alt="binkljinokef/tesla-stock 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#bharinosha/stock-market&Date"><img src="https://api.star-history.com/svg?repos=bharinosha/stock-market&type=Date" width="260" alt="bharinosha/stock-market 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#joranemla/tradingview&Date"><img src="https://api.star-history.com/svg?repos=joranemla/tradingview&type=Date" width="260" alt="joranemla/tradingview 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#yyexee/nasdaq&Date"><img src="https://api.star-history.com/svg?repos=yyexee/nasdaq&type=Date" width="260" alt="yyexee/nasdaq 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#biomklfasery/stock-market-news&Date"><img src="https://api.star-history.com/svg?repos=biomklfasery/stock-market-news&type=Date" width="260" alt="biomklfasery/stock-market-news 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#khang99kl/dow-jones&Date"><img src="https://api.star-history.com/svg?repos=khang99kl/dow-jones&type=Date" width="260" alt="khang99kl/dow-jones 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#zeeekh35k/nvidia-stock&Date"><img src="https://api.star-history.com/svg?repos=zeeekh35k/nvidia-stock&type=Date" width="260" alt="zeeekh35k/nvidia-stock 的星标历史曲线"></a>
-
 <a href="https://www.star-history.com/#ftooling/fcode&Date"><img src="https://api.star-history.com/svg?repos=ftooling/fcode&type=Date" width="260" alt="ftooling/fcode 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#erkamyaman/rustify&Date"><img src="https://api.star-history.com/svg?repos=erkamyaman/rustify&type=Date" width="260" alt="erkamyaman/rustify 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#bizbox-asia/box-adb&Date"><img src="https://api.star-history.com/svg?repos=bizbox-asia/box-adb&type=Date" width="260" alt="bizbox-asia/box-adb 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#binkljinokef/robo-advisor&Date"><img src="https://api.star-history.com/svg?repos=binkljinokef/robo-advisor&type=Date" width="260" alt="binkljinokef/robo-advisor 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#biomklfasery/stock-valuation&Date"><img src="https://api.star-history.com/svg?repos=biomklfasery/stock-valuation&type=Date" width="260" alt="biomklfasery/stock-valuation 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#hawerjamon/ai-stock-picker&Date"><img src="https://api.star-history.com/svg?repos=hawerjamon/ai-stock-picker&type=Date" width="260" alt="hawerjamon/ai-stock-picker 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#vunokfertoas/dividend-calculator&Date"><img src="https://api.star-history.com/svg?repos=vunokfertoas/dividend-calculator&type=Date" width="260" alt="vunokfertoas/dividend-calculator 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#casoukmilert/swing-trading&Date"><img src="https://api.star-history.com/svg?repos=casoukmilert/swing-trading&type=Date" width="260" alt="casoukmilert/swing-trading 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#zaserbinomk/fundamental-analysis&Date"><img src="https://api.star-history.com/svg?repos=zaserbinomk/fundamental-analysis&type=Date" width="260" alt="zaserbinomk/fundamental-analysis 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#khang99kl/options-calculator&Date"><img src="https://api.star-history.com/svg?repos=khang99kl/options-calculator&type=Date" width="260" alt="khang99kl/options-calculator 的星标历史曲线"></a>
 
 </details>
 
@@ -312,14 +312,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | +628 | 89.7 | 97,360 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | +381 | 54.4 | 93,583 |
-| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | +265 | 37.9 | 71,214 |
-| 4 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | +244 | 34.9 | 97,515 |
-| 5 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | +234 | 33.4 | 37,263 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | +168 | 24.0 | 47,680 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | +110 | 15.7 | 47,365 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | +91 | 13.0 | 26,443 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | +557 | 79.6 | 97,395 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | +411 | 58.7 | 93,645 |
+| 3 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | +292 | 41.7 | 97,554 |
+| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | +286 | 40.9 | 71,270 |
+| 5 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | +237 | 33.9 | 37,293 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | +188 | 26.9 | 47,727 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | +122 | 17.4 | 47,376 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | +119 | 17.0 | 26,492 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -328,9 +328,9 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 <a href="https://www.star-history.com/#astral-sh/uv&Date"><img src="https://api.star-history.com/svg?repos=astral-sh/uv&type=Date" width="260" alt="astral-sh/uv 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#BurntSushi/ripgrep&Date"><img src="https://api.star-history.com/svg?repos=BurntSushi/ripgrep&type=Date" width="260" alt="BurntSushi/ripgrep 的星标历史曲线"></a>
-
 <a href="https://www.star-history.com/#oven-sh/bun&Date"><img src="https://api.star-history.com/svg?repos=oven-sh/bun&type=Date" width="260" alt="oven-sh/bun 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#BurntSushi/ripgrep&Date"><img src="https://api.star-history.com/svg?repos=BurntSushi/ripgrep&type=Date" width="260" alt="BurntSushi/ripgrep 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#jdx/mise&Date"><img src="https://api.star-history.com/svg?repos=jdx/mise&type=Date" width="260" alt="jdx/mise 的星标历史曲线"></a>
 
@@ -346,14 +346,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | +2,189 | 73.0 | 97,360 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | +1,292 | 43.1 | 93,583 |
-| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | +1,219 | 40.6 | 71,214 |
-| 4 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | +985 | 32.8 | 37,263 |
-| 5 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | +896 | 29.9 | 97,515 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | +660 | 22.0 | 47,680 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | +512 | 17.1 | 47,365 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | +344 | 11.5 | 26,443 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | +2,193 | 73.1 | 97,395 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | +1,330 | 44.3 | 93,645 |
+| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | +1,235 | 41.2 | 71,270 |
+| 4 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | +989 | 33.0 | 37,293 |
+| 5 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | +930 | 31.0 | 97,554 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | +687 | 22.9 | 47,727 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | +529 | 17.6 | 47,376 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | +372 | 12.4 | 26,492 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -380,14 +380,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | +27,625 | 75.7 | 97,360 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | +19,728 | 54.0 | 93,583 |
-| 3 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | +15,447 | 42.3 | 37,263 |
-| 4 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | +14,220 | 39.0 | 97,515 |
-| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | +13,694 | 37.5 | 71,214 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | +6,617 | 18.1 | 47,680 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | +6,311 | 17.3 | 47,365 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | +4,203 | 11.5 | 26,443 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | +27,639 | 75.7 | 97,395 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | +19,737 | 54.1 | 93,645 |
+| 3 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | +15,453 | 42.3 | 37,293 |
+| 4 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | +14,211 | 38.9 | 97,554 |
+| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | +13,704 | 37.5 | 71,270 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | +6,651 | 18.2 | 47,727 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | +6,313 | 17.3 | 47,376 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | +4,224 | 11.6 | 26,492 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -414,14 +414,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | 97,515 |
-| 2 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | 97,360 |
-| 3 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | 93,583 |
-| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | 71,214 |
-| 5 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | 47,680 |
-| 6 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | 47,365 |
-| 7 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | 37,263 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | 26,443 |
+| 1 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>运行打包测试装包，一个工具全包<br>`开发者工具` | 97,554 |
+| 2 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>打开就快，还能多人一起写代码<br>`开发者工具` | 97,395 |
+| 3 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>装 Python 包，不用再干等<br>`开发者工具` | 93,645 |
+| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>翻遍整个目录找文字，比 grep 快<br>`开发者工具` | 71,270 |
+| 5 | [cli/cli](https://github.com/cli/cli)<br>不开网页，命令行里处理 GitHub<br>`开发者工具` | 47,727 |
+| 6 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>语法高亮、语言服务都内置的文本编辑器<br>`开发者工具` | 47,376 |
+| 7 | [jdx/mise](https://github.com/jdx/mise)<br>开发工具、环境变量、任务，一个工具管<br>`开发者工具` | 37,293 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>网页代码格式和检查，一个工具搞定<br>`开发者工具` | 26,492 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -450,20 +450,29 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 ### 最热新仓库（近 7 天内创建）
 
-本次运行中没有符合条件的新仓库。
+| # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
+|---|---|---|---:|---:|
+| 1 | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui） | 2026-12-19<br><sub>3.3 天</sub> | 136 | 41.2 |
+
+<details>
+<summary>本榜星标历史曲线</summary>
+
+<a href="https://www.star-history.com/#kamalyes/ransom-guard&Date"><img src="https://api.star-history.com/svg?repos=kamalyes/ransom-guard&type=Date" width="260" alt="kamalyes/ransom-guard 的星标历史曲线"></a>
+
+</details>
 
 ### 本周增长最快（近 7 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | +1,079 | 154.1 | 41,261 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | +180 | 25.7 | 33,939 |
-| 3 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | +110 | 15.7 | 34,572 |
-| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | +76 | 10.9 | 18,405 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | +75 | 10.7 | 11,848 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | +53 | 7.6 | 13,508 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | +41 | 5.9 | 9,733 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | +14 | 2.0 | 9,048 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | +1,059 | 151.3 | 41,284 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | +173 | 24.7 | 33,958 |
+| 3 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | +111 | 15.9 | 34,581 |
+| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | +84 | 12.0 | 18,415 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | +81 | 11.6 | 11,856 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | +59 | 8.4 | 13,520 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | +41 | 5.9 | 9,735 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | +15 | 2.1 | 9,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -490,14 +499,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | +1,731 | 57.7 | 41,261 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | +836 | 27.9 | 33,939 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | +560 | 18.7 | 18,405 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | +446 | 14.9 | 34,572 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | +286 | 9.5 | 11,848 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | +212 | 7.1 | 13,508 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | +142 | 4.7 | 9,733 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | +46 | 1.5 | 9,048 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | +1,735 | 57.8 | 41,284 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | +826 | 27.5 | 33,958 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | +555 | 18.5 | 18,415 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | +452 | 15.1 | 34,581 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | +284 | 9.5 | 11,856 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | +216 | 7.2 | 13,520 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | +146 | 4.9 | 9,735 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | +47 | 1.6 | 9,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -524,14 +533,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | +11,598 | 31.8 | 41,261 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | +8,173 | 22.4 | 33,939 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | +4,935 | 13.5 | 18,405 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | +3,917 | 10.7 | 34,572 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | +3,719 | 10.2 | 11,848 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | +2,409 | 6.6 | 13,508 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | +1,302 | 3.6 | 9,733 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | +547 | 1.5 | 9,048 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | +11,612 | 31.8 | 41,284 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | +8,179 | 22.4 | 33,958 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | +4,938 | 13.5 | 18,415 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | +3,925 | 10.8 | 34,581 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | +3,729 | 10.2 | 11,856 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | +2,419 | 6.6 | 13,520 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | +1,304 | 3.6 | 9,735 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | +549 | 1.5 | 9,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -558,14 +567,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | 41,261 |
-| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | 34,572 |
-| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | 33,939 |
-| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | 18,405 |
-| 5 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | 13,508 |
-| 6 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | 11,848 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | 9,733 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | 9,048 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>容器和代码仓，一次扫完安全问题<br>`安全` | 41,284 |
+| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>应用安全怎么做，看这套速查表<br>`安全` | 34,581 |
+| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>写个模板，就能批量扫漏洞<br>`安全` | 33,958 |
+| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>代码里的问题，提交前先揪出来<br>`安全` | 18,415 |
+| 5 | [anchore/grype](https://github.com/anchore/grype)<br>容器镜像有没有漏洞，扫一下就知道<br>`安全` | 13,520 |
+| 6 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>用的依赖安不安全，扫一下就知道<br>`安全` | 11,856 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>云上有异常，第一时间知道<br>`安全` | 9,735 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go 代码的安全隐患，扫一遍就知道<br>`安全` | 9,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -596,9 +605,8 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [yaojingang/AIChat](https://github.com/yaojingang/AIChat)<br>AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验 | 2026-12-21<br><sub>1.0 天</sub> | 187 | 187.0 |
-| 2 | [meowsora/bloub](https://github.com/meowsora/bloub)<br>Bloub is a React library for animated avatars in flat and plush styles. Change a prop to make an avatar wink, follow the pointer, or show a badge when a new me… | 2026-12-15<br><sub>6.0 天</sub> | 113 | 18.8 |
-| 3 | [AgustinLopez27/Compadcn](https://github.com/AgustinLopez27/Compadcn)<br>Compadcn is a modern CLI wrapper around shadcn-ui that adds presets, remove support, linting, and an interactive TUI for blazing-fast component workflows | 2026-12-15<br><sub>6.1 天</sub> | 104 | 17.1 |
+| 1 | [yaojingang/AIChat](https://github.com/yaojingang/AIChat)<br>AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验 | 2026-12-21<br><sub>1.6 天</sub> | 239 | 151.0 |
+| 2 | [meowsora/bloub](https://github.com/meowsora/bloub)<br>Animated SVG avatars for vanilla JavaScript, React, Vue, SolidJS, and Svelte. | 2026-12-15<br><sub>6.9 天</sub> | 127 | 18.3 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -607,22 +615,20 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 <a href="https://www.star-history.com/#meowsora/bloub&Date"><img src="https://api.star-history.com/svg?repos=meowsora/bloub&type=Date" width="260" alt="meowsora/bloub 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#AgustinLopez27/Compadcn&Date"><img src="https://api.star-history.com/svg?repos=AgustinLopez27/Compadcn&type=Date" width="260" alt="AgustinLopez27/Compadcn 的星标历史曲线"></a>
-
 </details>
 
 ### 本周增长最快（近 7 天）
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | +657 | 93.9 | 131,194 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | +310 | 44.3 | 251,542 |
-| 3 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | +208 | 29.7 | 64,780 |
-| 4 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | +193 | 27.6 | 90,307 |
-| 5 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | +182 | 26.0 | 55,317 |
-| 6 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | +172 | 24.6 | 144,099 |
-| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | +161 | 23.0 | 99,243 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | +90 | 12.9 | 50,786 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | +709 | 101.3 | 131,303 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | +314 | 44.9 | 251,575 |
+| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | +218 | 31.1 | 90,334 |
+| 4 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | +216 | 30.9 | 64,808 |
+| 5 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | +204 | 29.1 | 55,368 |
+| 6 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | +199 | 28.4 | 144,131 |
+| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | +183 | 26.1 | 99,276 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | +119 | 17.0 | 50,811 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -631,9 +637,9 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 <a href="https://www.star-history.com/#facebook/react&Date"><img src="https://api.star-history.com/svg?repos=facebook/react&type=Date" width="260" alt="facebook/react 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#withastro/astro&Date"><img src="https://api.star-history.com/svg?repos=withastro/astro&type=Date" width="260" alt="withastro/astro 的星标历史曲线"></a>
-
 <a href="https://www.star-history.com/#sveltejs/svelte&Date"><img src="https://api.star-history.com/svg?repos=sveltejs/svelte&type=Date" width="260" alt="sveltejs/svelte 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#withastro/astro&Date"><img src="https://api.star-history.com/svg?repos=withastro/astro&type=Date" width="260" alt="withastro/astro 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#vuejs/core&Date"><img src="https://api.star-history.com/svg?repos=vuejs/core&type=Date" width="260" alt="vuejs/core 的星标历史曲线"></a>
 
@@ -649,14 +655,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | +2,719 | 90.6 | 131,194 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | +1,217 | 40.6 | 251,542 |
-| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | +836 | 27.9 | 90,307 |
-| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | +812 | 27.1 | 99,243 |
-| 5 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | +810 | 27.0 | 144,099 |
-| 6 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | +772 | 25.7 | 64,780 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | +442 | 14.7 | 55,317 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | +294 | 9.8 | 50,786 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | +2,780 | 92.7 | 131,303 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | +1,227 | 40.9 | 251,575 |
+| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | +846 | 28.2 | 90,334 |
+| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | +826 | 27.5 | 144,131 |
+| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | +820 | 27.3 | 99,276 |
+| 6 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | +771 | 25.7 | 64,808 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | +477 | 15.9 | 55,368 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | +322 | 10.7 | 50,811 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -667,9 +673,9 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 <a href="https://www.star-history.com/#sveltejs/svelte&Date"><img src="https://api.star-history.com/svg?repos=sveltejs/svelte&type=Date" width="260" alt="sveltejs/svelte 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#tailwindlabs/tailwindcss&Date"><img src="https://api.star-history.com/svg?repos=tailwindlabs/tailwindcss&type=Date" width="260" alt="tailwindlabs/tailwindcss 的星标历史曲线"></a>
-
 <a href="https://www.star-history.com/#vercel/next.js&Date"><img src="https://api.star-history.com/svg?repos=vercel/next.js&type=Date" width="260" alt="vercel/next.js 的星标历史曲线"></a>
+
+<a href="https://www.star-history.com/#tailwindlabs/tailwindcss&Date"><img src="https://api.star-history.com/svg?repos=tailwindlabs/tailwindcss&type=Date" width="260" alt="tailwindlabs/tailwindcss 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#withastro/astro&Date"><img src="https://api.star-history.com/svg?repos=withastro/astro&type=Date" width="260" alt="withastro/astro 的星标历史曲线"></a>
 
@@ -683,14 +689,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | +30,027 | 82.3 | 131,194 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | +13,486 | 36.9 | 251,542 |
-| 3 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | +10,754 | 29.5 | 64,780 |
-| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | +9,960 | 27.3 | 144,099 |
-| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | +9,028 | 24.7 | 99,243 |
-| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | +6,362 | 17.4 | 90,307 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | +3,700 | 10.1 | 55,317 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | +3,508 | 9.6 | 50,786 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | +30,076 | 82.4 | 131,303 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | +13,485 | 36.9 | 251,575 |
+| 3 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | +10,762 | 29.5 | 64,808 |
+| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | +9,969 | 27.3 | 144,131 |
+| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | +9,037 | 24.8 | 99,276 |
+| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | +6,365 | 17.4 | 90,334 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | +3,727 | 10.2 | 55,368 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | +3,535 | 9.7 | 50,811 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -717,14 +723,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | 251,542 |
-| 2 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | 144,099 |
-| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | 131,194 |
-| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | 99,243 |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | 90,307 |
-| 6 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | 64,780 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | 55,317 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | 50,786 |
+| 1 | [facebook/react](https://github.com/facebook/react)<br>网页和 App 界面，都能用它来搭<br>`Web / 前端` | 251,575 |
+| 2 | [vercel/next.js](https://github.com/vercel/next.js)<br>用 React 做完整网站，从前到后<br>`Web / 前端` | 144,131 |
+| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>好看的组件，代码归你，随便改<br>`Web / 前端` | 131,303 |
+| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>不写一大堆 CSS，也能做定制界面<br>`Web / 前端` | 99,276 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>你写组件，编译器变出高效的网页代码<br>`Web / 前端` | 90,334 |
+| 6 | [withastro/astro](https://github.com/withastro/astro)<br>做内容型网站，页面输出更轻量<br>`Web / 前端` | 64,808 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>从一个小页面开始，用多少学多少<br>`Web / 前端` | 55,368 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>请求数据和缓存，交给它管<br>`Web / 前端` | 50,811 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -755,7 +761,7 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint)<br>Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor &amp; Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe… | 2026-12-17<br><sub>4.5 天</sub> | 104 | 22.9 |
+| 1 | [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint)<br>Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor &amp; Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe… | 2026-12-17<br><sub>5.5 天</sub> | 123 | 22.5 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -768,14 +774,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | +228 | 32.6 | 80,308 |
-| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | +213 | 30.4 | 127,849 |
-| 3 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | +210 | 30.0 | 39,401 |
-| 4 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | +136 | 19.4 | 78,647 |
-| 5 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | +136 | 19.4 | 68,480 |
-| 6 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | +121 | 17.3 | 66,068 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | +81 | 11.6 | 50,541 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | +30 | 4.3 | 26,019 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | +256 | 36.6 | 80,373 |
+| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | +223 | 31.9 | 127,875 |
+| 3 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | +222 | 31.7 | 39,450 |
+| 4 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | +162 | 23.1 | 66,114 |
+| 5 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | +159 | 22.7 | 68,524 |
+| 6 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | +158 | 22.6 | 78,683 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | +100 | 14.3 | 50,580 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | +49 | 7.0 | 26,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -786,11 +792,11 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 <a href="https://www.star-history.com/#docker/compose&Date"><img src="https://api.star-history.com/svg?repos=docker/compose&type=Date" width="260" alt="docker/compose 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#grafana/grafana&Date"><img src="https://api.star-history.com/svg?repos=grafana/grafana&type=Date" width="260" alt="grafana/grafana 的星标历史曲线"></a>
+<a href="https://www.star-history.com/#traefik/traefik&Date"><img src="https://api.star-history.com/svg?repos=traefik/traefik&type=Date" width="260" alt="traefik/traefik 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#prometheus/prometheus&Date"><img src="https://api.star-history.com/svg?repos=prometheus/prometheus&type=Date" width="260" alt="prometheus/prometheus 的星标历史曲线"></a>
 
-<a href="https://www.star-history.com/#traefik/traefik&Date"><img src="https://api.star-history.com/svg?repos=traefik/traefik&type=Date" width="260" alt="traefik/traefik 的星标历史曲线"></a>
+<a href="https://www.star-history.com/#grafana/grafana&Date"><img src="https://api.star-history.com/svg?repos=grafana/grafana&type=Date" width="260" alt="grafana/grafana 的星标历史曲线"></a>
 
 <a href="https://www.star-history.com/#hashicorp/terraform&Date"><img src="https://api.star-history.com/svg?repos=hashicorp/terraform&type=Date" width="260" alt="hashicorp/terraform 的星标历史曲线"></a>
 
@@ -802,14 +808,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | +1,082 | 36.1 | 80,308 |
-| 2 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | +897 | 29.9 | 68,480 |
-| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | +880 | 29.3 | 127,849 |
-| 4 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | +803 | 26.8 | 78,647 |
-| 5 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | +624 | 20.8 | 39,401 |
-| 6 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | +502 | 16.7 | 66,068 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | +307 | 10.2 | 50,541 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | +131 | 4.4 | 26,019 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | +1,103 | 36.8 | 80,373 |
+| 2 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | +904 | 30.1 | 68,524 |
+| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | +883 | 29.4 | 127,875 |
+| 4 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | +811 | 27.0 | 78,683 |
+| 5 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | +645 | 21.5 | 39,450 |
+| 6 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | +542 | 18.1 | 66,114 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | +332 | 11.1 | 50,580 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | +152 | 5.1 | 26,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -836,14 +842,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | +12,567 | 34.4 | 80,308 |
-| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | +9,820 | 26.9 | 127,849 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | +8,183 | 22.4 | 78,647 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | +7,361 | 20.2 | 68,480 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | +6,230 | 17.1 | 66,068 |
-| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | +3,881 | 10.6 | 50,541 |
-| 7 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | +3,206 | 8.8 | 39,401 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | +1,982 | 5.4 | 26,019 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | +12,599 | 34.5 | 80,373 |
+| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | +9,811 | 26.9 | 127,875 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | +8,181 | 22.4 | 78,683 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | +7,361 | 20.2 | 68,524 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | +6,252 | 17.1 | 66,114 |
+| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | +3,904 | 10.7 | 50,580 |
+| 7 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | +3,231 | 8.9 | 39,450 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | +2,002 | 5.5 | 26,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -870,14 +876,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | 127,849 |
-| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | 80,308 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | 78,647 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | 68,480 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | 66,068 |
-| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | 50,541 |
-| 7 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | 39,401 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | 26,019 |
+| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>容器多了，部署扩容交给它<br>`基础设施` | 127,875 |
+| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>搭网站服务器，HTTPS 自动配好<br>`基础设施` | 80,373 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指标日志链路，放进一个面板<br>`基础设施` | 78,683 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>系统出问题，告警先找到你<br>`基础设施` | 68,524 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>服务多了，流量自动分好<br>`基础设施` | 66,114 |
+| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>云资源写成代码，可审阅、可版本管理<br>`基础设施` | 50,580 |
+| 7 | [docker/compose](https://github.com/docker/compose)<br>多个容器写进一个文件，一起跑<br>`基础设施` | 39,450 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>用熟悉的编程语言管云资源<br>`基础设施` | 26,050 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -908,15 +914,12 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 创建时间（UTC） | 总星标 | 星标/天 |
 |---|---|---|---:|---:|
-| 1 | [nocodehack/animation-engine](https://github.com/nocodehack/animation-engine)<br>Free skill for Claude Code or Codex that makes animated 9:16 Shorts in Python + ModernGL: story, voice with word times, camera, checks. | 2026-12-16<br><sub>4.8 天</sub> | 141 | 29.6 |
-| 2 | [systoai-design/astra-animation](https://github.com/systoai-design/astra-animation)<br>Free agent skill that teaches any model to make cinematic 3D product films: continuous camera, expressive characters, beat-locked motion, original sound, check… | 2026-12-15<br><sub>6.2 天</sub> | 168 | 27.3 |
+| 1 | [nocodehack/animation-engine](https://github.com/nocodehack/animation-engine)<br>Free skill for Claude Code or Codex that makes animated 9:16 Shorts in Python + ModernGL: story, voice with word times, camera, checks. | 2026-12-16<br><sub>5.7 天</sub> | 184 | 32.3 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
 
 <a href="https://www.star-history.com/#nocodehack/animation-engine&Date"><img src="https://api.star-history.com/svg?repos=nocodehack/animation-engine&type=Date" width="260" alt="nocodehack/animation-engine 的星标历史曲线"></a>
-
-<a href="https://www.star-history.com/#systoai-design/astra-animation&Date"><img src="https://api.star-history.com/svg?repos=systoai-design/astra-animation&type=Date" width="260" alt="systoai-design/astra-animation 的星标历史曲线"></a>
 
 </details>
 
@@ -924,13 +927,13 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | +407 | 58.1 | 137,780 |
-| 2 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | +332 | 47.4 | 33,252 |
-| 3 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | +226 | 32.3 | 63,670 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | +201 | 28.7 | 26,661 |
-| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | +111 | 15.9 | 9,990 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | +55 | 7.9 | 43,229 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | +30 | 4.3 | 7,973 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | +443 | 63.3 | 137,879 |
+| 2 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | +280 | 40.0 | 33,279 |
+| 3 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | +225 | 32.1 | 63,690 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | +198 | 28.3 | 26,679 |
+| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | +114 | 16.3 | 10,006 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | +47 | 6.7 | 43,233 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | +30 | 4.3 | 7,977 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>AE 做的动画，直接放进 iOS<br>`设计 / 创意` | +0 | 0.0 | 43 |
 
 <details>
@@ -958,13 +961,13 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | +1,895 | 63.2 | 137,780 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | +1,191 | 39.7 | 63,670 |
-| 3 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | +818 | 27.3 | 26,661 |
-| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | +740 | 24.7 | 33,252 |
-| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | +514 | 17.1 | 9,990 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | +392 | 13.1 | 43,229 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | +151 | 5.0 | 7,973 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | +1,932 | 64.4 | 137,879 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | +1,183 | 39.4 | 63,690 |
+| 3 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | +809 | 27.0 | 26,679 |
+| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | +767 | 25.6 | 33,279 |
+| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | +520 | 17.3 | 10,006 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | +390 | 13.0 | 43,233 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | +152 | 5.1 | 7,977 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>AE 做的动画，直接放进 iOS<br>`设计 / 创意` | +0 | 0.0 | 43 |
 
 <details>
@@ -992,13 +995,13 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | +26,587 | 72.8 | 137,780 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | +21,039 | 57.6 | 63,670 |
-| 3 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | +6,913 | 18.9 | 9,990 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | +6,781 | 18.6 | 26,661 |
-| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | +4,313 | 11.8 | 43,229 |
-| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | +2,131 | 5.8 | 7,973 |
-| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | +1,931 | 5.3 | 33,252 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | +26,627 | 73.0 | 137,879 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | +21,055 | 57.7 | 63,690 |
+| 3 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | +6,919 | 19.0 | 10,006 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | +6,791 | 18.6 | 26,679 |
+| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | +4,315 | 11.8 | 43,233 |
+| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | +2,130 | 5.8 | 7,977 |
+| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | +1,962 | 5.4 | 33,279 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>AE 做的动画，直接放进 iOS<br>`设计 / 创意` | +1 | 0.0 | 43 |
 
 <details>
@@ -1026,13 +1029,13 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | 137,780 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | 63,670 |
-| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | 43,229 |
-| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | 33,252 |
-| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | 26,661 |
-| 6 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | 9,990 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | 7,973 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>打开就画，像在纸上随手画图<br>`设计 / 创意` | 137,879 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>团队一起做设计，用开源平台<br>`设计 / 创意` | 63,690 |
+| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 也有现成组件可挑<br>`设计 / 创意` | 43,233 |
+| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>AE 做的动画，直接放进网页<br>`设计 / 创意` | 33,279 |
+| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>一套图标风格统一，拿来就用<br>`设计 / 创意` | 26,679 |
+| 6 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>画图和白板，一个编辑器搞定<br>`设计 / 创意` | 10,006 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>一整套灵活的图标，人人可用<br>`设计 / 创意` | 7,977 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>AE 做的动画，直接放进 iOS<br>`设计 / 创意` | 43 |
 
 <details>
@@ -1068,14 +1071,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | +294 | 42.0 | 44,204 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | +165 | 23.6 | 51,642 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | +147 | 21.0 | 76,047 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | +85 | 12.1 | 40,840 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | +60 | 8.6 | 34,527 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | +45 | 6.4 | 14,331 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | +25 | 3.6 | 17,463 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | +16 | 2.3 | 13,521 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | +312 | 44.6 | 44,280 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | +176 | 25.1 | 51,695 |
+| 3 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | +164 | 23.4 | 76,084 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | +88 | 12.6 | 40,849 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | +77 | 11.0 | 34,554 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | +49 | 7.0 | 14,339 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | +25 | 3.6 | 17,467 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | +20 | 2.9 | 13,524 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -1102,14 +1105,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | +1,047 | 34.9 | 44,204 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | +670 | 22.3 | 51,642 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | +544 | 18.1 | 76,047 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | +482 | 16.1 | 40,840 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | +388 | 12.9 | 34,527 |
-| 6 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | +150 | 5.0 | 17,463 |
-| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | +148 | 4.9 | 14,331 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | +59 | 2.0 | 13,521 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | +1,091 | 36.4 | 44,280 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | +700 | 23.3 | 51,695 |
+| 3 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | +553 | 18.4 | 76,084 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | +484 | 16.1 | 40,849 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | +398 | 13.3 | 34,554 |
+| 6 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | +151 | 5.0 | 17,467 |
+| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | +150 | 5.0 | 14,339 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | +61 | 2.0 | 13,524 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -1136,14 +1139,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 新增星标 | 星标/天 | 总星标 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | +9,787 | 26.8 | 44,204 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | +7,566 | 20.7 | 51,642 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | +7,414 | 20.3 | 76,047 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | +4,752 | 13.0 | 40,840 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | +3,381 | 9.3 | 34,527 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | +2,463 | 6.7 | 14,331 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | +1,332 | 3.6 | 17,463 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | +837 | 2.3 | 13,521 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | +9,816 | 26.9 | 44,280 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | +7,589 | 20.8 | 51,695 |
+| 3 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | +7,419 | 20.3 | 76,084 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | +4,757 | 13.0 | 40,849 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | +3,388 | 9.3 | 34,554 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | +2,466 | 6.8 | 14,339 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | +1,331 | 3.6 | 17,467 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | +839 | 2.3 | 13,524 |
 
 <details>
 <summary>本榜星标历史曲线</summary>
@@ -1170,14 +1173,14 @@ GitHub Trending 是 GitHub 官方页面；GitHub 涨星榜是独立的开源项�
 
 | # | 项目 | 总星标 |
 |---|---|---:|
-| 1 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | 76,047 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | 51,642 |
-| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | 44,204 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | 40,840 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | 34,527 |
-| 6 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | 17,463 |
-| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | 14,331 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | 13,521 |
+| 1 | [apache/superset](https://github.com/apache/superset)<br>数据看不懂，做成图就明白<br>`数据` | 76,084 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量数据实时分析，用开源的<br>`数据` | 51,695 |
+| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>不搭数据库服务，也能跑 SQL 分析<br>`数据` | 44,280 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表格数据处理快，不用干等<br>`数据` | 40,849 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>系统之间的事件流，交给它来传<br>`数据` | 34,554 |
+| 6 | [apache/arrow](https://github.com/apache/arrow)<br>不同语言之间，数据直接通用<br>`数据` | 17,467 |
+| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>数据转换，照软件工程的做法来<br>`数据` | 14,339 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>在网页里写代码，边写边看结果<br>`数据` | 13,524 |
 
 <details>
 <summary>本榜星标历史曲线</summary>

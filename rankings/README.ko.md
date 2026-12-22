@@ -6,6 +6,7 @@
 
 | 날짜 | 슬롯 | 가져온 시각(UTC) | 신규 1위(7일) | 이번 주 1위 | 이번 달 1위 | 올해 1위 | 스냅샷 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-22T14:40:49Z | Bndrwe/bob (791/일) | stablyai/orca (2,782/일) | stablyai/orca (2,398/일) | deepseek-ai/deepseek-harness (2,279/일) | [2026-12-22/pt-0000](2026-12-22/pt-0000/rankings.ko.md) · [json](2026-12-22/pt-0000/stats.json) |
 | 2026-12-21 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-21T16:22:36Z | walidboulanouar/freefall (5,690/일) | stablyai/orca (2,805/일) | stablyai/orca (2,331/일) | deepseek-ai/deepseek-harness (2,293/일) | [2026-12-21/pt-0000](2026-12-21/pt-0000/rankings.ko.md) · [json](2026-12-21/pt-0000/stats.json) |
 | 2026-12-20 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-20T12:55:54Z | walidboulanouar/freefall (6,348/일) | stablyai/orca (2,775/일) | stablyai/orca (2,269/일) | deepseek-ai/deepseek-harness (2,308/일) | [2026-12-20/pt-0000](2026-12-20/pt-0000/rankings.ko.md) · [json](2026-12-20/pt-0000/stats.json) |
 | 2026-12-19 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-19T12:50:37Z | walidboulanouar/freefall (7,145/일) | stablyai/orca (2,724/일) | stablyai/orca (2,230/일) | deepseek-ai/deepseek-harness (2,323/일) | [2026-12-19/pt-0000](2026-12-19/pt-0000/rankings.ko.md) · [json](2026-12-19/pt-0000/stats.json) |
