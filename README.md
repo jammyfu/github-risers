@@ -8,7 +8,7 @@
 
 Trending GitHub repos ranked by star growth (stars gained per day), not total stars: AI first, then developer tools, security, web, infrastructure, design and data.
 
-Data from 2026-12-23 14:27 UTC. Updated daily.
+Data from 2026-12-24 14:28 UTC. Updated daily.
 
 **Live boards:** [Website](https://jammyfu.github.io/github-risers/) · [Latest snapshot](latest/rankings.md)
 
@@ -24,13 +24,13 @@ Data from 2026-12-23 14:27 UTC. Updated daily.
 
 | Category | #1 new (7 days) | #1 this week | #1 this month | #1 this year | #1 total stars |
 |---|---|---|---|---|---|
-| **[AI](#ai)** ★ primary | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>710/day | [stablyai/orca](https://github.com/stablyai/orca)<br>2,769/day | [stablyai/orca](https://github.com/stablyai/orca)<br>2,452/day | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>2,265/day | [morluto/rea](https://github.com/morluto/rea)<br>508,565 ★ |
-| **[Developer Tools](#developer-tools)** | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>125/day | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.7/day | [zed-industries/zed](https://github.com/zed-industries/zed)<br>73.5/day | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.7/day | [oven-sh/bun](https://github.com/oven-sh/bun)<br>97,601 ★ |
-| **[Security](#security)** | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>41.3/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>149/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>57.8/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>31.8/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>41,306 ★ |
-| **[Web / Frontend](#web--frontend)** | [charles-grove/grove](https://github.com/charles-grove/grove)<br>108/day | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>101/day | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>93.0/day | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>82.5/day | [facebook/react](https://github.com/facebook/react)<br>251,609 ★ |
-| **[Infrastructure](#infrastructure)** | [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint)<br>20.0/day | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>39.6/day | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>36.9/day | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>34.6/day | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>127,896 ★ |
-| **[Design / Creative](#design--creative)** | [nocodehack/animation-engine](https://github.com/nocodehack/animation-engine)<br>33.8/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>63.6/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>64.6/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>73.0/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>137,928 ★ |
-| **[Data](#data)** | n/a | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>45.4/day | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>37.3/day | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>27.0/day | [apache/superset](https://github.com/apache/superset)<br>76,095 ★ |
+| **[AI](#ai)** ★ primary | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>652/day | [stablyai/orca](https://github.com/stablyai/orca)<br>2,768/day | [stablyai/orca](https://github.com/stablyai/orca)<br>2,503/day | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>2,252/day | [morluto/rea](https://github.com/morluto/rea)<br>509,566 ★ |
+| **[Developer Tools](#developer-tools)** | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>450/day | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.9/day | [zed-industries/zed](https://github.com/zed-industries/zed)<br>74.4/day | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.8/day | [zed-industries/zed](https://github.com/zed-industries/zed)<br>97,545 ★ |
+| **[Security](#security)** | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>33.5/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>109/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>57.9/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>31.9/day | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>41,351 ★ |
+| **[Web / Frontend](#web--frontend)** | [charles-grove/grove](https://github.com/charles-grove/grove)<br>93.0/day | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>99.4/day | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>93.0/day | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>82.6/day | [facebook/react](https://github.com/facebook/react)<br>251,527 ★ |
+| **[Infrastructure](#infrastructure)** | [wmcparla/dragoman](https://github.com/wmcparla/dragoman)<br>39.5/day | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>38.4/day | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>36.3/day | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>34.6/day | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>127,810 ★ |
+| **[Design / Creative](#design--creative)** | [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove)<br>61.7/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>67.9/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>65.5/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>73.0/day | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>138,006 ★ |
+| **[Data](#data)** | n/a | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>48.1/day | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>38.3/day | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>27.1/day | [apache/superset](https://github.com/apache/superset)<br>76,108 ★ |
 
 Each board shows the top 10 here. The full top-20 lists are in [latest/rankings.md](latest/rankings.md).
 
@@ -66,39 +66,39 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. | 2026-12-18<br><sub>4.7 d</sub> | 3,356 | 709.5 |
-| 2 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)<br>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;… | 2026-12-19<br><sub>3.7 d</sub> | 1,755 | 472.1 |
-| 3 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone)<br>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes… | 2026-12-20<br><sub>2.9 d</sub> | 928 | 319.0 |
-| 4 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup)<br>Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default… | 2026-12-17<br><sub>6.4 d</sub> | 1,374 | 214.1 |
-| 5 | [xuliang2024/lowb](https://github.com/xuliang2024/lowb)<br>AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent… | 2026-12-16<br><sub>7.0 d</sub> | 1,069 | 153.0 |
-| 6 | [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)<br>Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linu… | 2026-12-18<br><sub>5.6 d</sub> | 684 | 122.8 |
-| 7 | [zhu-j-faceonlive/Chotu-TTS](https://github.com/zhu-j-faceonlive/Chotu-TTS)<br>One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for… | 2026-12-20<br><sub>3.3 d</sub> | 402 | 122.3 |
-| 8 | [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)<br>A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval… | 2026-12-20<br><sub>3.1 d</sub> | 373 | 120.9 |
-| 9 | [khang99kl/orca](https://github.com/khang99kl/orca)<br>orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view. | 2026-12-18<br><sub>4.8 d</sub> | 512 | 107.5 |
-| 10 | [vunokfertoas/artex](https://github.com/vunokfertoas/artex)<br>artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy. | 2026-12-18<br><sub>4.8 d</sub> | 512 | 107.5 |
+| 1 | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. | 2026-12-18<br><sub>5.7 d</sub> | 3,737 | 652.1 |
+| 2 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia)<br>deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | 2026-12-23<br><sub>1.0 d</sub> | 551 | 551.0 |
+| 3 | [ABurakk/paywall-expert](https://github.com/ABurakk/paywall-expert)<br>Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. | 2026-12-24<br><sub>1.0 d</sub> | 518 | 518.0 |
+| 4 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)<br>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;… | 2026-12-19<br><sub>4.7 d</sub> | 1,790 | 379.4 |
+| 5 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax)<br>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | 2026-12-22<br><sub>1.6 d</sub> | 594 | 363.8 |
+| 6 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone)<br>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes… | 2026-12-20<br><sub>3.9 d</sub> | 1,064 | 272.1 |
+| 7 | [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia)<br>DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 | 2026-12-23<br><sub>1.0 d</sub> | 254 | 254.0 |
+| 8 | [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)<br>A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval… | 2026-12-20<br><sub>4.1 d</sub> | 705 | 172.5 |
+| 9 | [OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot)<br>Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. | 2026-12-22<br><sub>1.7 d</sub> | 247 | 146.9 |
+| 10 | [nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk)<br>Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español) | 2026-12-22<br><sub>2.2 d</sub> | 291 | 134.3 |
 
 <details>
 <summary>Star history charts for this board</summary>
 
 <a href="https://www.star-history.com/#Bndrwe/bob&Date"><img src="https://api.star-history.com/svg?repos=Bndrwe/bob&type=Date" width="260" alt="star history Bndrwe/bob"></a>
 
+<a href="https://www.star-history.com/#zeeekh35k/deepseek-pojia&Date"><img src="https://api.star-history.com/svg?repos=zeeekh35k/deepseek-pojia&type=Date" width="260" alt="star history zeeekh35k/deepseek-pojia"></a>
+
+<a href="https://www.star-history.com/#ABurakk/paywall-expert&Date"><img src="https://api.star-history.com/svg?repos=ABurakk/paywall-expert&type=Date" width="260" alt="star history ABurakk/paywall-expert"></a>
+
 <a href="https://www.star-history.com/#Sudhendra/pretrain-index&Date"><img src="https://api.star-history.com/svg?repos=Sudhendra/pretrain-index&type=Date" width="260" alt="star history Sudhendra/pretrain-index"></a>
+
+<a href="https://www.star-history.com/#erfanzar/inferrax&Date"><img src="https://api.star-history.com/svg?repos=erfanzar/inferrax&type=Date" width="260" alt="star history erfanzar/inferrax"></a>
 
 <a href="https://www.star-history.com/#qybaihe/skyphone&Date"><img src="https://api.star-history.com/svg?repos=qybaihe/skyphone&type=Date" width="260" alt="star history qybaihe/skyphone"></a>
 
-<a href="https://www.star-history.com/#web-casa/divemakeup&Date"><img src="https://api.star-history.com/svg?repos=web-casa/divemakeup&type=Date" width="260" alt="star history web-casa/divemakeup"></a>
-
-<a href="https://www.star-history.com/#xuliang2024/lowb&Date"><img src="https://api.star-history.com/svg?repos=xuliang2024/lowb&type=Date" width="260" alt="star history xuliang2024/lowb"></a>
-
-<a href="https://www.star-history.com/#JoasASantos/artex-arsenal-kit&Date"><img src="https://api.star-history.com/svg?repos=JoasASantos/artex-arsenal-kit&type=Date" width="260" alt="star history JoasASantos/artex-arsenal-kit"></a>
-
-<a href="https://www.star-history.com/#zhu-j-faceonlive/Chotu-TTS&Date"><img src="https://api.star-history.com/svg?repos=zhu-j-faceonlive/Chotu-TTS&type=Date" width="260" alt="star history zhu-j-faceonlive/Chotu-TTS"></a>
+<a href="https://www.star-history.com/#bharinosha/deepseek-harness-pojia&Date"><img src="https://api.star-history.com/svg?repos=bharinosha/deepseek-harness-pojia&type=Date" width="260" alt="star history bharinosha/deepseek-harness-pojia"></a>
 
 <a href="https://www.star-history.com/#thom-heinrich/piratecontextprotocol&Date"><img src="https://api.star-history.com/svg?repos=thom-heinrich/piratecontextprotocol&type=Date" width="260" alt="star history thom-heinrich/piratecontextprotocol"></a>
 
-<a href="https://www.star-history.com/#khang99kl/orca&Date"><img src="https://api.star-history.com/svg?repos=khang99kl/orca&type=Date" width="260" alt="star history khang99kl/orca"></a>
+<a href="https://www.star-history.com/#OnlyTerp/TerpPilot&Date"><img src="https://api.star-history.com/svg?repos=OnlyTerp/TerpPilot&type=Date" width="260" alt="star history OnlyTerp/TerpPilot"></a>
 
-<a href="https://www.star-history.com/#vunokfertoas/artex&Date"><img src="https://api.star-history.com/svg?repos=vunokfertoas/artex&type=Date" width="260" alt="star history vunokfertoas/artex"></a>
+<a href="https://www.star-history.com/#nyosegawa/muse-talk&Date"><img src="https://api.star-history.com/svg?repos=nyosegawa/muse-talk&type=Date" width="260" alt="star history nyosegawa/muse-talk"></a>
 
 </details>
 
@@ -106,16 +106,16 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | +19,386 | 2,769.4 | 207,103 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | +7,703 | 1,100.4 | 508,565 |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>Can't edit video? Write it like a web page<br>`AI` | +5,124 | 732.0 | 112,640 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | +4,527 | 646.7 | 218,646 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | +3,688 | 526.9 | 327,251 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>UIs built by AI that look professionally designed<br>`AI` | +3,591 | 513.0 | 168,071 |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | +3,543 | 506.1 | 299,136 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>Stop AI from making every page look the same<br>`AI` | +2,961 | 423.0 | 132,724 |
-| 9 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>Too big to read? Start with this map of the code<br>`AI` | +2,787 | 398.1 | 164,254 |
-| 10 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>An AI helper that gets better the more you use it<br>`AI` | +2,664 | 380.6 | 275,647 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | +19,373 | 2,767.6 | 210,016 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | +7,540 | 1,077.1 | 509,566 |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>UIs built by AI that look professionally designed<br>`AI` | +4,369 | 624.1 | 169,349 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | +4,293 | 613.3 | 219,155 |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>Can't edit video? Write it like a web page<br>`AI` | +4,058 | 579.7 | 113,259 |
+| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | +3,848 | 549.7 | 327,702 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | +3,539 | 505.6 | 299,723 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>Stop AI from making every page look the same<br>`AI` | +3,086 | 440.9 | 133,142 |
+| 9 | [anthropics/skills](https://github.com/anthropics/skills)<br>Learn to write Claude skills from the official examples<br>`AI` | +2,730 | 390.0 | 211,597 |
+| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>Too big to read? Start with this map of the code<br>`AI` | +2,717 | 388.1 | 164,578 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -124,21 +124,21 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 <a href="https://www.star-history.com/#morluto/rea&Date"><img src="https://api.star-history.com/svg?repos=morluto/rea&type=Date" width="260" alt="star history morluto/rea"></a>
 
-<a href="https://www.star-history.com/#heygen-com/hyperframes&Date"><img src="https://api.star-history.com/svg?repos=heygen-com/hyperframes&type=Date" width="260" alt="star history heygen-com/hyperframes"></a>
+<a href="https://www.star-history.com/#nextlevelbuilder/ui-ux-pro-max-skill&Date"><img src="https://api.star-history.com/svg?repos=nextlevelbuilder/ui-ux-pro-max-skill&type=Date" width="260" alt="star history nextlevelbuilder/ui-ux-pro-max-skill"></a>
 
 <a href="https://www.star-history.com/#DietrichGebert/ponytail&Date"><img src="https://api.star-history.com/svg?repos=DietrichGebert/ponytail&type=Date" width="260" alt="star history DietrichGebert/ponytail"></a>
 
-<a href="https://www.star-history.com/#affaan-m/ECC&Date"><img src="https://api.star-history.com/svg?repos=affaan-m/ECC&type=Date" width="260" alt="star history affaan-m/ECC"></a>
+<a href="https://www.star-history.com/#heygen-com/hyperframes&Date"><img src="https://api.star-history.com/svg?repos=heygen-com/hyperframes&type=Date" width="260" alt="star history heygen-com/hyperframes"></a>
 
-<a href="https://www.star-history.com/#nextlevelbuilder/ui-ux-pro-max-skill&Date"><img src="https://api.star-history.com/svg?repos=nextlevelbuilder/ui-ux-pro-max-skill&type=Date" width="260" alt="star history nextlevelbuilder/ui-ux-pro-max-skill"></a>
+<a href="https://www.star-history.com/#affaan-m/ECC&Date"><img src="https://api.star-history.com/svg?repos=affaan-m/ECC&type=Date" width="260" alt="star history affaan-m/ECC"></a>
 
 <a href="https://www.star-history.com/#deepseek-ai/deepseek-harness&Date"><img src="https://api.star-history.com/svg?repos=deepseek-ai/deepseek-harness&type=Date" width="260" alt="star history deepseek-ai/deepseek-harness"></a>
 
 <a href="https://www.star-history.com/#Leonxlnx/taste-skill&Date"><img src="https://api.star-history.com/svg?repos=Leonxlnx/taste-skill&type=Date" width="260" alt="star history Leonxlnx/taste-skill"></a>
 
-<a href="https://www.star-history.com/#Graphify-Labs/graphify&Date"><img src="https://api.star-history.com/svg?repos=Graphify-Labs/graphify&type=Date" width="260" alt="star history Graphify-Labs/graphify"></a>
+<a href="https://www.star-history.com/#anthropics/skills&Date"><img src="https://api.star-history.com/svg?repos=anthropics/skills&type=Date" width="260" alt="star history anthropics/skills"></a>
 
-<a href="https://www.star-history.com/#NousResearch/hermes-agent&Date"><img src="https://api.star-history.com/svg?repos=NousResearch/hermes-agent&type=Date" width="260" alt="star history NousResearch/hermes-agent"></a>
+<a href="https://www.star-history.com/#Graphify-Labs/graphify&Date"><img src="https://api.star-history.com/svg?repos=Graphify-Labs/graphify&type=Date" width="260" alt="star history Graphify-Labs/graphify"></a>
 
 </details>
 
@@ -146,16 +146,16 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | +73,552 | 2,451.7 | 207,103 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | +35,507 | 1,183.6 | 508,565 |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>Can't edit video? Write it like a web page<br>`AI` | +24,357 | 811.9 | 112,640 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | +22,177 | 739.2 | 218,646 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | +19,032 | 634.4 | 327,251 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>UIs built by AI that look professionally designed<br>`AI` | +15,267 | 508.9 | 168,071 |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | +14,380 | 479.3 | 299,136 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>Stop AI from making every page look the same<br>`AI` | +12,784 | 426.1 | 132,724 |
-| 9 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br>One AI hunts security holes, a fresh AI verifies each<br>`AI` | +12,783 | 426.1 | 89,781 |
-| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>Too big to read? Start with this map of the code<br>`AI` | +12,465 | 415.5 | 164,254 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | +75,080 | 2,502.7 | 210,016 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | +35,041 | 1,168.0 | 509,566 |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>Can't edit video? Write it like a web page<br>`AI` | +24,356 | 811.9 | 113,259 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | +22,084 | 736.1 | 219,155 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | +19,020 | 634.0 | 327,702 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>UIs built by AI that look professionally designed<br>`AI` | +16,038 | 534.6 | 169,349 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | +14,436 | 481.2 | 299,723 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>Stop AI from making every page look the same<br>`AI` | +12,740 | 424.7 | 133,142 |
+| 9 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br>One AI hunts security holes, a fresh AI verifies each<br>`AI` | +12,551 | 418.4 | 89,995 |
+| 10 | [anthropics/skills](https://github.com/anthropics/skills)<br>Learn to write Claude skills from the official examples<br>`AI` | +12,363 | 412.1 | 211,597 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -178,7 +178,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 <a href="https://www.star-history.com/#cloudflare/security-audit-skill&Date"><img src="https://api.star-history.com/svg?repos=cloudflare/security-audit-skill&type=Date" width="260" alt="star history cloudflare/security-audit-skill"></a>
 
-<a href="https://www.star-history.com/#Graphify-Labs/graphify&Date"><img src="https://api.star-history.com/svg?repos=Graphify-Labs/graphify&type=Date" width="260" alt="star history Graphify-Labs/graphify"></a>
+<a href="https://www.star-history.com/#anthropics/skills&Date"><img src="https://api.star-history.com/svg?repos=anthropics/skills&type=Date" width="260" alt="star history anthropics/skills"></a>
 
 </details>
 
@@ -186,16 +186,16 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | +298,966 | 2,264.9 †<br><sub>÷132d</sub> | 299,136 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | +508,227 | 2,008.8 †<br><sub>÷253d</sub> | 508,565 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | +218,491 | 1,126.2 †<br><sub>÷194d</sub> | 218,646 |
-| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>An AI assistant that gets things done, on your own devices<br>`AI` | +396,198 | 1,085.5 | 396,658 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | +327,044 | 964.7 †<br><sub>÷339d</sub> | 327,251 |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>An AI helper that gets better the more you use it<br>`AI` | +275,565 | 755.0 | 275,647 |
-| 7 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | +206,113 | 733.5 †<br><sub>÷281d</sub> | 207,103 |
-| 8 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>Too big to read? Start with this map of the code<br>`AI` | +164,149 | 621.8 †<br><sub>÷264d</sub> | 164,254 |
-| 9 | [yetone/magpie](https://github.com/yetone/magpie)<br>Swap models in your coding AI; quota runs out, it carries on<br>`AI` | +51,469 | 565.6 †<br><sub>÷91d</sub> | 51,576 |
-| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>An open-source AI that writes code in your terminal<br>`AI` | +195,878 | 536.7 | 235,519 |
+| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | +299,525 | 2,252.1 †<br><sub>÷133d</sub> | 299,723 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | +509,249 | 2,004.9 †<br><sub>÷254d</sub> | 509,566 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | +219,003 | 1,123.1 †<br><sub>÷195d</sub> | 219,155 |
+| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>An AI assistant that gets things done, on your own devices<br>`AI` | +396,240 | 1,085.6 | 396,717 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | +327,592 | 963.5 †<br><sub>÷340d</sub> | 327,702 |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>An AI helper that gets better the more you use it<br>`AI` | +275,812 | 755.6 | 275,892 |
+| 7 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | +209,050 | 741.3 †<br><sub>÷282d</sub> | 210,016 |
+| 8 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>Too big to read? Start with this map of the code<br>`AI` | +164,458 | 620.6 †<br><sub>÷265d</sub> | 164,578 |
+| 9 | [yetone/magpie](https://github.com/yetone/magpie)<br>Swap models in your coding AI; quota runs out, it carries on<br>`AI` | +51,765 | 562.7 †<br><sub>÷92d</sub> | 51,898 |
+| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>An open-source AI that writes code in your terminal<br>`AI` | +195,829 | 536.5 | 235,885 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -228,16 +228,16 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Total stars |
 |---|---|---:|
-| 1 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | 508,565 |
-| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>An AI assistant that gets things done, on your own devices<br>`AI` | 396,658 |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | 327,251 |
-| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | 299,136 |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>An AI helper that gets better the more you use it<br>`AI` | 275,647 |
-| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>An open-source AI that writes code in your terminal<br>`AI` | 235,519 |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | 218,646 |
-| 8 | [anthropics/skills](https://github.com/anthropics/skills)<br>Learn to write Claude skills from the official examples<br>`AI` | 211,165 |
-| 9 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | 207,103 |
-| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>UIs built by AI that look professionally designed<br>`AI` | 168,071 |
+| 1 | [morluto/rea](https://github.com/morluto/rea)<br>Let AI clone any software for you<br>`AI` | 509,566 |
+| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>An AI assistant that gets things done, on your own devices<br>`AI` | 396,717 |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>Give your coding AI memory, skills and safety checks<br>`AI` | 327,702 |
+| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>Pick plugins and build the agent you want<br>`AI` | 299,723 |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>An AI helper that gets better the more you use it<br>`AI` | 275,892 |
+| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>An open-source AI that writes code in your terminal<br>`AI` | 235,885 |
+| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>Less filler code from AI, the needed code done right<br>`AI` | 219,155 |
+| 8 | [anthropics/skills](https://github.com/anthropics/skills)<br>Learn to write Claude skills from the official examples<br>`AI` | 211,597 |
+| 9 | [stablyai/orca](https://github.com/stablyai/orca)<br>Several AIs write at once, see which one works best<br>`AI` | 210,016 |
+| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>UIs built by AI that look professionally designed<br>`AI` | 169,349 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -272,23 +272,22 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | 2026-12-22<br><sub>1.6 d</sub> | 199 | 124.9 |
-| 2 | [leofrichudde/DevNest](https://github.com/leofrichudde/DevNest)<br>A Windows workspace for local projects, npm services, Git and GitHub. Built with Rust, Tauri and React. | 2026-12-22<br><sub>1.1 d</sub> | 136 | 121.4 |
-| 3 | [hawerjamon/ai-character](https://github.com/hawerjamon/ai-character)<br>Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSO… | 2026-12-20<br><sub>2.7 d</sub> | 175 | 64.2 |
-| 4 | [chen9965/skillblock](https://github.com/chen9965/skillblock)<br>Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key… | 2026-12-17<br><sub>5.9 d</sub> | 254 | 43.2 |
-| 5 | [erkamyaman/rustify](https://github.com/erkamyaman/rustify)<br>Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything. | 2026-12-17<br><sub>5.8 d</sub> | 230 | 39.6 |
-| 6 | [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb)<br>ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30… | 2026-12-20<br><sub>3.5 d</sub> | 101 | 29.1 |
-| 7 | [hamamama-git/ph-downloader](https://github.com/hamamama-git/ph-downloader)<br>Queue video URLs to save clips offline and track playlists in the app | 2026-12-18<br><sub>4.8 d</sub> | 133 | 27.7 |
-| 8 | [aymanjuicha06-prog/raid-shadow-legends-trainer](https://github.com/aymanjuicha06-prog/raid-shadow-legends-trainer)<br>Raid Shadow Legends Trainer raises attack damage and resets cooldowns—speed up dungeon clears. | 2026-12-18<br><sub>4.8 d</sub> | 133 | 27.5 |
-| 9 | [PyModel/agy-fast-rs](https://github.com/PyModel/agy-fast-rs)<br>Pure-Rust MCP server and plugin for Google Antigravity (App, IDE, agy CLI). Batches searches, edits, reads and checks into fewer calls. Benchmarked: outlines u… | 2026-12-18<br><sub>4.9 d</sub> | 130 | 26.3 |
-| 10 | [e2sy/arcode-opensource](https://github.com/e2sy/arcode-opensource)<br>Arcode desktop workspace - gate-free open-source release. No license key, no activation, no trial. | 2026-12-21<br><sub>2.4 d</sub> | 200 | 83.6 |
+| 1 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | 2026-12-22<br><sub>2.6 d</sub> | 1,168 | 450.3 |
+| 2 | [ehmo/imsg](https://github.com/ehmo/imsg)<br>Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparenc… | 2026-12-20<br><sub>4.3 d</sub> | 370 | 85.7 |
+| 3 | [ftooling/fcode](https://github.com/ftooling/fcode)<br>Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | 2026-12-17<br><sub>6.8 d</sub> | 354 | 52.5 |
+| 4 | [hawerjamon/ai-character](https://github.com/hawerjamon/ai-character)<br>Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSO… | 2026-12-20<br><sub>3.7 d</sub> | 176 | 47.2 |
+| 5 | [chen9965/skillblock](https://github.com/chen9965/skillblock)<br>Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key… | 2026-12-17<br><sub>6.9 d</sub> | 255 | 37.1 |
+| 6 | [erkamyaman/rustify](https://github.com/erkamyaman/rustify)<br>Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything. | 2026-12-17<br><sub>6.8 d</sub> | 239 | 35.1 |
+| 7 | [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit)<br>Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no depen… | 2026-12-21<br><sub>2.8 d</sub> | 244 | 86.2 |
 
 <details>
 <summary>Star history charts for this board</summary>
 
 <a href="https://www.star-history.com/#khang99kl/ai-pentest&Date"><img src="https://api.star-history.com/svg?repos=khang99kl/ai-pentest&type=Date" width="260" alt="star history khang99kl/ai-pentest"></a>
 
-<a href="https://www.star-history.com/#leofrichudde/DevNest&Date"><img src="https://api.star-history.com/svg?repos=leofrichudde/DevNest&type=Date" width="260" alt="star history leofrichudde/DevNest"></a>
+<a href="https://www.star-history.com/#ehmo/imsg&Date"><img src="https://api.star-history.com/svg?repos=ehmo/imsg&type=Date" width="260" alt="star history ehmo/imsg"></a>
+
+<a href="https://www.star-history.com/#ftooling/fcode&Date"><img src="https://api.star-history.com/svg?repos=ftooling/fcode&type=Date" width="260" alt="star history ftooling/fcode"></a>
 
 <a href="https://www.star-history.com/#hawerjamon/ai-character&Date"><img src="https://api.star-history.com/svg?repos=hawerjamon/ai-character&type=Date" width="260" alt="star history hawerjamon/ai-character"></a>
 
@@ -296,15 +295,7 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 <a href="https://www.star-history.com/#erkamyaman/rustify&Date"><img src="https://api.star-history.com/svg?repos=erkamyaman/rustify&type=Date" width="260" alt="star history erkamyaman/rustify"></a>
 
-<a href="https://www.star-history.com/#bizbox-asia/box-adb&Date"><img src="https://api.star-history.com/svg?repos=bizbox-asia/box-adb&type=Date" width="260" alt="star history bizbox-asia/box-adb"></a>
-
-<a href="https://www.star-history.com/#hamamama-git/ph-downloader&Date"><img src="https://api.star-history.com/svg?repos=hamamama-git/ph-downloader&type=Date" width="260" alt="star history hamamama-git/ph-downloader"></a>
-
-<a href="https://www.star-history.com/#aymanjuicha06-prog/raid-shadow-legends-trainer&Date"><img src="https://api.star-history.com/svg?repos=aymanjuicha06-prog/raid-shadow-legends-trainer&type=Date" width="260" alt="star history aymanjuicha06-prog/raid-shadow-legends-trainer"></a>
-
-<a href="https://www.star-history.com/#PyModel/agy-fast-rs&Date"><img src="https://api.star-history.com/svg?repos=PyModel/agy-fast-rs&type=Date" width="260" alt="star history PyModel/agy-fast-rs"></a>
-
-<a href="https://www.star-history.com/#e2sy/arcode-opensource&Date"><img src="https://api.star-history.com/svg?repos=e2sy/arcode-opensource&type=Date" width="260" alt="star history e2sy/arcode-opensource"></a>
+<a href="https://www.star-history.com/#abdelrahmanwesamgad/agentaudit&Date"><img src="https://api.star-history.com/svg?repos=abdelrahmanwesamgad/agentaudit&type=Date" width="260" alt="star history abdelrahmanwesamgad/agentaudit"></a>
 
 </details>
 
@@ -312,14 +303,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | +530 | 75.7 | 97,474 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | +414 | 59.1 | 93,685 |
-| 3 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | +335 | 47.9 | 97,601 |
-| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | +297 | 42.4 | 71,310 |
-| 5 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | +233 | 33.3 | 37,327 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | +199 | 28.4 | 47,750 |
-| 7 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | +146 | 20.9 | 26,511 |
-| 8 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | +127 | 18.1 | 47,392 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | +531 | 75.9 | 97,545 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | +445 | 63.6 | 93,760 |
+| 3 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | +355 | 50.7 | 97,503 |
+| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | +306 | 43.7 | 71,215 |
+| 5 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | +247 | 35.3 | 37,366 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | +203 | 29.0 | 47,773 |
+| 7 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | +151 | 21.6 | 26,529 |
+| 8 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | +134 | 19.1 | 47,407 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -346,14 +337,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | +2,206 | 73.5 | 97,474 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | +1,339 | 44.6 | 93,685 |
-| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | +1,247 | 41.6 | 71,310 |
-| 4 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | +986 | 32.9 | 37,327 |
-| 5 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | +966 | 32.2 | 97,601 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | +697 | 23.2 | 47,750 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | +524 | 17.5 | 47,392 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | +397 | 13.2 | 26,511 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | +2,231 | 74.4 | 97,545 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | +1,393 | 46.4 | 93,760 |
+| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | +1,115 | 37.2 | 71,215 |
+| 4 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | +994 | 33.1 | 37,366 |
+| 5 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | +859 | 28.6 | 97,503 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | +702 | 23.4 | 47,773 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | +534 | 17.8 | 47,407 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | +404 | 13.5 | 26,529 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -380,14 +371,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | +27,648 | 75.7 | 97,474 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | +19,714 | 54.0 | 93,685 |
-| 3 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | +15,450 | 42.3 | 37,327 |
-| 4 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | +14,222 | 39.0 | 97,601 |
-| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | +13,735 | 37.6 | 71,310 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | +6,675 | 18.3 | 47,750 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | +6,308 | 17.3 | 47,392 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | +4,243 | 11.6 | 26,511 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | +27,657 | 75.8 | 97,545 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | +19,720 | 54.0 | 93,760 |
+| 3 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | +15,448 | 42.3 | 37,366 |
+| 4 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | +14,078 | 38.6 | 97,503 |
+| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | +13,620 | 37.3 | 71,215 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | +6,694 | 18.3 | 47,773 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | +6,307 | 17.3 | 47,407 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | +4,249 | 11.6 | 26,529 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -414,21 +405,21 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Total stars |
 |---|---|---:|
-| 1 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | 97,601 |
-| 2 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | 97,474 |
-| 3 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | 93,685 |
-| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | 71,310 |
-| 5 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | 47,750 |
-| 6 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | 47,392 |
-| 7 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | 37,327 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | 26,511 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>Opens fast, and you can code together with others<br>`Developer Tools` | 97,545 |
+| 2 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>Run, bundle, test, install: one tool does it all<br>`Developer Tools` | 97,503 |
+| 3 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Install Python packages without the wait<br>`Developer Tools` | 93,760 |
+| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>Search a whole folder for text, faster than grep<br>`Developer Tools` | 71,215 |
+| 5 | [cli/cli](https://github.com/cli/cli)<br>Handle GitHub from the command line, no browser<br>`Developer Tools` | 47,773 |
+| 6 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>A text editor with language server and highlighting built in<br>`Developer Tools` | 47,407 |
+| 7 | [jdx/mise](https://github.com/jdx/mise)<br>Dev tools, env variables and tasks, in one tool<br>`Developer Tools` | 37,366 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Format and check web code with one tool<br>`Developer Tools` | 26,529 |
 
 <details>
 <summary>Star history charts for this board</summary>
 
-<a href="https://www.star-history.com/#oven-sh/bun&Date"><img src="https://api.star-history.com/svg?repos=oven-sh/bun&type=Date" width="260" alt="star history oven-sh/bun"></a>
-
 <a href="https://www.star-history.com/#zed-industries/zed&Date"><img src="https://api.star-history.com/svg?repos=zed-industries/zed&type=Date" width="260" alt="star history zed-industries/zed"></a>
+
+<a href="https://www.star-history.com/#oven-sh/bun&Date"><img src="https://api.star-history.com/svg?repos=oven-sh/bun&type=Date" width="260" alt="star history oven-sh/bun"></a>
 
 <a href="https://www.star-history.com/#astral-sh/uv&Date"><img src="https://api.star-history.com/svg?repos=astral-sh/uv&type=Date" width="260" alt="star history astral-sh/uv"></a>
 
@@ -452,12 +443,15 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui） | 2026-12-19<br><sub>4.3 d</sub> | 177 | 41.3 |
+| 1 | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui） | 2026-12-19<br><sub>5.3 d</sub> | 177 | 33.5 |
+| 2 | [Seren0721/FE](https://github.com/Seren0721/FE)<br>FE (Fuck Everything) — 纯 Rust 编写的 Android APK 静态逆向、反编译、SAST 安全审计与重打包工作台（CLI · MCP · 桌面端 GUI，零 JVM / 零 Android SDK） | 2026-12-18<br><sub>6.2 d</sub> | 102 | 16.4 |
 
 <details>
 <summary>Star history charts for this board</summary>
 
 <a href="https://www.star-history.com/#kamalyes/ransom-guard&Date"><img src="https://api.star-history.com/svg?repos=kamalyes/ransom-guard&type=Date" width="260" alt="star history kamalyes/ransom-guard"></a>
+
+<a href="https://www.star-history.com/#Seren0721/FE&Date"><img src="https://api.star-history.com/svg?repos=Seren0721/FE&type=Date" width="260" alt="star history Seren0721/FE"></a>
 
 </details>
 
@@ -465,14 +459,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | +1,041 | 148.7 | 41,306 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | +171 | 24.4 | 33,981 |
-| 3 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | +116 | 16.6 | 34,603 |
-| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | +84 | 12.0 | 18,438 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | +77 | 11.0 | 11,864 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | +59 | 8.4 | 13,525 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | +40 | 5.7 | 9,742 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Scan your Go code for security problems<br>`Security` | +13 | 1.9 | 9,052 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | +761 | 108.7 | 41,351 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | +173 | 24.7 | 34,005 |
+| 3 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | +115 | 16.4 | 34,621 |
+| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | +103 | 14.7 | 18,473 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | +71 | 10.1 | 11,874 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | +66 | 9.4 | 13,536 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | +45 | 6.4 | 9,745 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Scan your Go code for security problems<br>`Security` | +11 | 1.6 | 9,052 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -499,13 +493,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | +1,733 | 57.8 | 41,306 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | +831 | 27.7 | 33,981 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | +557 | 18.6 | 18,438 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | +463 | 15.4 | 34,603 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | +283 | 9.4 | 11,864 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | +219 | 7.3 | 13,525 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | +146 | 4.9 | 9,742 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | +1,737 | 57.9 | 41,351 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | +826 | 27.5 | 34,005 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | +571 | 19.0 | 18,473 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | +469 | 15.6 | 34,621 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | +282 | 9.4 | 11,874 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | +215 | 7.2 | 13,536 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | +145 | 4.8 | 9,745 |
 | 8 | [securego/gosec](https://github.com/securego/gosec)<br>Scan your Go code for security problems<br>`Security` | +45 | 1.5 | 9,052 |
 
 <details>
@@ -533,14 +527,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | +11,623 | 31.8 | 41,306 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | +8,185 | 22.4 | 33,981 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | +4,940 | 13.5 | 18,438 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | +3,938 | 10.8 | 34,603 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | +3,735 | 10.2 | 11,864 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | +2,420 | 6.6 | 13,525 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | +1,304 | 3.6 | 9,742 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Scan your Go code for security problems<br>`Security` | +548 | 1.5 | 9,052 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | +11,655 | 31.9 | 41,351 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | +8,171 | 22.4 | 34,005 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | +4,962 | 13.6 | 18,473 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | +3,950 | 10.8 | 34,621 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | +3,741 | 10.2 | 11,874 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | +2,423 | 6.6 | 13,536 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | +1,308 | 3.6 | 9,745 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Scan your Go code for security problems<br>`Security` | +550 | 1.5 | 9,052 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -567,13 +561,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Total stars |
 |---|---|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | 41,306 |
-| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | 34,603 |
-| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | 33,981 |
-| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | 18,438 |
-| 5 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | 13,525 |
-| 6 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | 11,864 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | 9,742 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>Scan containers and code repos for security issues at once<br>`Security` | 41,351 |
+| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>Concise cheat sheets on application security<br>`Security` | 34,621 |
+| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>Write one template, scan for vulnerabilities in bulk<br>`Security` | 34,005 |
+| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>Catch the problems in your code before you commit<br>`Security` | 18,473 |
+| 5 | [anchore/grype](https://github.com/anchore/grype)<br>Does your container image have vulnerabilities? Scan it<br>`Security` | 13,536 |
+| 6 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>Are your dependencies safe? One scan tells you<br>`Security` | 11,874 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>Know the moment something odd happens in the cloud<br>`Security` | 9,745 |
 | 8 | [securego/gosec](https://github.com/securego/gosec)<br>Scan your Go code for security problems<br>`Security` | 9,052 |
 
 <details>
@@ -605,12 +599,18 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [charles-grove/grove](https://github.com/charles-grove/grove)<br>Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. | 2026-12-23<br><sub>1.0 d</sub> | 108 | 108.0 |
+| 1 | [charles-grove/grove](https://github.com/charles-grove/grove)<br>Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. | 2026-12-23<br><sub>1.2 d</sub> | 111 | 93.0 |
+| 2 | [leofrichudde/DevNest](https://github.com/leofrichudde/DevNest)<br>A Windows desktop workspace for local projects, npm services, Docker, Git and GitHub. Built with Rust, Tauri and React. | 2026-12-22<br><sub>2.1 d</sub> | 136 | 64.1 |
+| 3 | [postory-io/postory](https://github.com/postory-io/postory)<br>Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels for TikTok, Instagram, YouTube, X, LinkedIn and more. Self-ho… | 2026-12-19<br><sub>4.8 d</sub> | 100 | 21.0 |
 
 <details>
 <summary>Star history charts for this board</summary>
 
 <a href="https://www.star-history.com/#charles-grove/grove&Date"><img src="https://api.star-history.com/svg?repos=charles-grove/grove&type=Date" width="260" alt="star history charles-grove/grove"></a>
+
+<a href="https://www.star-history.com/#leofrichudde/DevNest&Date"><img src="https://api.star-history.com/svg?repos=leofrichudde/DevNest&type=Date" width="260" alt="star history leofrichudde/DevNest"></a>
+
+<a href="https://www.star-history.com/#postory-io/postory&Date"><img src="https://api.star-history.com/svg?repos=postory-io/postory&type=Date" width="260" alt="star history postory-io/postory"></a>
 
 </details>
 
@@ -618,14 +618,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | +708 | 101.1 | 131,399 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | +330 | 47.1 | 251,609 |
-| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | +228 | 32.6 | 90,352 |
-| 4 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | +223 | 31.9 | 64,830 |
-| 5 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | +216 | 30.9 | 55,380 |
-| 6 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | +210 | 30.0 | 144,153 |
-| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | +197 | 28.1 | 99,294 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | +121 | 17.3 | 50,827 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | +696 | 99.4 | 131,497 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | +365 | 52.1 | 251,527 |
+| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | +318 | 45.4 | 90,329 |
+| 4 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | +251 | 35.9 | 55,409 |
+| 5 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | +221 | 31.6 | 64,860 |
+| 6 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | +219 | 31.3 | 144,012 |
+| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | +192 | 27.4 | 99,188 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | +126 | 18.0 | 50,838 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -636,9 +636,9 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 <a href="https://www.star-history.com/#sveltejs/svelte&Date"><img src="https://api.star-history.com/svg?repos=sveltejs/svelte&type=Date" width="260" alt="star history sveltejs/svelte"></a>
 
-<a href="https://www.star-history.com/#withastro/astro&Date"><img src="https://api.star-history.com/svg?repos=withastro/astro&type=Date" width="260" alt="star history withastro/astro"></a>
-
 <a href="https://www.star-history.com/#vuejs/core&Date"><img src="https://api.star-history.com/svg?repos=vuejs/core&type=Date" width="260" alt="star history vuejs/core"></a>
+
+<a href="https://www.star-history.com/#withastro/astro&Date"><img src="https://api.star-history.com/svg?repos=withastro/astro&type=Date" width="260" alt="star history withastro/astro"></a>
 
 <a href="https://www.star-history.com/#vercel/next.js&Date"><img src="https://api.star-history.com/svg?repos=vercel/next.js&type=Date" width="260" alt="star history vercel/next.js"></a>
 
@@ -652,14 +652,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | +2,791 | 93.0 | 131,399 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | +1,249 | 41.6 | 251,609 |
-| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | +851 | 28.4 | 90,352 |
-| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | +850 | 28.3 | 144,153 |
-| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | +840 | 28.0 | 99,294 |
-| 6 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | +784 | 26.1 | 64,830 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | +488 | 16.3 | 55,380 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | +332 | 11.1 | 50,827 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | +2,789 | 93.0 | 131,497 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | +1,167 | 38.9 | 251,527 |
+| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | +818 | 27.3 | 90,329 |
+| 4 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | +792 | 26.4 | 64,860 |
+| 5 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | +744 | 24.8 | 144,012 |
+| 6 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | +727 | 24.2 | 99,188 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | +536 | 17.9 | 55,409 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | +345 | 11.5 | 50,838 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -670,11 +670,11 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 <a href="https://www.star-history.com/#sveltejs/svelte&Date"><img src="https://api.star-history.com/svg?repos=sveltejs/svelte&type=Date" width="260" alt="star history sveltejs/svelte"></a>
 
+<a href="https://www.star-history.com/#withastro/astro&Date"><img src="https://api.star-history.com/svg?repos=withastro/astro&type=Date" width="260" alt="star history withastro/astro"></a>
+
 <a href="https://www.star-history.com/#vercel/next.js&Date"><img src="https://api.star-history.com/svg?repos=vercel/next.js&type=Date" width="260" alt="star history vercel/next.js"></a>
 
 <a href="https://www.star-history.com/#tailwindlabs/tailwindcss&Date"><img src="https://api.star-history.com/svg?repos=tailwindlabs/tailwindcss&type=Date" width="260" alt="star history tailwindlabs/tailwindcss"></a>
-
-<a href="https://www.star-history.com/#withastro/astro&Date"><img src="https://api.star-history.com/svg?repos=withastro/astro&type=Date" width="260" alt="star history withastro/astro"></a>
 
 <a href="https://www.star-history.com/#vuejs/core&Date"><img src="https://api.star-history.com/svg?repos=vuejs/core&type=Date" width="260" alt="star history vuejs/core"></a>
 
@@ -686,14 +686,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | +30,115 | 82.5 | 131,399 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | +13,506 | 37.0 | 251,609 |
-| 3 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | +10,771 | 29.5 | 64,830 |
-| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | +9,978 | 27.3 | 144,153 |
-| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | +9,057 | 24.8 | 99,294 |
-| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | +6,387 | 17.5 | 90,352 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | +3,737 | 10.2 | 55,380 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | +3,539 | 9.7 | 50,827 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | +30,132 | 82.6 | 131,497 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | +13,393 | 36.7 | 251,527 |
+| 3 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | +10,775 | 29.5 | 64,860 |
+| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | +9,824 | 26.9 | 144,012 |
+| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | +8,926 | 24.5 | 99,188 |
+| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | +6,333 | 17.4 | 90,329 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | +3,751 | 10.3 | 55,409 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | +3,547 | 9.7 | 50,838 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -720,14 +720,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Total stars |
 |---|---|---:|
-| 1 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | 251,609 |
-| 2 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | 144,153 |
-| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | 131,399 |
-| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | 99,294 |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | 90,352 |
-| 6 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | 64,830 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | 55,380 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | 50,827 |
+| 1 | [facebook/react](https://github.com/facebook/react)<br>Build web and native app interfaces with one library<br>`Web / Frontend` | 251,527 |
+| 2 | [vercel/next.js](https://github.com/vercel/next.js)<br>Build a whole site with React, front to back<br>`Web / Frontend` | 144,012 |
+| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>Good-looking components, and the code is yours to change<br>`Web / Frontend` | 131,497 |
+| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>Custom designs without writing a pile of CSS<br>`Web / Frontend` | 99,188 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>A compiler turns your components into efficient web code<br>`Web / Frontend` | 90,329 |
+| 6 | [withastro/astro](https://github.com/withastro/astro)<br>For content-driven websites, with lightweight output<br>`Web / Frontend` | 64,860 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>Start with one small page, learn only what you use<br>`Web / Frontend` | 55,409 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>Fetching data and caching it? Leave it to this<br>`Web / Frontend` | 50,838 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -758,12 +758,27 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [ZeeMaicee/project-blueprint](https://github.com/ZeeMaicee/project-blueprint)<br>Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor &amp; Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe… | 2026-12-17<br><sub>6.5 d</sub> | 129 | 20.0 |
+| 1 | [wmcparla/dragoman](https://github.com/wmcparla/dragoman)<br>Manage the switches you already own from a UniFi Network controller: Cisco, OpenWrt, and starting points for MikroTik, Juniper, Omada and Netgear | 2026-12-21<br><sub>3.5 d</sub> | 137 | 39.5 |
+| 2 | [KulkarniGopal406/blackbox-ai](https://github.com/KulkarniGopal406/blackbox-ai)<br>Blackbox AI is built for developers who need code search and generation across large repositories, available on Windows with multi-file editing and a terminal-… | 2026-12-22<br><sub>1.6 d</sub> | 149 | 90.2 |
+| 3 | [OldDat4Bird05/langsmith](https://github.com/OldDat4Bird05/langsmith)<br>Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith. | 2026-12-22<br><sub>1.6 d</sub> | 146 | 89.7 |
+| 4 | [ravilab619/braintrust-data](https://github.com/ravilab619/braintrust-data)<br>Braintrust Data is an observability and evaluation platform that helps developers monitor and improve the reliability of LLM applications. | 2026-12-22<br><sub>1.7 d</sub> | 147 | 87.8 |
+| 5 | [chauh332/mlflow-tracing](https://github.com/chauh332/mlflow-tracing)<br>Mlflow Tracing is an observability library that records the steps and inputs of LLM and agent applications so developers can inspect and debug each run. | 2026-12-22<br><sub>1.7 d</sub> | 146 | 87.2 |
+| 6 | [rawilliams486/langfuse-evals](https://github.com/rawilliams486/langfuse-evals)<br>Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals. | 2026-12-22<br><sub>1.6 d</sub> | 140 | 86.8 |
 
 <details>
 <summary>Star history charts for this board</summary>
 
-<a href="https://www.star-history.com/#ZeeMaicee/project-blueprint&Date"><img src="https://api.star-history.com/svg?repos=ZeeMaicee/project-blueprint&type=Date" width="260" alt="star history ZeeMaicee/project-blueprint"></a>
+<a href="https://www.star-history.com/#wmcparla/dragoman&Date"><img src="https://api.star-history.com/svg?repos=wmcparla/dragoman&type=Date" width="260" alt="star history wmcparla/dragoman"></a>
+
+<a href="https://www.star-history.com/#KulkarniGopal406/blackbox-ai&Date"><img src="https://api.star-history.com/svg?repos=KulkarniGopal406/blackbox-ai&type=Date" width="260" alt="star history KulkarniGopal406/blackbox-ai"></a>
+
+<a href="https://www.star-history.com/#OldDat4Bird05/langsmith&Date"><img src="https://api.star-history.com/svg?repos=OldDat4Bird05/langsmith&type=Date" width="260" alt="star history OldDat4Bird05/langsmith"></a>
+
+<a href="https://www.star-history.com/#ravilab619/braintrust-data&Date"><img src="https://api.star-history.com/svg?repos=ravilab619/braintrust-data&type=Date" width="260" alt="star history ravilab619/braintrust-data"></a>
+
+<a href="https://www.star-history.com/#chauh332/mlflow-tracing&Date"><img src="https://api.star-history.com/svg?repos=chauh332/mlflow-tracing&type=Date" width="260" alt="star history chauh332/mlflow-tracing"></a>
+
+<a href="https://www.star-history.com/#rawilliams486/langfuse-evals&Date"><img src="https://api.star-history.com/svg?repos=rawilliams486/langfuse-evals&type=Date" width="260" alt="star history rawilliams486/langfuse-evals"></a>
 
 </details>
 
@@ -771,14 +786,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | +277 | 39.6 | 80,408 |
-| 2 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | +230 | 32.9 | 39,474 |
-| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | +229 | 32.7 | 127,896 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | +189 | 27.0 | 68,542 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | +181 | 25.9 | 66,140 |
-| 6 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | +175 | 25.0 | 78,700 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | +128 | 18.3 | 50,602 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | +54 | 7.7 | 26,054 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | +269 | 38.4 | 80,432 |
+| 2 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | +245 | 35.0 | 39,407 |
+| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | +236 | 33.7 | 127,810 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | +194 | 27.7 | 68,421 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | +192 | 27.4 | 66,165 |
+| 6 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | +183 | 26.1 | 78,559 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | +136 | 19.4 | 50,601 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | +57 | 8.1 | 26,059 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -805,14 +820,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | +1,107 | 36.9 | 80,408 |
-| 2 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | +939 | 31.3 | 68,542 |
-| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | +891 | 29.7 | 127,896 |
-| 4 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | +829 | 27.6 | 78,700 |
-| 5 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | +672 | 22.4 | 39,474 |
-| 6 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | +562 | 18.7 | 66,140 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | +363 | 12.1 | 50,602 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | +157 | 5.2 | 26,054 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | +1,089 | 36.3 | 80,432 |
+| 2 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | +819 | 27.3 | 68,421 |
+| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | +811 | 27.0 | 127,810 |
+| 4 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | +709 | 23.6 | 78,559 |
+| 5 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | +602 | 20.1 | 39,407 |
+| 6 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | +573 | 19.1 | 66,165 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | +368 | 12.3 | 50,601 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | +160 | 5.3 | 26,059 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -839,14 +854,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | +12,622 | 34.6 | 80,408 |
-| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | +9,825 | 26.9 | 127,896 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | +8,196 | 22.5 | 78,700 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | +7,381 | 20.2 | 68,542 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | +6,258 | 17.1 | 66,140 |
-| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | +3,934 | 10.8 | 50,602 |
-| 7 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | +3,263 | 8.9 | 39,474 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | +2,006 | 5.5 | 26,054 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | +12,625 | 34.6 | 80,432 |
+| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | +9,716 | 26.6 | 127,810 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | +8,042 | 22.0 | 78,559 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | +7,252 | 19.9 | 68,421 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | +6,258 | 17.1 | 66,165 |
+| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | +3,926 | 10.8 | 50,601 |
+| 7 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | +3,177 | 8.7 | 39,407 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | +2,002 | 5.5 | 26,059 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -873,14 +888,14 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Total stars |
 |---|---|---:|
-| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | 127,896 |
-| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | 80,408 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | 78,700 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | 68,542 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | 66,140 |
-| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | 50,602 |
-| 7 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | 39,474 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | 26,054 |
+| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>Lots of containers? Leave deploying and scaling to it<br>`Infrastructure` | 127,810 |
+| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Set up a web server with HTTPS configured for you<br>`Infrastructure` | 80,432 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>Metrics, logs and traces on one dashboard<br>`Infrastructure` | 78,559 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>When the system breaks, the alert finds you first<br>`Infrastructure` | 68,421 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>With many services, traffic gets sorted automatically<br>`Infrastructure` | 66,165 |
+| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>Write cloud resources as code you can review and version<br>`Infrastructure` | 50,601 |
+| 7 | [docker/compose](https://github.com/docker/compose)<br>Put many containers in one file and run them together<br>`Infrastructure` | 39,407 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>Manage cloud resources in a language you already know<br>`Infrastructure` | 26,059 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -911,12 +926,15 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Created (UTC) | Total stars | Stars/day |
 |---|---|---|---:|---:|
-| 1 | [nocodehack/animation-engine](https://github.com/nocodehack/animation-engine)<br>Free skill for Claude Code or Codex that makes animated 9:16 Shorts in Python + ModernGL: story, voice with word times, camera, checks. | 2026-12-16<br><sub>6.7 d</sub> | 226 | 33.8 |
+| 1 | [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove)<br>Zero images. 20,000 animated pixel art sprites in pure JavaScript (4,000 subjects x 5 styles, 12fps, CC0). | 2026-12-21<br><sub>3.0 d</sub> | 187 | 61.7 |
+| 2 | [krishnaghosh502/refact-ai](https://github.com/krishnaghosh502/refact-ai)<br>Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring,… | 2026-12-22<br><sub>1.6 d</sub> | 149 | 91.4 |
 
 <details>
 <summary>Star history charts for this board</summary>
 
-<a href="https://www.star-history.com/#nocodehack/animation-engine&Date"><img src="https://api.star-history.com/svg?repos=nocodehack/animation-engine&type=Date" width="260" alt="star history nocodehack/animation-engine"></a>
+<a href="https://www.star-history.com/#goemon-labs/pixel-grove&Date"><img src="https://api.star-history.com/svg?repos=goemon-labs/pixel-grove&type=Date" width="260" alt="star history goemon-labs/pixel-grove"></a>
+
+<a href="https://www.star-history.com/#krishnaghosh502/refact-ai&Date"><img src="https://api.star-history.com/svg?repos=krishnaghosh502/refact-ai&type=Date" width="260" alt="star history krishnaghosh502/refact-ai"></a>
 
 </details>
 
@@ -924,13 +942,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | +445 | 63.6 | 137,928 |
-| 2 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | +289 | 41.3 | 33,341 |
-| 3 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | +207 | 29.6 | 63,700 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | +182 | 26.0 | 26,702 |
-| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | +110 | 15.7 | 10,019 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | +43 | 6.1 | 43,241 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | +34 | 4.9 | 7,981 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | +475 | 67.9 | 138,006 |
+| 2 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | +289 | 41.3 | 33,375 |
+| 3 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | +199 | 28.4 | 63,730 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | +169 | 24.1 | 26,721 |
+| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | +102 | 14.6 | 10,023 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | +49 | 7.0 | 43,253 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | +34 | 4.9 | 7,987 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>Drop After Effects animations straight into iOS<br>`Design / Creative` | +0 | 0.0 | 43 |
 
 <details>
@@ -958,13 +976,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | +1,939 | 64.6 | 137,928 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | +1,173 | 39.1 | 63,700 |
-| 3 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | +810 | 27.0 | 33,341 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | +803 | 26.8 | 26,702 |
-| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | +517 | 17.2 | 10,019 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | +371 | 12.4 | 43,241 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | +156 | 5.2 | 7,981 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | +1,964 | 65.5 | 138,006 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | +1,157 | 38.6 | 63,730 |
+| 3 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | +844 | 28.1 | 33,375 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | +808 | 26.9 | 26,721 |
+| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | +504 | 16.8 | 10,023 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | +364 | 12.1 | 43,253 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | +153 | 5.1 | 7,987 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>Drop After Effects animations straight into iOS<br>`Design / Creative` | +0 | 0.0 | 43 |
 
 <details>
@@ -992,13 +1010,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | +26,636 | 73.0 | 137,928 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | +21,045 | 57.7 | 63,700 |
-| 3 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | +6,929 | 19.0 | 10,019 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | +6,793 | 18.6 | 26,702 |
-| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | +4,310 | 11.8 | 43,241 |
-| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | +2,128 | 5.8 | 7,981 |
-| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | +2,013 | 5.5 | 33,341 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | +26,659 | 73.0 | 138,006 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | +21,054 | 57.7 | 63,730 |
+| 3 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | +6,924 | 19.0 | 10,023 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | +6,803 | 18.6 | 26,721 |
+| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | +4,318 | 11.8 | 43,253 |
+| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | +2,129 | 5.8 | 7,987 |
+| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | +2,057 | 5.6 | 33,375 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>Drop After Effects animations straight into iOS<br>`Design / Creative` | +1 | 0.0 | 43 |
 
 <details>
@@ -1026,13 +1044,13 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 | # | Project | Total stars |
 |---|---|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | 137,928 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | 63,700 |
-| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | 43,241 |
-| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | 33,341 |
-| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | 26,702 |
-| 6 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | 10,019 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | 7,981 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>Open it and draw, like sketching on paper<br>`Design / Creative` | 138,006 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>Design together as a team, on an open-source platform<br>`Design / Creative` | 63,730 |
+| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Pick ready-made components for Tailwind CSS<br>`Design / Creative` | 43,253 |
+| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>Drop After Effects animations straight into web pages<br>`Design / Creative` | 33,375 |
+| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>One icon set in one style, ready to use<br>`Design / Creative` | 26,721 |
+| 6 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>Diagrams and a whiteboard in one editor<br>`Design / Creative` | 10,023 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>A flexible icon family for everyone<br>`Design / Creative` | 7,987 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>Drop After Effects animations straight into iOS<br>`Design / Creative` | 43 |
 
 <details>
@@ -1062,20 +1080,50 @@ Read the boards below, or the full top 20 in latest/. To add a tracked project, 
 
 ### Hottest new repos (created in the last 7 days)
 
-No new repo met the criteria in this run.
+| # | Project | Created (UTC) | Total stars | Stars/day |
+|---|---|---|---:|---:|
+| 1 | [polatmelissa81/synapse-audio-the-legend-hz](https://github.com/polatmelissa81/synapse-audio-the-legend-hz)<br>Synapse Audio The Legend Hz; vintage synthesizer plugin for the Windows desktop; dual oscillators, Moog-style ladder filter and modulation routing. Producers a… | 2026-12-22<br><sub>1.6 d</sub> | 147 | 90.4 |
+| 2 | [abui84/air-music-tech-hybrid-3](https://github.com/abui84/air-music-tech-hybrid-3)<br>Air Music Tech Hybrid 3 is a subtractive and wavetable synth plugin for Windows producers, combining dual oscillators with a filter section and 1000+ presets f… | 2026-12-22<br><sub>1.7 d</sub> | 149 | 90.0 |
+| 3 | [kozlov-monica-10/vespa-ai](https://github.com/kozlov-monica-10/vespa-ai)<br>Analyzes resumes and job descriptions to rank candidates against role requirements with Vespa AI. | 2026-12-22<br><sub>1.6 d</sub> | 146 | 89.9 |
+| 4 | [laual1994/singlestore-ai](https://github.com/laual1994/singlestore-ai)<br>For data teams building AI apps, Singlestore AI is the platform that unifies vector, relational, and full-text search in one SQL database engine. | 2026-12-22<br><sub>1.7 d</sub> | 148 | 88.4 |
+| 5 | [devlinkreal/air-music-tech-structure-2](https://github.com/devlinkreal/air-music-tech-structure-2)<br>Air Music Tech Structure 2; sample-based instrument workstation for the Windows desktop; multi-part patches, key and velocity zones, plus round-robin sample pl… | 2026-12-22<br><sub>1.7 d</sub> | 145 | 87.6 |
+| 6 | [arifjain/air-music-tech-loom-2](https://github.com/arifjain/air-music-tech-loom-2)<br>Synthesizes layered evolving pads and textures with spectral filtering and morphing controls in the Windows plugin Loom 2 by Air Music Tech. | 2026-12-22<br><sub>1.7 d</sub> | 144 | 87.0 |
+| 7 | [Kuznetsovmegan/air-music-tech-vacuum-pro](https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro)<br>Air Music Tech Vacuum Pro is a vacuum tube synthesizer plugin for Windows DAWs. Includes dual tube oscillators, analog-style filtering and built-in chorus, del… | 2026-12-22<br><sub>1.7 d</sub> | 144 | 87.0 |
+| 8 | [AjayBelyaev7/air-music-tech-mini-grand](https://github.com/AjayBelyaev7/air-music-tech-mini-grand)<br>Air Music Tech Mini Grand; acoustic grand piano instrument for Windows desktop; 7 velocity layers, 12 presets and built-in reverb, adjustable lid and mic posit… | 2026-12-22<br><sub>1.7 d</sub> | 143 | 86.4 |
+
+<details>
+<summary>Star history charts for this board</summary>
+
+<a href="https://www.star-history.com/#polatmelissa81/synapse-audio-the-legend-hz&Date"><img src="https://api.star-history.com/svg?repos=polatmelissa81/synapse-audio-the-legend-hz&type=Date" width="260" alt="star history polatmelissa81/synapse-audio-the-legend-hz"></a>
+
+<a href="https://www.star-history.com/#abui84/air-music-tech-hybrid-3&Date"><img src="https://api.star-history.com/svg?repos=abui84/air-music-tech-hybrid-3&type=Date" width="260" alt="star history abui84/air-music-tech-hybrid-3"></a>
+
+<a href="https://www.star-history.com/#kozlov-monica-10/vespa-ai&Date"><img src="https://api.star-history.com/svg?repos=kozlov-monica-10/vespa-ai&type=Date" width="260" alt="star history kozlov-monica-10/vespa-ai"></a>
+
+<a href="https://www.star-history.com/#laual1994/singlestore-ai&Date"><img src="https://api.star-history.com/svg?repos=laual1994/singlestore-ai&type=Date" width="260" alt="star history laual1994/singlestore-ai"></a>
+
+<a href="https://www.star-history.com/#devlinkreal/air-music-tech-structure-2&Date"><img src="https://api.star-history.com/svg?repos=devlinkreal/air-music-tech-structure-2&type=Date" width="260" alt="star history devlinkreal/air-music-tech-structure-2"></a>
+
+<a href="https://www.star-history.com/#arifjain/air-music-tech-loom-2&Date"><img src="https://api.star-history.com/svg?repos=arifjain/air-music-tech-loom-2&type=Date" width="260" alt="star history arifjain/air-music-tech-loom-2"></a>
+
+<a href="https://www.star-history.com/#Kuznetsovmegan/air-music-tech-vacuum-pro&Date"><img src="https://api.star-history.com/svg?repos=Kuznetsovmegan/air-music-tech-vacuum-pro&type=Date" width="260" alt="star history Kuznetsovmegan/air-music-tech-vacuum-pro"></a>
+
+<a href="https://www.star-history.com/#AjayBelyaev7/air-music-tech-mini-grand&Date"><img src="https://api.star-history.com/svg?repos=AjayBelyaev7/air-music-tech-mini-grand&type=Date" width="260" alt="star history AjayBelyaev7/air-music-tech-mini-grand"></a>
+
+</details>
 
 ### Fastest rising this week (last 7 days)
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | +318 | 45.4 | 44,333 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | +190 | 27.1 | 51,725 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | +154 | 22.0 | 76,095 |
-| 4 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | +89 | 12.7 | 34,564 |
-| 5 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | +80 | 11.4 | 40,857 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | +50 | 7.1 | 14,339 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | +25 | 3.6 | 17,473 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | +16 | 2.3 | 13,523 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | +337 | 48.1 | 44,374 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | +195 | 27.9 | 51,759 |
+| 3 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | +179 | 25.6 | 34,538 |
+| 4 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | +140 | 20.0 | 76,108 |
+| 5 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | +89 | 12.7 | 40,881 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | +52 | 7.4 | 14,345 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | +30 | 4.3 | 17,472 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | +18 | 2.6 | 13,511 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -1084,9 +1132,9 @@ No new repo met the criteria in this run.
 
 <a href="https://www.star-history.com/#ClickHouse/ClickHouse&Date"><img src="https://api.star-history.com/svg?repos=ClickHouse/ClickHouse&type=Date" width="260" alt="star history ClickHouse/ClickHouse"></a>
 
-<a href="https://www.star-history.com/#apache/superset&Date"><img src="https://api.star-history.com/svg?repos=apache/superset&type=Date" width="260" alt="star history apache/superset"></a>
-
 <a href="https://www.star-history.com/#apache/kafka&Date"><img src="https://api.star-history.com/svg?repos=apache/kafka&type=Date" width="260" alt="star history apache/kafka"></a>
+
+<a href="https://www.star-history.com/#apache/superset&Date"><img src="https://api.star-history.com/svg?repos=apache/superset&type=Date" width="260" alt="star history apache/superset"></a>
 
 <a href="https://www.star-history.com/#pola-rs/polars&Date"><img src="https://api.star-history.com/svg?repos=pola-rs/polars&type=Date" width="260" alt="star history pola-rs/polars"></a>
 
@@ -1102,14 +1150,14 @@ No new repo met the criteria in this run.
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | +1,118 | 37.3 | 44,333 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | +729 | 24.3 | 51,725 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | +562 | 18.7 | 76,095 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | +470 | 15.7 | 40,857 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | +413 | 13.8 | 34,564 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | +153 | 5.1 | 14,339 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | +150 | 5.0 | 17,473 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | +61 | 2.0 | 13,523 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | +1,148 | 38.3 | 44,374 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | +738 | 24.6 | 51,759 |
+| 3 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | +552 | 18.4 | 76,108 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | +467 | 15.6 | 40,881 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | +366 | 12.2 | 34,538 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | +155 | 5.2 | 14,345 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | +152 | 5.1 | 17,472 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | +60 | 2.0 | 13,511 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -1136,14 +1184,14 @@ No new repo met the criteria in this run.
 
 | # | Project | Stars gained | Stars/day | Total stars |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | +9,854 | 27.0 | 44,333 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | +7,614 | 20.9 | 51,725 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | +7,430 | 20.4 | 76,095 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | +4,740 | 13.0 | 40,857 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | +3,401 | 9.3 | 34,564 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | +2,468 | 6.8 | 14,339 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | +1,332 | 3.6 | 17,473 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | +837 | 2.3 | 13,523 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | +9,877 | 27.1 | 44,374 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | +7,622 | 20.9 | 51,759 |
+| 3 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | +7,423 | 20.3 | 76,108 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | +4,737 | 13.0 | 40,881 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | +3,346 | 9.2 | 34,538 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | +2,465 | 6.8 | 14,345 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | +1,329 | 3.6 | 17,472 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | +824 | 2.3 | 13,511 |
 
 <details>
 <summary>Star history charts for this board</summary>
@@ -1170,14 +1218,14 @@ No new repo met the criteria in this run.
 
 | # | Project | Total stars |
 |---|---|---:|
-| 1 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | 76,095 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | 51,725 |
-| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | 44,333 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | 40,857 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | 34,564 |
-| 6 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | 17,473 |
-| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | 14,339 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | 13,523 |
+| 1 | [apache/superset](https://github.com/apache/superset)<br>Can't make sense of the data? Turn it into charts<br>`Data` | 76,108 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>Real-time analysis of huge data, with open source<br>`Data` | 51,759 |
+| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>Run SQL analysis without setting up a database server<br>`Data` | 44,374 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>Table data handled fast, no more waiting<br>`Data` | 40,881 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>Stream events between systems on one distributed platform<br>`Data` | 34,538 |
+| 6 | [apache/arrow](https://github.com/apache/arrow)<br>Across languages, the data works as it is<br>`Data` | 17,472 |
+| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>Transform data the way software engineers build apps<br>`Data` | 14,345 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>Write code in the browser and see results as you go<br>`Data` | 13,511 |
 
 <details>
 <summary>Star history charts for this board</summary>

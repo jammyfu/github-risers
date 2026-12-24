@@ -6,6 +6,7 @@
 
 | 日付 | スロット | 取得日時（UTC） | 新着 1 位（7 日） | 今週 1 位 | 今月 1 位 | 今年 1 位 | スナップショット |
 |---|---|---|---|---|---|---|---|
+| 2026-12-24 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-24T14:28:54Z | Bndrwe/bob (652/日) | stablyai/orca (2,768/日) | stablyai/orca (2,503/日) | deepseek-ai/deepseek-harness (2,252/日) | [2026-12-24/pt-0000](2026-12-24/pt-0000/rankings.ja.md) · [json](2026-12-24/pt-0000/stats.json) |
 | 2026-12-23 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-23T14:27:42Z | Bndrwe/bob (710/日) | stablyai/orca (2,769/日) | stablyai/orca (2,452/日) | deepseek-ai/deepseek-harness (2,265/日) | [2026-12-23/pt-0000](2026-12-23/pt-0000/rankings.ja.md) · [json](2026-12-23/pt-0000/stats.json) |
 | 2026-12-22 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-22T14:40:49Z | Bndrwe/bob (791/日) | stablyai/orca (2,782/日) | stablyai/orca (2,398/日) | deepseek-ai/deepseek-harness (2,279/日) | [2026-12-22/pt-0000](2026-12-22/pt-0000/rankings.ja.md) · [json](2026-12-22/pt-0000/stats.json) |
 | 2026-12-21 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-21T16:22:36Z | walidboulanouar/freefall (5,690/日) | stablyai/orca (2,805/日) | stablyai/orca (2,331/日) | deepseek-ai/deepseek-harness (2,293/日) | [2026-12-21/pt-0000](2026-12-21/pt-0000/rankings.ja.md) · [json](2026-12-21/pt-0000/stats.json) |
