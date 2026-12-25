@@ -8,7 +8,7 @@
 
 総スター数ではなく、1 日あたりに増えたスター数で GitHub リポジトリを並べます。AI が先頭で、開発者ツール、セキュリティ、Web / フロントエンド、インフラ、デザイン / クリエイティブ、データが続きます。毎日更新。
 
-データ取得 2026-12-24 14:28（UTC）。毎日更新。
+データ取得 2026-12-25 14:21（UTC）。毎日更新。
 
 **公開ランキング：** [ウェブサイト](https://jammyfu.github.io/github-risers/) · [最新スナップショット](latest/rankings.ja.md)
 
@@ -24,13 +24,13 @@
 
 | カテゴリ | 新着 1 位（7 日） | 今週 1 位 | 今月 1 位 | 今年 1 位 | 総スター 1 位 |
 |---|---|---|---|---|---|
-| **[AI](#ai)** ★ メイン | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>652/日 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,768/日 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,503/日 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>2,252/日 | [morluto/rea](https://github.com/morluto/rea)<br>509,566 ★ |
-| **[開発者ツール](#開発者ツール)** | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>450/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.9/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>74.4/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.8/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>97,545 ★ |
-| **[セキュリティ](#セキュリティ)** | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>33.5/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>109/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>57.9/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>31.9/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>41,351 ★ |
-| **[Web / フロントエンド](#web--フロントエンド)** | [charles-grove/grove](https://github.com/charles-grove/grove)<br>93.0/日 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>99.4/日 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>93.0/日 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>82.6/日 | [facebook/react](https://github.com/facebook/react)<br>251,527 ★ |
-| **[インフラ](#インフラ)** | [wmcparla/dragoman](https://github.com/wmcparla/dragoman)<br>39.5/日 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>38.4/日 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>36.3/日 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>34.6/日 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>127,810 ★ |
-| **[デザイン / クリエイティブ](#デザイン--クリエイティブ)** | [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove)<br>61.7/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>67.9/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>65.5/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>73.0/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>138,006 ★ |
-| **[データ](#データ)** | なし | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>48.1/日 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>38.3/日 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>27.1/日 | [apache/superset](https://github.com/apache/superset)<br>76,108 ★ |
+| **[AI](#ai)** ★ メイン | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)<br>762/日 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,769/日 | [stablyai/orca](https://github.com/stablyai/orca)<br>2,539/日 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>2,239/日 | [morluto/rea](https://github.com/morluto/rea)<br>510,459 ★ |
+| **[開発者ツール](#開発者ツール)** | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>328/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.3/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>74.3/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>75.9/日 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>97,616 ★ |
+| **[セキュリティ](#セキュリティ)** | [Barrierpacut/vibe-audit](https://github.com/Barrierpacut/vibe-audit)<br>101/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>66.7/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>57.4/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>32.0/日 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>41,364 ★ |
+| **[Web / フロントエンド](#web--フロントエンド)** | [yaojingang/AIChat](https://github.com/yaojingang/AIChat)<br>55.6/日 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>101/日 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>92.1/日 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>82.7/日 | [facebook/react](https://github.com/facebook/react)<br>251,583 ★ |
+| **[インフラ](#インフラ)** | [boracomet/gocker](https://github.com/boracomet/gocker)<br>69.9/日 | [docker/compose](https://github.com/docker/compose)<br>38.6/日 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>35.7/日 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>34.6/日 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>127,843 ★ |
+| **[デザイン / クリエイティブ](#デザイン--クリエイティブ)** | [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove)<br>50.9/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>69.0/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>64.9/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>73.0/日 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>138,051 ★ |
+| **[データ](#データ)** | なし | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>48.9/日 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>38.8/日 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>27.1/日 | [apache/superset](https://github.com/apache/superset)<br>76,123 ★ |
 
 ここでは各ランキングの上位 10 件だけを載せています。上位 20 件の全体は [latest/rankings.ja.md](latest/rankings.ja.md) にあります。
 
@@ -66,25 +66,27 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. | 2026-12-18<br><sub>5.7 日</sub> | 3,737 | 652.1 |
-| 2 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia)<br>deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | 2026-12-23<br><sub>1.0 日</sub> | 551 | 551.0 |
-| 3 | [ABurakk/paywall-expert](https://github.com/ABurakk/paywall-expert)<br>Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. | 2026-12-24<br><sub>1.0 日</sub> | 518 | 518.0 |
-| 4 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)<br>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;… | 2026-12-19<br><sub>4.7 日</sub> | 1,790 | 379.4 |
-| 5 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax)<br>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | 2026-12-22<br><sub>1.6 日</sub> | 594 | 363.8 |
-| 6 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone)<br>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes… | 2026-12-20<br><sub>3.9 日</sub> | 1,064 | 272.1 |
-| 7 | [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia)<br>DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 | 2026-12-23<br><sub>1.0 日</sub> | 254 | 254.0 |
-| 8 | [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)<br>A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval… | 2026-12-20<br><sub>4.1 日</sub> | 705 | 172.5 |
-| 9 | [OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot)<br>Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. | 2026-12-22<br><sub>1.7 日</sub> | 247 | 146.9 |
-| 10 | [nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk)<br>Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español) | 2026-12-22<br><sub>2.2 日</sub> | 291 | 134.3 |
+| 1 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)<br>Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. | 2026-12-24<br><sub>1.5 日</sub> | 1,177 | 761.8 |
+| 2 | [Bndrwe/bob](https://github.com/Bndrwe/bob)<br>A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. | 2026-12-18<br><sub>6.7 日</sub> | 4,006 | 595.6 |
+| 3 | [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper)<br>A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupt… | 2026-12-24<br><sub>1.0 日</sub> | 346 | 346.0 |
+| 4 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia)<br>deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 | 2026-12-23<br><sub>1.7 日</sub> | 561 | 335.7 |
+| 5 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)<br>Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;… | 2026-12-19<br><sub>5.7 日</sub> | 1,805 | 315.9 |
+| 6 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax)<br>Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM | 2026-12-22<br><sub>2.6 日</sub> | 770 | 293.0 |
+| 7 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone)<br>Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes… | 2026-12-20<br><sub>4.9 日</sub> | 1,138 | 232.0 |
+| 8 | [danielwh2/native-kit](https://github.com/danielwh2/native-kit)<br>Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. | 2026-12-23<br><sub>1.6 日</sub> | 346 | 215.0 |
+| 9 | [ConnorAILaurent/PawMuse](https://github.com/ConnorAILaurent/PawMuse)<br>🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）/ Live 3D Desktop AI Pet for macOS, Windows &amp; Web | 2026-12-22<br><sub>3.3 日</sub> | 684 | 209.8 |
+| 10 | [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments)<br>A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js. | 2026-12-24<br><sub>1.3 日</sub> | 274 | 204.3 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
+<a href="https://www.star-history.com/#adaptyteam/paywall-expert&Date"><img src="https://api.star-history.com/svg?repos=adaptyteam/paywall-expert&type=Date" width="260" alt="adaptyteam/paywall-expert のスター推移グラフ"></a>
+
 <a href="https://www.star-history.com/#Bndrwe/bob&Date"><img src="https://api.star-history.com/svg?repos=Bndrwe/bob&type=Date" width="260" alt="Bndrwe/bob のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#zeeekh35k/deepseek-pojia&Date"><img src="https://api.star-history.com/svg?repos=zeeekh35k/deepseek-pojia&type=Date" width="260" alt="zeeekh35k/deepseek-pojia のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#Abomination81/magic-scraper&Date"><img src="https://api.star-history.com/svg?repos=Abomination81/magic-scraper&type=Date" width="260" alt="Abomination81/magic-scraper のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#ABurakk/paywall-expert&Date"><img src="https://api.star-history.com/svg?repos=ABurakk/paywall-expert&type=Date" width="260" alt="ABurakk/paywall-expert のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#zeeekh35k/deepseek-pojia&Date"><img src="https://api.star-history.com/svg?repos=zeeekh35k/deepseek-pojia&type=Date" width="260" alt="zeeekh35k/deepseek-pojia のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#Sudhendra/pretrain-index&Date"><img src="https://api.star-history.com/svg?repos=Sudhendra/pretrain-index&type=Date" width="260" alt="Sudhendra/pretrain-index のスター推移グラフ"></a>
 
@@ -92,13 +94,11 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 <a href="https://www.star-history.com/#qybaihe/skyphone&Date"><img src="https://api.star-history.com/svg?repos=qybaihe/skyphone&type=Date" width="260" alt="qybaihe/skyphone のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#bharinosha/deepseek-harness-pojia&Date"><img src="https://api.star-history.com/svg?repos=bharinosha/deepseek-harness-pojia&type=Date" width="260" alt="bharinosha/deepseek-harness-pojia のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#danielwh2/native-kit&Date"><img src="https://api.star-history.com/svg?repos=danielwh2/native-kit&type=Date" width="260" alt="danielwh2/native-kit のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#thom-heinrich/piratecontextprotocol&Date"><img src="https://api.star-history.com/svg?repos=thom-heinrich/piratecontextprotocol&type=Date" width="260" alt="thom-heinrich/piratecontextprotocol のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#ConnorAILaurent/PawMuse&Date"><img src="https://api.star-history.com/svg?repos=ConnorAILaurent/PawMuse&type=Date" width="260" alt="ConnorAILaurent/PawMuse のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#OnlyTerp/TerpPilot&Date"><img src="https://api.star-history.com/svg?repos=OnlyTerp/TerpPilot&type=Date" width="260" alt="OnlyTerp/TerpPilot のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#nyosegawa/muse-talk&Date"><img src="https://api.star-history.com/svg?repos=nyosegawa/muse-talk&type=Date" width="260" alt="nyosegawa/muse-talk のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#aimrdy/dotta-experiments&Date"><img src="https://api.star-history.com/svg?repos=aimrdy/dotta-experiments&type=Date" width="260" alt="aimrdy/dotta-experiments のスター推移グラフ"></a>
 
 </details>
 
@@ -106,16 +106,16 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | +19,373 | 2,767.6 | 210,016 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | +7,540 | 1,077.1 | 509,566 |
-| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI が作る画面を、プロのデザインらしく<br>`AI` | +4,369 | 624.1 | 169,349 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | +4,293 | 613.3 | 219,155 |
-| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>編集できなくても、Web ページ感覚で動画に<br>`AI` | +4,058 | 579.7 | 113,259 |
-| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | +3,848 | 549.7 | 327,702 |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | +3,539 | 505.6 | 299,723 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>AI が同じ見た目のページばかり作るのを止める<br>`AI` | +3,086 | 440.9 | 133,142 |
-| 9 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude スキルの書き方は、公式の例で学ぶ<br>`AI` | +2,730 | 390.0 | 211,597 |
-| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大きすぎて読めない時は、まずこの地図から<br>`AI` | +2,717 | 388.1 | 164,578 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | +19,381 | 2,768.7 | 212,800 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | +7,402 | 1,057.4 | 510,459 |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI が作る画面を、プロのデザインらしく<br>`AI` | +5,722 | 817.4 | 171,213 |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | +4,224 | 603.4 | 328,535 |
+| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | +4,025 | 575.0 | 219,568 |
+| 6 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>編集できなくても、Web ページ感覚で動画に<br>`AI` | +3,872 | 553.1 | 113,671 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | +3,433 | 490.4 | 300,184 |
+| 8 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude スキルの書き方は、公式の例で学ぶ<br>`AI` | +3,014 | 430.6 | 212,153 |
+| 9 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>AI が同じ見た目のページばかり作るのを止める<br>`AI` | +2,917 | 416.7 | 133,467 |
+| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大きすぎて読めない時は、まずこの地図から<br>`AI` | +2,632 | 376.0 | 164,845 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -126,17 +126,17 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 <a href="https://www.star-history.com/#nextlevelbuilder/ui-ux-pro-max-skill&Date"><img src="https://api.star-history.com/svg?repos=nextlevelbuilder/ui-ux-pro-max-skill&type=Date" width="260" alt="nextlevelbuilder/ui-ux-pro-max-skill のスター推移グラフ"></a>
 
+<a href="https://www.star-history.com/#affaan-m/ECC&Date"><img src="https://api.star-history.com/svg?repos=affaan-m/ECC&type=Date" width="260" alt="affaan-m/ECC のスター推移グラフ"></a>
+
 <a href="https://www.star-history.com/#DietrichGebert/ponytail&Date"><img src="https://api.star-history.com/svg?repos=DietrichGebert/ponytail&type=Date" width="260" alt="DietrichGebert/ponytail のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#heygen-com/hyperframes&Date"><img src="https://api.star-history.com/svg?repos=heygen-com/hyperframes&type=Date" width="260" alt="heygen-com/hyperframes のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#affaan-m/ECC&Date"><img src="https://api.star-history.com/svg?repos=affaan-m/ECC&type=Date" width="260" alt="affaan-m/ECC のスター推移グラフ"></a>
-
 <a href="https://www.star-history.com/#deepseek-ai/deepseek-harness&Date"><img src="https://api.star-history.com/svg?repos=deepseek-ai/deepseek-harness&type=Date" width="260" alt="deepseek-ai/deepseek-harness のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#Leonxlnx/taste-skill&Date"><img src="https://api.star-history.com/svg?repos=Leonxlnx/taste-skill&type=Date" width="260" alt="Leonxlnx/taste-skill のスター推移グラフ"></a>
-
 <a href="https://www.star-history.com/#anthropics/skills&Date"><img src="https://api.star-history.com/svg?repos=anthropics/skills&type=Date" width="260" alt="anthropics/skills のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#Leonxlnx/taste-skill&Date"><img src="https://api.star-history.com/svg?repos=Leonxlnx/taste-skill&type=Date" width="260" alt="Leonxlnx/taste-skill のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#Graphify-Labs/graphify&Date"><img src="https://api.star-history.com/svg?repos=Graphify-Labs/graphify&type=Date" width="260" alt="Graphify-Labs/graphify のスター推移グラフ"></a>
 
@@ -146,16 +146,16 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | +75,080 | 2,502.7 | 210,016 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | +35,041 | 1,168.0 | 509,566 |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>編集できなくても、Web ページ感覚で動画に<br>`AI` | +24,356 | 811.9 | 113,259 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | +22,084 | 736.1 | 219,155 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | +19,020 | 634.0 | 327,702 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI が作る画面を、プロのデザインらしく<br>`AI` | +16,038 | 534.6 | 169,349 |
-| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | +14,436 | 481.2 | 299,723 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>AI が同じ見た目のページばかり作るのを止める<br>`AI` | +12,740 | 424.7 | 133,142 |
-| 9 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br>AI が脆弱性を探し、別の AI が一件ずつ検証<br>`AI` | +12,551 | 418.4 | 89,995 |
-| 10 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude スキルの書き方は、公式の例で学ぶ<br>`AI` | +12,363 | 412.1 | 211,597 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | +76,172 | 2,539.1 | 212,800 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | +34,515 | 1,150.5 | 510,459 |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br>編集できなくても、Web ページ感覚で動画に<br>`AI` | +24,219 | 807.3 | 113,671 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | +21,914 | 730.5 | 219,568 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | +19,200 | 640.0 | 328,535 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI が作る画面を、プロのデザインらしく<br>`AI` | +17,353 | 578.4 | 171,213 |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | +14,456 | 481.9 | 300,184 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)<br>AI が同じ見た目のページばかり作るのを止める<br>`AI` | +12,617 | 420.6 | 133,467 |
+| 9 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude スキルの書き方は、公式の例で学ぶ<br>`AI` | +12,471 | 415.7 | 212,153 |
+| 10 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br>AI が脆弱性を探し、別の AI が一件ずつ検証<br>`AI` | +12,321 | 410.7 | 90,190 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -176,9 +176,9 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 <a href="https://www.star-history.com/#Leonxlnx/taste-skill&Date"><img src="https://api.star-history.com/svg?repos=Leonxlnx/taste-skill&type=Date" width="260" alt="Leonxlnx/taste-skill のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#cloudflare/security-audit-skill&Date"><img src="https://api.star-history.com/svg?repos=cloudflare/security-audit-skill&type=Date" width="260" alt="cloudflare/security-audit-skill のスター推移グラフ"></a>
-
 <a href="https://www.star-history.com/#anthropics/skills&Date"><img src="https://api.star-history.com/svg?repos=anthropics/skills&type=Date" width="260" alt="anthropics/skills のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#cloudflare/security-audit-skill&Date"><img src="https://api.star-history.com/svg?repos=cloudflare/security-audit-skill&type=Date" width="260" alt="cloudflare/security-audit-skill のスター推移グラフ"></a>
 
 </details>
 
@@ -186,16 +186,16 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | +299,525 | 2,252.1 †<br><sub>÷133日</sub> | 299,723 |
-| 2 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | +509,249 | 2,004.9 †<br><sub>÷254日</sub> | 509,566 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | +219,003 | 1,123.1 †<br><sub>÷195日</sub> | 219,155 |
-| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>仕事を片付ける AI アシスタント、動くのは自分の端末<br>`AI` | +396,240 | 1,085.6 | 396,717 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | +327,592 | 963.5 †<br><sub>÷340日</sub> | 327,702 |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>使うほど仕事が上手くなる AI アシスタント<br>`AI` | +275,812 | 755.6 | 275,892 |
-| 7 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | +209,050 | 741.3 †<br><sub>÷282日</sub> | 210,016 |
-| 8 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大きすぎて読めない時は、まずこの地図から<br>`AI` | +164,458 | 620.6 †<br><sub>÷265日</sub> | 164,578 |
-| 9 | [yetone/magpie](https://github.com/yetone/magpie)<br>コーディング AI のモデルを替え、枠切れでも続行<br>`AI` | +51,765 | 562.7 †<br><sub>÷92日</sub> | 51,898 |
-| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>ターミナルで、オープンソースの AI がコードを書く<br>`AI` | +195,829 | 536.5 | 235,885 |
+| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | +300,004 | 2,238.8 †<br><sub>÷134日</sub> | 300,184 |
+| 2 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | +510,209 | 2,000.8 †<br><sub>÷255日</sub> | 510,459 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | +219,432 | 1,119.6 †<br><sub>÷196日</sub> | 219,568 |
+| 4 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>仕事を片付ける AI アシスタント、動くのは自分の端末<br>`AI` | +396,307 | 1,085.8 | 396,780 |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | +328,339 | 962.9 †<br><sub>÷341日</sub> | 328,535 |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>使うほど仕事が上手くなる AI アシスタント<br>`AI` | +276,049 | 756.3 | 276,134 |
+| 7 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | +211,967 | 749.0 †<br><sub>÷283日</sub> | 212,800 |
+| 8 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)<br>大きすぎて読めない時は、まずこの地図から<br>`AI` | +164,747 | 619.4 †<br><sub>÷266日</sub> | 164,845 |
+| 9 | [yetone/magpie](https://github.com/yetone/magpie)<br>コーディング AI のモデルを替え、枠切れでも続行<br>`AI` | +52,100 | 560.2 †<br><sub>÷93日</sub> | 52,203 |
+| 10 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>ターミナルで、オープンソースの AI がコードを書く<br>`AI` | +195,818 | 536.5 | 236,206 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -228,16 +228,16 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 総スター数 |
 |---|---|---:|
-| 1 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | 509,566 |
-| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>仕事を片付ける AI アシスタント、動くのは自分の端末<br>`AI` | 396,717 |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | 327,702 |
-| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | 299,723 |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>使うほど仕事が上手くなる AI アシスタント<br>`AI` | 275,892 |
-| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>ターミナルで、オープンソースの AI がコードを書く<br>`AI` | 235,885 |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | 219,155 |
-| 8 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude スキルの書き方は、公式の例で学ぶ<br>`AI` | 211,597 |
-| 9 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | 210,016 |
-| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI が作る画面を、プロのデザインらしく<br>`AI` | 169,349 |
+| 1 | [morluto/rea](https://github.com/morluto/rea)<br>AI でどんなソフトもクローンできる<br>`AI` | 510,459 |
+| 2 | [openclaw/openclaw](https://github.com/openclaw/openclaw)<br>仕事を片付ける AI アシスタント、動くのは自分の端末<br>`AI` | 396,780 |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br>コーディング AI に記憶・スキル・安全チェックを<br>`AI` | 328,535 |
+| 4 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)<br>欲しいエージェントは、プラグインで自分で組む<br>`AI` | 300,184 |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br>使うほど仕事が上手くなる AI アシスタント<br>`AI` | 276,134 |
+| 6 | [anomalyco/opencode](https://github.com/anomalyco/opencode)<br>ターミナルで、オープンソースの AI がコードを書く<br>`AI` | 236,206 |
+| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br>AI の無駄なコードを減らし、必要な所は正しく<br>`AI` | 219,568 |
+| 8 | [stablyai/orca](https://github.com/stablyai/orca)<br>複数の AI に書かせて、どれが良いか一目で<br>`AI` | 212,800 |
+| 9 | [anthropics/skills](https://github.com/anthropics/skills)<br>Claude スキルの書き方は、公式の例で学ぶ<br>`AI` | 212,153 |
+| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>AI が作る画面を、プロのデザインらしく<br>`AI` | 171,213 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -256,9 +256,9 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 <a href="https://www.star-history.com/#DietrichGebert/ponytail&Date"><img src="https://api.star-history.com/svg?repos=DietrichGebert/ponytail&type=Date" width="260" alt="DietrichGebert/ponytail のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#anthropics/skills&Date"><img src="https://api.star-history.com/svg?repos=anthropics/skills&type=Date" width="260" alt="anthropics/skills のスター推移グラフ"></a>
-
 <a href="https://www.star-history.com/#stablyai/orca&Date"><img src="https://api.star-history.com/svg?repos=stablyai/orca&type=Date" width="260" alt="stablyai/orca のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#anthropics/skills&Date"><img src="https://api.star-history.com/svg?repos=anthropics/skills&type=Date" width="260" alt="anthropics/skills のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#nextlevelbuilder/ui-ux-pro-max-skill&Date"><img src="https://api.star-history.com/svg?repos=nextlevelbuilder/ui-ux-pro-max-skill&type=Date" width="260" alt="nextlevelbuilder/ui-ux-pro-max-skill のスター推移グラフ"></a>
 
@@ -272,13 +272,8 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | 2026-12-22<br><sub>2.6 日</sub> | 1,168 | 450.3 |
-| 2 | [ehmo/imsg](https://github.com/ehmo/imsg)<br>Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparenc… | 2026-12-20<br><sub>4.3 日</sub> | 370 | 85.7 |
-| 3 | [ftooling/fcode](https://github.com/ftooling/fcode)<br>Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm | 2026-12-17<br><sub>6.8 日</sub> | 354 | 52.5 |
-| 4 | [hawerjamon/ai-character](https://github.com/hawerjamon/ai-character)<br>Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSO… | 2026-12-20<br><sub>3.7 日</sub> | 176 | 47.2 |
-| 5 | [chen9965/skillblock](https://github.com/chen9965/skillblock)<br>Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key… | 2026-12-17<br><sub>6.9 日</sub> | 255 | 37.1 |
-| 6 | [erkamyaman/rustify](https://github.com/erkamyaman/rustify)<br>Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything. | 2026-12-17<br><sub>6.8 日</sub> | 239 | 35.1 |
-| 7 | [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit)<br>Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no depen… | 2026-12-21<br><sub>2.8 日</sub> | 244 | 86.2 |
+| 1 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)<br>AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 | 2026-12-22<br><sub>3.6 日</sub> | 1,176 | 327.7 |
+| 2 | [ehmo/imsg](https://github.com/ehmo/imsg)<br>Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparenc… | 2026-12-20<br><sub>5.3 日</sub> | 476 | 89.6 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -287,30 +282,20 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 <a href="https://www.star-history.com/#ehmo/imsg&Date"><img src="https://api.star-history.com/svg?repos=ehmo/imsg&type=Date" width="260" alt="ehmo/imsg のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#ftooling/fcode&Date"><img src="https://api.star-history.com/svg?repos=ftooling/fcode&type=Date" width="260" alt="ftooling/fcode のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#hawerjamon/ai-character&Date"><img src="https://api.star-history.com/svg?repos=hawerjamon/ai-character&type=Date" width="260" alt="hawerjamon/ai-character のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#chen9965/skillblock&Date"><img src="https://api.star-history.com/svg?repos=chen9965/skillblock&type=Date" width="260" alt="chen9965/skillblock のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#erkamyaman/rustify&Date"><img src="https://api.star-history.com/svg?repos=erkamyaman/rustify&type=Date" width="260" alt="erkamyaman/rustify のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#abdelrahmanwesamgad/agentaudit&Date"><img src="https://api.star-history.com/svg?repos=abdelrahmanwesamgad/agentaudit&type=Date" width="260" alt="abdelrahmanwesamgad/agentaudit のスター推移グラフ"></a>
-
 </details>
 
 ### 今週もっとも伸びた（直近 7 日）
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | +531 | 75.9 | 97,545 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | +445 | 63.6 | 93,760 |
-| 3 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | +355 | 50.7 | 97,503 |
-| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | +306 | 43.7 | 71,215 |
-| 5 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | +247 | 35.3 | 37,366 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | +203 | 29.0 | 47,773 |
-| 7 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | +151 | 21.6 | 26,529 |
-| 8 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | +134 | 19.1 | 47,407 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | +527 | 75.3 | 97,616 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | +437 | 62.4 | 93,805 |
+| 3 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | +359 | 51.3 | 97,535 |
+| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | +298 | 42.6 | 71,240 |
+| 5 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | +250 | 35.7 | 37,403 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | +204 | 29.1 | 47,793 |
+| 7 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | +150 | 21.4 | 26,538 |
+| 8 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | +137 | 19.6 | 47,423 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -337,14 +322,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | +2,231 | 74.4 | 97,545 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | +1,393 | 46.4 | 93,760 |
-| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | +1,115 | 37.2 | 71,215 |
-| 4 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | +994 | 33.1 | 37,366 |
-| 5 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | +859 | 28.6 | 97,503 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | +702 | 23.4 | 47,773 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | +534 | 17.8 | 47,407 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | +404 | 13.5 | 26,529 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | +2,229 | 74.3 | 97,616 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | +1,414 | 47.1 | 93,805 |
+| 3 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | +1,104 | 36.8 | 71,240 |
+| 4 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | +983 | 32.8 | 37,403 |
+| 5 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | +873 | 29.1 | 97,535 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | +703 | 23.4 | 47,793 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | +527 | 17.6 | 47,423 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | +396 | 13.2 | 26,538 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -371,14 +356,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | +27,657 | 75.8 | 97,545 |
-| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | +19,720 | 54.0 | 93,760 |
-| 3 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | +15,448 | 42.3 | 37,366 |
-| 4 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | +14,078 | 38.6 | 97,503 |
-| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | +13,620 | 37.3 | 71,215 |
-| 6 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | +6,694 | 18.3 | 47,773 |
-| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | +6,307 | 17.3 | 47,407 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | +4,249 | 11.6 | 26,529 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | +27,699 | 75.9 | 97,616 |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | +19,715 | 54.0 | 93,805 |
+| 3 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | +15,466 | 42.4 | 37,403 |
+| 4 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | +14,070 | 38.5 | 97,535 |
+| 5 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | +13,624 | 37.3 | 71,240 |
+| 6 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | +6,699 | 18.4 | 47,793 |
+| 7 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | +6,302 | 17.3 | 47,423 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | +4,250 | 11.6 | 26,538 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -405,14 +390,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 総スター数 |
 |---|---|---:|
-| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | 97,545 |
-| 2 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | 97,503 |
-| 3 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | 93,760 |
-| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | 71,215 |
-| 5 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | 47,773 |
-| 6 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | 47,407 |
-| 7 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | 37,366 |
-| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | 26,529 |
+| 1 | [zed-industries/zed](https://github.com/zed-industries/zed)<br>すぐ開けて、みんなで一緒にコードを書ける<br>`開発者ツール` | 97,616 |
+| 2 | [oven-sh/bun](https://github.com/oven-sh/bun)<br>実行・バンドル・テスト・導入を 1 つで<br>`開発者ツール` | 97,535 |
+| 3 | [astral-sh/uv](https://github.com/astral-sh/uv)<br>Python パッケージの導入で待たされない<br>`開発者ツール` | 93,805 |
+| 4 | [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)<br>フォルダ全体の文字検索が grep より速い<br>`開発者ツール` | 71,240 |
+| 5 | [cli/cli](https://github.com/cli/cli)<br>ブラウザを開かず、コマンドラインで GitHub を操作<br>`開発者ツール` | 47,793 |
+| 6 | [helix-editor/helix](https://github.com/helix-editor/helix)<br>構文ハイライトも言語サーバーも内蔵のテキストエディタ<br>`開発者ツール` | 47,423 |
+| 7 | [jdx/mise](https://github.com/jdx/mise)<br>開発ツール・環境変数・タスクを 1 つで管理<br>`開発者ツール` | 37,403 |
+| 8 | [biomejs/biome](https://github.com/biomejs/biome)<br>Web コードの整形とチェックを 1 つで<br>`開発者ツール` | 26,538 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -443,15 +428,15 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui） | 2026-12-19<br><sub>5.3 日</sub> | 177 | 33.5 |
-| 2 | [Seren0721/FE](https://github.com/Seren0721/FE)<br>FE (Fuck Everything) — 纯 Rust 编写的 Android APK 静态逆向、反编译、SAST 安全审计与重打包工作台（CLI · MCP · 桌面端 GUI，零 JVM / 零 Android SDK） | 2026-12-18<br><sub>6.2 日</sub> | 102 | 16.4 |
+| 1 | [Barrierpacut/vibe-audit](https://github.com/Barrierpacut/vibe-audit)<br>Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor &am… | 2026-12-24<br><sub>1.0 日</sub> | 101 | 101.0 |
+| 2 | [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard)<br>轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui） | 2026-12-19<br><sub>6.3 日</sub> | 177 | 28.2 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
-<a href="https://www.star-history.com/#kamalyes/ransom-guard&Date"><img src="https://api.star-history.com/svg?repos=kamalyes/ransom-guard&type=Date" width="260" alt="kamalyes/ransom-guard のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#Barrierpacut/vibe-audit&Date"><img src="https://api.star-history.com/svg?repos=Barrierpacut/vibe-audit&type=Date" width="260" alt="Barrierpacut/vibe-audit のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#Seren0721/FE&Date"><img src="https://api.star-history.com/svg?repos=Seren0721/FE&type=Date" width="260" alt="Seren0721/FE のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#kamalyes/ransom-guard&Date"><img src="https://api.star-history.com/svg?repos=kamalyes/ransom-guard&type=Date" width="260" alt="kamalyes/ransom-guard のスター推移グラフ"></a>
 
 </details>
 
@@ -459,14 +444,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | +761 | 108.7 | 41,351 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | +173 | 24.7 | 34,005 |
-| 3 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | +115 | 16.4 | 34,621 |
-| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | +103 | 14.7 | 18,473 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>使っている依存は安全か、スキャンすればわかる<br>`セキュリティ` | +71 | 10.1 | 11,874 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | +66 | 9.4 | 13,536 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | +45 | 6.4 | 9,745 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | +11 | 1.6 | 9,052 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | +467 | 66.7 | 41,364 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | +164 | 23.4 | 34,017 |
+| 3 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | +117 | 16.7 | 34,632 |
+| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | +116 | 16.6 | 18,497 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>使っている依存は安全か、スキャンすればわかる<br>`セキュリティ` | +60 | 8.6 | 11,874 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | +57 | 8.1 | 13,539 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | +38 | 5.4 | 9,747 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | +7 | 1.0 | 9,053 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -493,14 +478,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | +1,737 | 57.9 | 41,351 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | +826 | 27.5 | 34,005 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | +571 | 19.0 | 18,473 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | +469 | 15.6 | 34,621 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>使っている依存は安全か、スキャンすればわかる<br>`セキュリティ` | +282 | 9.4 | 11,874 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | +215 | 7.2 | 13,536 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | +145 | 4.8 | 9,745 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | +45 | 1.5 | 9,052 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | +1,721 | 57.4 | 41,364 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | +814 | 27.1 | 34,017 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | +577 | 19.2 | 18,497 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | +471 | 15.7 | 34,632 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>使っている依存は安全か、スキャンすればわかる<br>`セキュリティ` | +272 | 9.1 | 11,874 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | +214 | 7.1 | 13,539 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | +141 | 4.7 | 9,747 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | +41 | 1.4 | 9,053 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -527,14 +512,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | +11,655 | 31.9 | 41,351 |
-| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | +8,171 | 22.4 | 34,005 |
-| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | +4,962 | 13.6 | 18,473 |
-| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | +3,950 | 10.8 | 34,621 |
-| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>使っている依存は安全か、スキャンすればわかる<br>`セキュリティ` | +3,741 | 10.2 | 11,874 |
-| 6 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | +2,423 | 6.6 | 13,536 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | +1,308 | 3.6 | 9,745 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | +550 | 1.5 | 9,052 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | +11,672 | 32.0 | 41,364 |
+| 2 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | +8,159 | 22.4 | 34,017 |
+| 3 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | +4,983 | 13.7 | 18,497 |
+| 4 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | +3,958 | 10.8 | 34,632 |
+| 5 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>使っている依存は安全か、スキャンすればわかる<br>`セキュリティ` | +3,725 | 10.2 | 11,874 |
+| 6 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | +2,419 | 6.6 | 13,539 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | +1,307 | 3.6 | 9,747 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | +548 | 1.5 | 9,053 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -561,14 +546,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 総スター数 |
 |---|---|---:|
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | 41,351 |
-| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | 34,621 |
-| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | 34,005 |
-| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | 18,473 |
-| 5 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | 13,536 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy)<br>コンテナもコードも、安全チェックは 1 回で<br>`セキュリティ` | 41,364 |
+| 2 | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)<br>アプリのセキュリティは、この簡潔な手引きで<br>`セキュリティ` | 34,632 |
+| 3 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei)<br>テンプレート 1 つで、脆弱性を一括スキャン<br>`セキュリティ` | 34,017 |
+| 4 | [semgrep/semgrep](https://github.com/semgrep/semgrep)<br>コードの問題は、コミット前に見つけ出す<br>`セキュリティ` | 18,497 |
+| 5 | [anchore/grype](https://github.com/anchore/grype)<br>コンテナイメージに脆弱性がないか、スキャンで確認<br>`セキュリティ` | 13,539 |
 | 6 | [google/osv-scanner](https://github.com/google/osv-scanner)<br>使っている依存は安全か、スキャンすればわかる<br>`セキュリティ` | 11,874 |
-| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | 9,745 |
-| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | 9,052 |
+| 7 | [falcosecurity/falco](https://github.com/falcosecurity/falco)<br>クラウドの異常に、すぐ気づける<br>`セキュリティ` | 9,747 |
+| 8 | [securego/gosec](https://github.com/securego/gosec)<br>Go コードのセキュリティ問題を、スキャンで見つける<br>`セキュリティ` | 9,053 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -599,16 +584,25 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [charles-grove/grove](https://github.com/charles-grove/grove)<br>Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. | 2026-12-23<br><sub>1.2 日</sub> | 111 | 93.0 |
-| 2 | [leofrichudde/DevNest](https://github.com/leofrichudde/DevNest)<br>A Windows desktop workspace for local projects, npm services, Docker, Git and GitHub. Built with Rust, Tauri and React. | 2026-12-22<br><sub>2.1 日</sub> | 136 | 64.1 |
-| 3 | [postory-io/postory](https://github.com/postory-io/postory)<br>Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels for TikTok, Instagram, YouTube, X, LinkedIn and more. Self-ho… | 2026-12-19<br><sub>4.8 日</sub> | 100 | 21.0 |
+| 1 | [yaojingang/AIChat](https://github.com/yaojingang/AIChat)<br>AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验 | 2026-12-21<br><sub>4.6 日</sub> | 254 | 55.6 |
+| 2 | [charles-grove/grove](https://github.com/charles-grove/grove)<br>Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. | 2026-12-23<br><sub>2.2 日</sub> | 112 | 51.2 |
+| 3 | [leofrichudde/Devroft](https://github.com/leofrichudde/Devroft)<br>A Windows workspace for local projects, npm services, Git, GitHub and Docker. Built with Rust, Tauri and React. Formerly DevNest. | 2026-12-22<br><sub>3.1 日</sub> | 136 | 43.6 |
+| 4 | [MateuszJuszczyk/t3-openbot](https://github.com/MateuszJuszczyk/t3-openbot)<br>Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions. | 2026-12-21<br><sub>3.7 日</sub> | 122 | 32.6 |
+| 5 | [jeanxcrj/good-rag](https://github.com/jeanxcrj/good-rag)<br>Good Rag is a typesetting tool for print and web. | 2026-12-22<br><sub>3.1 日</sub> | 101 | 32.0 |
+| 6 | [postory-io/postory](https://github.com/postory-io/postory)<br>Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels for TikTok, Instagram, YouTube, X, LinkedIn and more. Self-ho… | 2026-12-19<br><sub>5.8 日</sub> | 101 | 17.6 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
+<a href="https://www.star-history.com/#yaojingang/AIChat&Date"><img src="https://api.star-history.com/svg?repos=yaojingang/AIChat&type=Date" width="260" alt="yaojingang/AIChat のスター推移グラフ"></a>
+
 <a href="https://www.star-history.com/#charles-grove/grove&Date"><img src="https://api.star-history.com/svg?repos=charles-grove/grove&type=Date" width="260" alt="charles-grove/grove のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#leofrichudde/DevNest&Date"><img src="https://api.star-history.com/svg?repos=leofrichudde/DevNest&type=Date" width="260" alt="leofrichudde/DevNest のスター推移グラフ"></a>
+<a href="https://www.star-history.com/#leofrichudde/Devroft&Date"><img src="https://api.star-history.com/svg?repos=leofrichudde/Devroft&type=Date" width="260" alt="leofrichudde/Devroft のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#MateuszJuszczyk/t3-openbot&Date"><img src="https://api.star-history.com/svg?repos=MateuszJuszczyk/t3-openbot&type=Date" width="260" alt="MateuszJuszczyk/t3-openbot のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#jeanxcrj/good-rag&Date"><img src="https://api.star-history.com/svg?repos=jeanxcrj/good-rag&type=Date" width="260" alt="jeanxcrj/good-rag のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#postory-io/postory&Date"><img src="https://api.star-history.com/svg?repos=postory-io/postory&type=Date" width="260" alt="postory-io/postory のスター推移グラフ"></a>
 
@@ -618,14 +612,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | +696 | 99.4 | 131,497 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | +365 | 52.1 | 251,527 |
-| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | +318 | 45.4 | 90,329 |
-| 4 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | +251 | 35.9 | 55,409 |
-| 5 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | +221 | 31.6 | 64,860 |
-| 6 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | +219 | 31.3 | 144,012 |
-| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | +192 | 27.4 | 99,188 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | +126 | 18.0 | 50,838 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | +710 | 101.4 | 131,586 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | +396 | 56.6 | 251,583 |
+| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | +354 | 50.6 | 90,383 |
+| 4 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | +266 | 38.0 | 55,464 |
+| 5 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | +226 | 32.3 | 64,888 |
+| 6 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | +224 | 32.0 | 144,041 |
+| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | +206 | 29.4 | 99,205 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | +128 | 18.3 | 50,851 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -652,14 +646,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | +2,789 | 93.0 | 131,497 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | +1,167 | 38.9 | 251,527 |
-| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | +818 | 27.3 | 90,329 |
-| 4 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | +792 | 26.4 | 64,860 |
-| 5 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | +744 | 24.8 | 144,012 |
-| 6 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | +727 | 24.2 | 99,188 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | +536 | 17.9 | 55,409 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | +345 | 11.5 | 50,838 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | +2,762 | 92.1 | 131,586 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | +1,226 | 40.9 | 251,583 |
+| 3 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | +867 | 28.9 | 90,383 |
+| 4 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | +792 | 26.4 | 64,888 |
+| 5 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | +739 | 24.6 | 144,041 |
+| 6 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | +723 | 24.1 | 99,205 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | +586 | 19.5 | 55,464 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | +352 | 11.7 | 50,851 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -686,14 +680,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | +30,132 | 82.6 | 131,497 |
-| 2 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | +13,393 | 36.7 | 251,527 |
-| 3 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | +10,775 | 29.5 | 64,860 |
-| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | +9,824 | 26.9 | 144,012 |
-| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | +8,926 | 24.5 | 99,188 |
-| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | +6,333 | 17.4 | 90,329 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | +3,751 | 10.3 | 55,409 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | +3,547 | 9.7 | 50,838 |
+| 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | +30,191 | 82.7 | 131,586 |
+| 2 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | +13,439 | 36.8 | 251,583 |
+| 3 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | +10,789 | 29.6 | 64,888 |
+| 4 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | +9,839 | 27.0 | 144,041 |
+| 5 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | +8,946 | 24.5 | 99,205 |
+| 6 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | +6,392 | 17.5 | 90,383 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | +3,799 | 10.4 | 55,464 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | +3,551 | 9.7 | 50,851 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -720,14 +714,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 総スター数 |
 |---|---|---:|
-| 1 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | 251,527 |
-| 2 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | 144,012 |
-| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | 131,497 |
-| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | 99,188 |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | 90,329 |
-| 6 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | 64,860 |
-| 7 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | 55,409 |
-| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | 50,838 |
+| 1 | [facebook/react](https://github.com/facebook/react)<br>Web もネイティブアプリの画面も、これで作る<br>`Web / フロントエンド` | 251,583 |
+| 2 | [vercel/next.js](https://github.com/vercel/next.js)<br>React でサイトを丸ごと、フロントから裏側まで<br>`Web / フロントエンド` | 144,041 |
+| 3 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui)<br>見栄えの良い部品。コードは自分のもの、自由に改造<br>`Web / フロントエンド` | 131,586 |
+| 4 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)<br>CSS を大量に書かなくても、独自デザインに<br>`Web / フロントエンド` | 99,205 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte)<br>書いた部品を、コンパイラが効率的な Web コードに<br>`Web / フロントエンド` | 90,383 |
+| 6 | [withastro/astro](https://github.com/withastro/astro)<br>コンテンツ中心のサイトを、軽量な出力で作る<br>`Web / フロントエンド` | 64,888 |
+| 7 | [vuejs/core](https://github.com/vuejs/core)<br>小さなページから始め、使う分だけ学べる<br>`Web / フロントエンド` | 55,464 |
+| 8 | [tanstack/query](https://github.com/tanstack/query)<br>データ取得とキャッシュは、これに任せる<br>`Web / フロントエンド` | 50,851 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -758,27 +752,15 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [wmcparla/dragoman](https://github.com/wmcparla/dragoman)<br>Manage the switches you already own from a UniFi Network controller: Cisco, OpenWrt, and starting points for MikroTik, Juniper, Omada and Netgear | 2026-12-21<br><sub>3.5 日</sub> | 137 | 39.5 |
-| 2 | [KulkarniGopal406/blackbox-ai](https://github.com/KulkarniGopal406/blackbox-ai)<br>Blackbox AI is built for developers who need code search and generation across large repositories, available on Windows with multi-file editing and a terminal-… | 2026-12-22<br><sub>1.6 日</sub> | 149 | 90.2 |
-| 3 | [OldDat4Bird05/langsmith](https://github.com/OldDat4Bird05/langsmith)<br>Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith. | 2026-12-22<br><sub>1.6 日</sub> | 146 | 89.7 |
-| 4 | [ravilab619/braintrust-data](https://github.com/ravilab619/braintrust-data)<br>Braintrust Data is an observability and evaluation platform that helps developers monitor and improve the reliability of LLM applications. | 2026-12-22<br><sub>1.7 日</sub> | 147 | 87.8 |
-| 5 | [chauh332/mlflow-tracing](https://github.com/chauh332/mlflow-tracing)<br>Mlflow Tracing is an observability library that records the steps and inputs of LLM and agent applications so developers can inspect and debug each run. | 2026-12-22<br><sub>1.7 日</sub> | 146 | 87.2 |
-| 6 | [rawilliams486/langfuse-evals](https://github.com/rawilliams486/langfuse-evals)<br>Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals. | 2026-12-22<br><sub>1.6 日</sub> | 140 | 86.8 |
+| 1 | [boracomet/gocker](https://github.com/boracomet/gocker)<br>Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD. | 2026-12-22<br><sub>2.9 日</sub> | 199 | 69.9 |
+| 2 | [wmcparla/dragoman](https://github.com/wmcparla/dragoman)<br>Manage the switches you already own from a UniFi Network controller: Cisco, OpenWrt, and starting points for MikroTik, Juniper, Omada and Netgear | 2026-12-21<br><sub>4.5 日</sub> | 171 | 38.3 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
+<a href="https://www.star-history.com/#boracomet/gocker&Date"><img src="https://api.star-history.com/svg?repos=boracomet/gocker&type=Date" width="260" alt="boracomet/gocker のスター推移グラフ"></a>
+
 <a href="https://www.star-history.com/#wmcparla/dragoman&Date"><img src="https://api.star-history.com/svg?repos=wmcparla/dragoman&type=Date" width="260" alt="wmcparla/dragoman のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#KulkarniGopal406/blackbox-ai&Date"><img src="https://api.star-history.com/svg?repos=KulkarniGopal406/blackbox-ai&type=Date" width="260" alt="KulkarniGopal406/blackbox-ai のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#OldDat4Bird05/langsmith&Date"><img src="https://api.star-history.com/svg?repos=OldDat4Bird05/langsmith&type=Date" width="260" alt="OldDat4Bird05/langsmith のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#ravilab619/braintrust-data&Date"><img src="https://api.star-history.com/svg?repos=ravilab619/braintrust-data&type=Date" width="260" alt="ravilab619/braintrust-data のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#chauh332/mlflow-tracing&Date"><img src="https://api.star-history.com/svg?repos=chauh332/mlflow-tracing&type=Date" width="260" alt="chauh332/mlflow-tracing のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#rawilliams486/langfuse-evals&Date"><img src="https://api.star-history.com/svg?repos=rawilliams486/langfuse-evals&type=Date" width="260" alt="rawilliams486/langfuse-evals のスター推移グラフ"></a>
 
 </details>
 
@@ -786,21 +768,21 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | +269 | 38.4 | 80,432 |
-| 2 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | +245 | 35.0 | 39,407 |
-| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | +236 | 33.7 | 127,810 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | +194 | 27.7 | 68,421 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | +192 | 27.4 | 66,165 |
-| 6 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | +183 | 26.1 | 78,559 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | +136 | 19.4 | 50,601 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | +57 | 8.1 | 26,059 |
+| 1 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | +270 | 38.6 | 39,460 |
+| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | +268 | 38.3 | 80,461 |
+| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | +246 | 35.1 | 127,843 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | +191 | 27.3 | 68,439 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | +184 | 26.3 | 66,177 |
+| 6 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | +172 | 24.6 | 78,578 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | +137 | 19.6 | 50,610 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | +54 | 7.7 | 26,058 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
-<a href="https://www.star-history.com/#caddyserver/caddy&Date"><img src="https://api.star-history.com/svg?repos=caddyserver/caddy&type=Date" width="260" alt="caddyserver/caddy のスター推移グラフ"></a>
-
 <a href="https://www.star-history.com/#docker/compose&Date"><img src="https://api.star-history.com/svg?repos=docker/compose&type=Date" width="260" alt="docker/compose のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#caddyserver/caddy&Date"><img src="https://api.star-history.com/svg?repos=caddyserver/caddy&type=Date" width="260" alt="caddyserver/caddy のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#kubernetes/kubernetes&Date"><img src="https://api.star-history.com/svg?repos=kubernetes/kubernetes&type=Date" width="260" alt="kubernetes/kubernetes のスター推移グラフ"></a>
 
@@ -820,23 +802,23 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | +1,089 | 36.3 | 80,432 |
-| 2 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | +819 | 27.3 | 68,421 |
-| 3 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | +811 | 27.0 | 127,810 |
-| 4 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | +709 | 23.6 | 78,559 |
-| 5 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | +602 | 20.1 | 39,407 |
-| 6 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | +573 | 19.1 | 66,165 |
-| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | +368 | 12.3 | 50,601 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | +160 | 5.3 | 26,059 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | +1,072 | 35.7 | 80,461 |
+| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | +837 | 27.9 | 127,843 |
+| 3 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | +818 | 27.3 | 68,439 |
+| 4 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | +701 | 23.4 | 78,578 |
+| 5 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | +649 | 21.6 | 39,460 |
+| 6 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | +574 | 19.1 | 66,177 |
+| 7 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | +377 | 12.6 | 50,610 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | +159 | 5.3 | 26,058 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
 <a href="https://www.star-history.com/#caddyserver/caddy&Date"><img src="https://api.star-history.com/svg?repos=caddyserver/caddy&type=Date" width="260" alt="caddyserver/caddy のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#prometheus/prometheus&Date"><img src="https://api.star-history.com/svg?repos=prometheus/prometheus&type=Date" width="260" alt="prometheus/prometheus のスター推移グラフ"></a>
-
 <a href="https://www.star-history.com/#kubernetes/kubernetes&Date"><img src="https://api.star-history.com/svg?repos=kubernetes/kubernetes&type=Date" width="260" alt="kubernetes/kubernetes のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#prometheus/prometheus&Date"><img src="https://api.star-history.com/svg?repos=prometheus/prometheus&type=Date" width="260" alt="prometheus/prometheus のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#grafana/grafana&Date"><img src="https://api.star-history.com/svg?repos=grafana/grafana&type=Date" width="260" alt="grafana/grafana のスター推移グラフ"></a>
 
@@ -854,14 +836,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | +12,625 | 34.6 | 80,432 |
-| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | +9,716 | 26.6 | 127,810 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | +8,042 | 22.0 | 78,559 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | +7,252 | 19.9 | 68,421 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | +6,258 | 17.1 | 66,165 |
-| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | +3,926 | 10.8 | 50,601 |
-| 7 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | +3,177 | 8.7 | 39,407 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | +2,002 | 5.5 | 26,059 |
+| 1 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | +12,637 | 34.6 | 80,461 |
+| 2 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | +9,735 | 26.7 | 127,843 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | +8,043 | 22.0 | 78,578 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | +7,253 | 19.9 | 68,439 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | +6,249 | 17.1 | 66,177 |
+| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | +3,934 | 10.8 | 50,610 |
+| 7 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | +3,226 | 8.8 | 39,460 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | +1,996 | 5.5 | 26,058 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -888,14 +870,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 総スター数 |
 |---|---|---:|
-| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | 127,810 |
-| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | 80,432 |
-| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | 78,559 |
-| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | 68,421 |
-| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | 66,165 |
-| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | 50,601 |
-| 7 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | 39,407 |
-| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | 26,059 |
+| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)<br>コンテナが増えても、配備と拡張は任せる<br>`インフラ` | 127,843 |
+| 2 | [caddyserver/caddy](https://github.com/caddyserver/caddy)<br>Web サーバー構築、HTTPS は自動で設定<br>`インフラ` | 80,461 |
+| 3 | [grafana/grafana](https://github.com/grafana/grafana)<br>指標・ログ・トレースを 1 つのパネルに<br>`インフラ` | 78,578 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus)<br>システムの不具合は、アラートが先に知らせる<br>`インフラ` | 68,439 |
+| 5 | [traefik/traefik](https://github.com/traefik/traefik)<br>サービスが増えても、通信は自動で振り分け<br>`インフラ` | 66,177 |
+| 6 | [hashicorp/terraform](https://github.com/hashicorp/terraform)<br>クラウド資源をコードにして、レビューもバージョン管理も<br>`インフラ` | 50,610 |
+| 7 | [docker/compose](https://github.com/docker/compose)<br>複数のコンテナを 1 つのファイルでまとめて動かす<br>`インフラ` | 39,460 |
+| 8 | [pulumi/pulumi](https://github.com/pulumi/pulumi)<br>使い慣れた言語で、クラウド資源を管理<br>`インフラ` | 26,058 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -926,15 +908,12 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
 |---|---|---|---:|---:|
-| 1 | [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove)<br>Zero images. 20,000 animated pixel art sprites in pure JavaScript (4,000 subjects x 5 styles, 12fps, CC0). | 2026-12-21<br><sub>3.0 日</sub> | 187 | 61.7 |
-| 2 | [krishnaghosh502/refact-ai](https://github.com/krishnaghosh502/refact-ai)<br>Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring,… | 2026-12-22<br><sub>1.6 日</sub> | 149 | 91.4 |
+| 1 | [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove)<br>Zero images. 25,000 animated pixel art sprites in pure JS (5,000 subjects x 5 styles, CC0) | 2026-12-21<br><sub>4.0 日</sub> | 205 | 50.9 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
 <a href="https://www.star-history.com/#goemon-labs/pixel-grove&Date"><img src="https://api.star-history.com/svg?repos=goemon-labs/pixel-grove&type=Date" width="260" alt="goemon-labs/pixel-grove のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#krishnaghosh502/refact-ai&Date"><img src="https://api.star-history.com/svg?repos=krishnaghosh502/refact-ai&type=Date" width="260" alt="krishnaghosh502/refact-ai のスター推移グラフ"></a>
 
 </details>
 
@@ -942,13 +921,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | +475 | 67.9 | 138,006 |
-| 2 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | +289 | 41.3 | 33,375 |
-| 3 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | +199 | 28.4 | 63,730 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | +169 | 24.1 | 26,721 |
-| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | +102 | 14.6 | 10,023 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | +49 | 7.0 | 43,253 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | +34 | 4.9 | 7,987 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | +483 | 69.0 | 138,051 |
+| 2 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | +266 | 38.0 | 33,394 |
+| 3 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | +198 | 28.3 | 63,760 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | +162 | 23.1 | 26,748 |
+| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | +92 | 13.1 | 10,034 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | +57 | 8.1 | 43,269 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | +28 | 4.0 | 7,989 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>After Effects のアニメを、そのまま iOS に<br>`デザイン / クリエイティブ` | +0 | 0.0 | 43 |
 
 <details>
@@ -976,13 +955,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | +1,964 | 65.5 | 138,006 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | +1,157 | 38.6 | 63,730 |
-| 3 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | +844 | 28.1 | 33,375 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | +808 | 26.9 | 26,721 |
-| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | +504 | 16.8 | 10,023 |
-| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | +364 | 12.1 | 43,253 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | +153 | 5.1 | 7,987 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | +1,947 | 64.9 | 138,051 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | +1,154 | 38.5 | 63,760 |
+| 3 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | +846 | 28.2 | 33,394 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | +808 | 26.9 | 26,748 |
+| 5 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | +491 | 16.4 | 10,034 |
+| 6 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | +347 | 11.6 | 43,269 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | +149 | 5.0 | 7,989 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>After Effects のアニメを、そのまま iOS に<br>`デザイン / クリエイティブ` | +0 | 0.0 | 43 |
 
 <details>
@@ -1010,13 +989,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | +26,659 | 73.0 | 138,006 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | +21,054 | 57.7 | 63,730 |
-| 3 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | +6,924 | 19.0 | 10,023 |
-| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | +6,803 | 18.6 | 26,721 |
-| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | +4,318 | 11.8 | 43,253 |
-| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | +2,129 | 5.8 | 7,987 |
-| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | +2,057 | 5.6 | 33,375 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | +26,662 | 73.0 | 138,051 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | +21,076 | 57.7 | 63,760 |
+| 3 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | +6,925 | 19.0 | 10,034 |
+| 4 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | +6,813 | 18.7 | 26,748 |
+| 5 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | +4,323 | 11.8 | 43,269 |
+| 6 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | +2,131 | 5.8 | 7,989 |
+| 7 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | +2,075 | 5.7 | 33,394 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>After Effects のアニメを、そのまま iOS に<br>`デザイン / クリエイティブ` | +1 | 0.0 | 43 |
 
 <details>
@@ -1044,13 +1023,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 総スター数 |
 |---|---|---:|
-| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | 138,006 |
-| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | 63,730 |
-| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | 43,253 |
-| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | 33,375 |
-| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | 26,721 |
-| 6 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | 10,023 |
-| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | 7,987 |
+| 1 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)<br>開いてすぐ描ける、紙に落書きする感覚で<br>`デザイン / クリエイティブ` | 138,051 |
+| 2 | [penpot/penpot](https://github.com/penpot/penpot)<br>チームで一緒にデザイン、オープンソースの基盤で<br>`デザイン / クリエイティブ` | 63,760 |
+| 3 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui)<br>Tailwind 用の部品が最初から揃っている<br>`デザイン / クリエイティブ` | 43,269 |
+| 4 | [airbnb/lottie-web](https://github.com/airbnb/lottie-web)<br>After Effects のアニメを、そのまま Web に<br>`デザイン / クリエイティブ` | 33,394 |
+| 5 | [lucide-icons/lucide](https://github.com/lucide-icons/lucide)<br>スタイルが揃ったアイコン一式、すぐ使える<br>`デザイン / クリエイティブ` | 26,748 |
+| 6 | [jgraph/drawio](https://github.com/jgraph/drawio)<br>作図もホワイトボードも、1 つのエディタで<br>`デザイン / クリエイティブ` | 10,034 |
+| 7 | [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage)<br>誰でも使える、柔軟なアイコンファミリー<br>`デザイン / クリエイティブ` | 7,989 |
 | 8 | [lottiefiles/lottie-ios](https://github.com/lottiefiles/lottie-ios)<br>After Effects のアニメを、そのまま iOS に<br>`デザイン / クリエイティブ` | 43 |
 
 <details>
@@ -1080,59 +1059,29 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 ### 7 日以内の新着で最も熱いリポジトリ（作成から 7 日以内）
 
-| # | プロジェクト | 作成日（UTC） | 総スター数 | スター/日 |
-|---|---|---|---:|---:|
-| 1 | [polatmelissa81/synapse-audio-the-legend-hz](https://github.com/polatmelissa81/synapse-audio-the-legend-hz)<br>Synapse Audio The Legend Hz; vintage synthesizer plugin for the Windows desktop; dual oscillators, Moog-style ladder filter and modulation routing. Producers a… | 2026-12-22<br><sub>1.6 日</sub> | 147 | 90.4 |
-| 2 | [abui84/air-music-tech-hybrid-3](https://github.com/abui84/air-music-tech-hybrid-3)<br>Air Music Tech Hybrid 3 is a subtractive and wavetable synth plugin for Windows producers, combining dual oscillators with a filter section and 1000+ presets f… | 2026-12-22<br><sub>1.7 日</sub> | 149 | 90.0 |
-| 3 | [kozlov-monica-10/vespa-ai](https://github.com/kozlov-monica-10/vespa-ai)<br>Analyzes resumes and job descriptions to rank candidates against role requirements with Vespa AI. | 2026-12-22<br><sub>1.6 日</sub> | 146 | 89.9 |
-| 4 | [laual1994/singlestore-ai](https://github.com/laual1994/singlestore-ai)<br>For data teams building AI apps, Singlestore AI is the platform that unifies vector, relational, and full-text search in one SQL database engine. | 2026-12-22<br><sub>1.7 日</sub> | 148 | 88.4 |
-| 5 | [devlinkreal/air-music-tech-structure-2](https://github.com/devlinkreal/air-music-tech-structure-2)<br>Air Music Tech Structure 2; sample-based instrument workstation for the Windows desktop; multi-part patches, key and velocity zones, plus round-robin sample pl… | 2026-12-22<br><sub>1.7 日</sub> | 145 | 87.6 |
-| 6 | [arifjain/air-music-tech-loom-2](https://github.com/arifjain/air-music-tech-loom-2)<br>Synthesizes layered evolving pads and textures with spectral filtering and morphing controls in the Windows plugin Loom 2 by Air Music Tech. | 2026-12-22<br><sub>1.7 日</sub> | 144 | 87.0 |
-| 7 | [Kuznetsovmegan/air-music-tech-vacuum-pro](https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro)<br>Air Music Tech Vacuum Pro is a vacuum tube synthesizer plugin for Windows DAWs. Includes dual tube oscillators, analog-style filtering and built-in chorus, del… | 2026-12-22<br><sub>1.7 日</sub> | 144 | 87.0 |
-| 8 | [AjayBelyaev7/air-music-tech-mini-grand](https://github.com/AjayBelyaev7/air-music-tech-mini-grand)<br>Air Music Tech Mini Grand; acoustic grand piano instrument for Windows desktop; 7 velocity layers, 12 presets and built-in reverb, adjustable lid and mic posit… | 2026-12-22<br><sub>1.7 日</sub> | 143 | 86.4 |
-
-<details>
-<summary>このランキングのスター推移</summary>
-
-<a href="https://www.star-history.com/#polatmelissa81/synapse-audio-the-legend-hz&Date"><img src="https://api.star-history.com/svg?repos=polatmelissa81/synapse-audio-the-legend-hz&type=Date" width="260" alt="polatmelissa81/synapse-audio-the-legend-hz のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#abui84/air-music-tech-hybrid-3&Date"><img src="https://api.star-history.com/svg?repos=abui84/air-music-tech-hybrid-3&type=Date" width="260" alt="abui84/air-music-tech-hybrid-3 のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#kozlov-monica-10/vespa-ai&Date"><img src="https://api.star-history.com/svg?repos=kozlov-monica-10/vespa-ai&type=Date" width="260" alt="kozlov-monica-10/vespa-ai のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#laual1994/singlestore-ai&Date"><img src="https://api.star-history.com/svg?repos=laual1994/singlestore-ai&type=Date" width="260" alt="laual1994/singlestore-ai のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#devlinkreal/air-music-tech-structure-2&Date"><img src="https://api.star-history.com/svg?repos=devlinkreal/air-music-tech-structure-2&type=Date" width="260" alt="devlinkreal/air-music-tech-structure-2 のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#arifjain/air-music-tech-loom-2&Date"><img src="https://api.star-history.com/svg?repos=arifjain/air-music-tech-loom-2&type=Date" width="260" alt="arifjain/air-music-tech-loom-2 のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#Kuznetsovmegan/air-music-tech-vacuum-pro&Date"><img src="https://api.star-history.com/svg?repos=Kuznetsovmegan/air-music-tech-vacuum-pro&type=Date" width="260" alt="Kuznetsovmegan/air-music-tech-vacuum-pro のスター推移グラフ"></a>
-
-<a href="https://www.star-history.com/#AjayBelyaev7/air-music-tech-mini-grand&Date"><img src="https://api.star-history.com/svg?repos=AjayBelyaev7/air-music-tech-mini-grand&type=Date" width="260" alt="AjayBelyaev7/air-music-tech-mini-grand のスター推移グラフ"></a>
-
-</details>
+今回の実行で条件を満たす新着リポジトリはありませんでした。
 
 ### 今週もっとも伸びた（直近 7 日）
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | +337 | 48.1 | 44,374 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | +195 | 27.9 | 51,759 |
-| 3 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | +179 | 25.6 | 34,538 |
-| 4 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | +140 | 20.0 | 76,108 |
-| 5 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | +89 | 12.7 | 40,881 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | +52 | 7.4 | 14,345 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | +30 | 4.3 | 17,472 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>ブラウザでコードを書き、結果をその場で確認<br>`データ` | +18 | 2.6 | 13,511 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | +342 | 48.9 | 44,427 |
+| 2 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | +203 | 29.0 | 34,537 |
+| 3 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | +198 | 28.3 | 51,770 |
+| 4 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | +122 | 17.4 | 76,123 |
+| 5 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | +108 | 15.4 | 40,900 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | +51 | 7.3 | 14,352 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | +32 | 4.6 | 17,474 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>ブラウザでコードを書き、結果をその場で確認<br>`データ` | +16 | 2.3 | 13,511 |
 
 <details>
 <summary>このランキングのスター推移</summary>
 
 <a href="https://www.star-history.com/#duckdb/duckdb&Date"><img src="https://api.star-history.com/svg?repos=duckdb/duckdb&type=Date" width="260" alt="duckdb/duckdb のスター推移グラフ"></a>
 
-<a href="https://www.star-history.com/#ClickHouse/ClickHouse&Date"><img src="https://api.star-history.com/svg?repos=ClickHouse/ClickHouse&type=Date" width="260" alt="ClickHouse/ClickHouse のスター推移グラフ"></a>
-
 <a href="https://www.star-history.com/#apache/kafka&Date"><img src="https://api.star-history.com/svg?repos=apache/kafka&type=Date" width="260" alt="apache/kafka のスター推移グラフ"></a>
+
+<a href="https://www.star-history.com/#ClickHouse/ClickHouse&Date"><img src="https://api.star-history.com/svg?repos=ClickHouse/ClickHouse&type=Date" width="260" alt="ClickHouse/ClickHouse のスター推移グラフ"></a>
 
 <a href="https://www.star-history.com/#apache/superset&Date"><img src="https://api.star-history.com/svg?repos=apache/superset&type=Date" width="260" alt="apache/superset のスター推移グラフ"></a>
 
@@ -1150,14 +1099,14 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | +1,148 | 38.3 | 44,374 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | +738 | 24.6 | 51,759 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | +552 | 18.4 | 76,108 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | +467 | 15.6 | 40,881 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | +366 | 12.2 | 34,538 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | +155 | 5.2 | 14,345 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | +152 | 5.1 | 17,472 |
-| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>ブラウザでコードを書き、結果をその場で確認<br>`データ` | +60 | 2.0 | 13,511 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | +1,163 | 38.8 | 44,427 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | +736 | 24.5 | 51,770 |
+| 3 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | +540 | 18.0 | 76,123 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | +472 | 15.7 | 40,900 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | +391 | 13.0 | 34,537 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | +160 | 5.3 | 14,352 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | +153 | 5.1 | 17,474 |
+| 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>ブラウザでコードを書き、結果をその場で確認<br>`データ` | +59 | 2.0 | 13,511 |
 
 <details>
 <summary>このランキングのスター推移</summary>
@@ -1184,13 +1133,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 増加数 | スター/日 | 総スター数 |
 |---|---|---:|---:|---:|
-| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | +9,877 | 27.1 | 44,374 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | +7,622 | 20.9 | 51,759 |
-| 3 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | +7,423 | 20.3 | 76,108 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | +4,737 | 13.0 | 40,881 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | +3,346 | 9.2 | 34,538 |
-| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | +2,465 | 6.8 | 14,345 |
-| 7 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | +1,329 | 3.6 | 17,472 |
+| 1 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | +9,908 | 27.1 | 44,427 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | +7,629 | 20.9 | 51,770 |
+| 3 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | +7,424 | 20.3 | 76,123 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | +4,751 | 13.0 | 40,900 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | +3,370 | 9.2 | 34,537 |
+| 6 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | +2,473 | 6.8 | 14,352 |
+| 7 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | +1,329 | 3.6 | 17,474 |
 | 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>ブラウザでコードを書き、結果をその場で確認<br>`データ` | +824 | 2.3 | 13,511 |
 
 <details>
@@ -1218,13 +1167,13 @@ GitHub Trending は GitHub 公式のページです。GitHub Risers は独立し
 
 | # | プロジェクト | 総スター数 |
 |---|---|---:|
-| 1 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | 76,108 |
-| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | 51,759 |
-| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | 44,374 |
-| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | 40,881 |
-| 5 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | 34,538 |
-| 6 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | 17,472 |
-| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | 14,345 |
+| 1 | [apache/superset](https://github.com/apache/superset)<br>データは、グラフにすれば見えてくる<br>`データ` | 76,123 |
+| 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)<br>大量データのリアルタイム分析をオープンソースで<br>`データ` | 51,770 |
+| 3 | [duckdb/duckdb](https://github.com/duckdb/duckdb)<br>データベースサーバーなしで、SQL 分析ができる<br>`データ` | 44,427 |
+| 4 | [pola-rs/polars](https://github.com/pola-rs/polars)<br>表データの処理が速く、待たされない<br>`データ` | 40,900 |
+| 5 | [apache/kafka](https://github.com/apache/kafka)<br>システム間のイベントの流れを、分散基盤で運ぶ<br>`データ` | 34,537 |
+| 6 | [apache/arrow](https://github.com/apache/arrow)<br>言語が違っても、データはそのまま通じる<br>`データ` | 17,474 |
+| 7 | [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)<br>データ変換を、ソフトウェア開発のやり方で<br>`データ` | 14,352 |
 | 8 | [jupyter/notebook](https://github.com/jupyter/notebook)<br>ブラウザでコードを書き、結果をその場で確認<br>`データ` | 13,511 |
 
 <details>

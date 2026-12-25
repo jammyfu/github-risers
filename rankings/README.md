@@ -6,6 +6,7 @@ Latest: [`latest/rankings.md`](../latest/rankings.md) · [`latest/stats.json`](.
 
 | Date | Slot | Fetched (UTC) | #1 new (7 days) | #1 this week | #1 this month | #1 this year | Snapshot |
 |---|---|---|---|---|---|---|---|
+| 2026-12-25 | Los Angeles 00:00 (`pt-0000`) | 2026-12-25T14:21:57Z | adaptyteam/paywall-expert (762/day) | stablyai/orca (2,769/day) | stablyai/orca (2,539/day) | deepseek-ai/deepseek-harness (2,239/day) | [2026-12-25/pt-0000](2026-12-25/pt-0000/rankings.md) · [json](2026-12-25/pt-0000/stats.json) |
 | 2026-12-24 | Los Angeles 00:00 (`pt-0000`) | 2026-12-24T14:28:54Z | Bndrwe/bob (652/day) | stablyai/orca (2,768/day) | stablyai/orca (2,503/day) | deepseek-ai/deepseek-harness (2,252/day) | [2026-12-24/pt-0000](2026-12-24/pt-0000/rankings.md) · [json](2026-12-24/pt-0000/stats.json) |
 | 2026-12-23 | Los Angeles 00:00 (`pt-0000`) | 2026-12-23T14:27:42Z | Bndrwe/bob (710/day) | stablyai/orca (2,769/day) | stablyai/orca (2,452/day) | deepseek-ai/deepseek-harness (2,265/day) | [2026-12-23/pt-0000](2026-12-23/pt-0000/rankings.md) · [json](2026-12-23/pt-0000/stats.json) |
 | 2026-12-22 | Los Angeles 00:00 (`pt-0000`) | 2026-12-22T14:40:49Z | Bndrwe/bob (791/day) | stablyai/orca (2,782/day) | stablyai/orca (2,398/day) | deepseek-ai/deepseek-harness (2,279/day) | [2026-12-22/pt-0000](2026-12-22/pt-0000/rankings.md) · [json](2026-12-22/pt-0000/stats.json) |
