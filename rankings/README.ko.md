@@ -6,6 +6,7 @@
 
 | 날짜 | 슬롯 | 가져온 시각(UTC) | 신규 1위(7일) | 이번 주 1위 | 이번 달 1위 | 올해 1위 | 스냅샷 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-26T13:50:27Z | context-dot-dev/blood-browser (1,288/일) | stablyai/orca (2,760/일) | stablyai/orca (2,536/일) | deepseek-ai/deepseek-harness (2,226/일) | [2026-12-26/pt-0000](2026-12-26/pt-0000/rankings.ko.md) · [json](2026-12-26/pt-0000/stats.json) |
 | 2026-12-25 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-25T14:21:57Z | adaptyteam/paywall-expert (762/일) | stablyai/orca (2,769/일) | stablyai/orca (2,539/일) | deepseek-ai/deepseek-harness (2,239/일) | [2026-12-25/pt-0000](2026-12-25/pt-0000/rankings.ko.md) · [json](2026-12-25/pt-0000/stats.json) |
 | 2026-12-24 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-24T14:28:54Z | Bndrwe/bob (652/일) | stablyai/orca (2,768/일) | stablyai/orca (2,503/일) | deepseek-ai/deepseek-harness (2,252/일) | [2026-12-24/pt-0000](2026-12-24/pt-0000/rankings.ko.md) · [json](2026-12-24/pt-0000/stats.json) |
 | 2026-12-23 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-23T14:27:42Z | Bndrwe/bob (710/일) | stablyai/orca (2,769/일) | stablyai/orca (2,452/일) | deepseek-ai/deepseek-harness (2,265/일) | [2026-12-23/pt-0000](2026-12-23/pt-0000/rankings.ko.md) · [json](2026-12-23/pt-0000/stats.json) |

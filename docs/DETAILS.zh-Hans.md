@@ -117,36 +117,36 @@
 
 | 项目 | 表里的一句话 | 完整介绍 |
 |---|---|---|
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) |  | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file |
 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) |  | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. |
-| [Bndrwe/bob](https://github.com/Bndrwe/bob) |  | A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. |
 | [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper) |  | A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupt… |
-| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) |  | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 |
 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) |  | Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp;… |
+| [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) |  | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 |
 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax) |  | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM |
+| [pingdotgg/t3os](https://github.com/pingdotgg/t3os) |  | An OS for your agents. Pretty sloppy. Early alpha. Be careful. |
 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone) |  | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes… |
-| [danielwh2/native-kit](https://github.com/danielwh2/native-kit) |  | Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood. |
 | [ConnorAILaurent/PawMuse](https://github.com/ConnorAILaurent/PawMuse) |  | 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）/ Live 3D Desktop AI Pet for macOS, Windows &amp; Web |
-| [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments) |  | A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js. |
+| [danielwh2/dormer](https://github.com/danielwh2/dormer) |  | A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. |
 | [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol) |  | A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval… |
+| [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia) |  | DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 |
 | [OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot) |  | Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. |
 | [nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk) |  | Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español) |
-| [khang99kl/orca](https://github.com/khang99kl/orca) |  | orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view. |
-| [vunokfertoas/artex](https://github.com/vunokfertoas/artex) |  | artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy. |
-| [binkljinokef/strix](https://github.com/binkljinokef/strix) |  | strix — adapted from a trending project |
-| [zeeekh35k/firecrawl](https://github.com/zeeekh35k/firecrawl) |  | firecrawl — adapted from a trending project |
-| [yyexee/dsh-go](https://github.com/yyexee/dsh-go) |  | dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter. |
-| [bharinosha/t3code](https://github.com/bharinosha/t3code) |  | t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds. |
-| [Hajimi0721owo/HachiMic](https://github.com/Hajimi0721owo/HachiMic) |  | 哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）/ Give your AI a voice |
 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) |  | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 |
 | [ehmo/imsg](https://github.com/ehmo/imsg) |  | Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparenc… |
+| [kevincarter5229/claude-code-hooks](https://github.com/kevincarter5229/claude-code-hooks) |  | Intercepts Claude Code lifecycle events to run shell commands on edits, tool calls and prompts with Claude Code Hooks. |
 | [Barrierpacut/vibe-audit](https://github.com/Barrierpacut/vibe-audit) |  | Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor &am… |
-| [kamalyes/ransom-guard](https://github.com/kamalyes/ransom-guard) |  | 轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui） |
+| [madewithcue/cuedesign](https://github.com/madewithcue/cuedesign) |  | 75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue |
+| [0xBreadguy/found](https://github.com/0xBreadguy/found) |  | Publish your family's history without publishing your family. A privacy-by-construction family archive engine and research viewer. |
 | [yaojingang/AIChat](https://github.com/yaojingang/AIChat) |  | AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验 |
 | [charles-grove/grove](https://github.com/charles-grove/grove) |  | Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. |
 | [leofrichudde/Devroft](https://github.com/leofrichudde/Devroft) |  | A Windows workspace for local projects, npm services, Git, GitHub and Docker. Built with Rust, Tauri and React. Formerly DevNest. |
 | [MateuszJuszczyk/t3-openbot](https://github.com/MateuszJuszczyk/t3-openbot) |  | Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions. |
 | [jeanxcrj/good-rag](https://github.com/jeanxcrj/good-rag) |  | Good Rag is a typesetting tool for print and web. |
+| [Jasper-Jiang01/frameleaf](https://github.com/Jasper-Jiang01/frameleaf) |  | Local-first visual workbench for existing React, Vue, HTML &amp; Tailwind projects — edit visually and export minimal diffs. |
 | [postory-io/postory](https://github.com/postory-io/postory) |  | Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels for TikTok, Instagram, YouTube, X, LinkedIn and more. Self-ho… |
 | [boracomet/gocker](https://github.com/boracomet/gocker) |  | Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD. |
 | [wmcparla/dragoman](https://github.com/wmcparla/dragoman) |  | Manage the switches you already own from a UniFi Network controller: Cisco, OpenWrt, and starting points for MikroTik, Juniper, Omada and Netgear |
-| [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove) |  | Zero images. 25,000 animated pixel art sprites in pure JS (5,000 subjects x 5 styles, CC0) |
+| [goemon-labs/pixel-grove](https://github.com/goemon-labs/pixel-grove) |  | Zero images. 30,000 animated pixel art sprites in pure JS (6,000 subjects x 5 styles, CC0) |
+| [pandaJS404/ViewRS](https://github.com/pandaJS404/ViewRS) |  | 纯原生极简 GPU 加速跨平台图片查看器 / Fast, minimalist GPU-accelerated image viewer (Rust + GPUI, ~16.5 MB, 30 MB RAM, SVG/JXL, EXIF/AI metadata, crop/convert/print) |
+| [hamedsaadaoui181-cmd/illustrator-rasalen](https://github.com/hamedsaadaoui181-cmd/illustrator-rasalen) |  | Illustrator Rasalen resizes, duplicates, and reorganizes artboards in one pass with ExtendScript. |
+| [cosasdelacasa1999/asana-pro-cli](https://github.com/cosasdelacasa1999/asana-pro-cli) |  | Asana Pro Cli moves Kanban cards to shift Gantt schedules — log task hours |
