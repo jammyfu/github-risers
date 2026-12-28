@@ -6,6 +6,7 @@
 
 | 日期 | 时段 | 获取时间（UTC） | 新仓库第 1 名（7 天） | 本周第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-28 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-28T17:19:54Z | context-dot-dev/blood-browser (1,455/天) | stablyai/orca (2,634/天) | stablyai/orca (2,547/天) | deepseek-ai/deepseek-harness (2,200/天) | [2026-12-28/pt-0000](2026-12-28/pt-0000/rankings.zh-Hans.md) · [json](2026-12-28/pt-0000/stats.json) |
 | 2026-12-27 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-27T14:04:18Z | context-dot-dev/blood-browser (1,694/天) | stablyai/orca (2,688/天) | stablyai/orca (2,518/天) | deepseek-ai/deepseek-harness (2,212/天) | [2026-12-27/pt-0000](2026-12-27/pt-0000/rankings.zh-Hans.md) · [json](2026-12-27/pt-0000/stats.json) |
 | 2026-12-26 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-26T13:50:27Z | context-dot-dev/blood-browser (1,288/天) | stablyai/orca (2,760/天) | stablyai/orca (2,536/天) | deepseek-ai/deepseek-harness (2,226/天) | [2026-12-26/pt-0000](2026-12-26/pt-0000/rankings.zh-Hans.md) · [json](2026-12-26/pt-0000/stats.json) |
 | 2026-12-25 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-25T14:21:57Z | adaptyteam/paywall-expert (762/天) | stablyai/orca (2,769/天) | stablyai/orca (2,539/天) | deepseek-ai/deepseek-harness (2,239/天) | [2026-12-25/pt-0000](2026-12-25/pt-0000/rankings.zh-Hans.md) · [json](2026-12-25/pt-0000/stats.json) |
