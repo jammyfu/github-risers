@@ -117,41 +117,46 @@
 
 | 项目 | 表里的一句话 | 完整介绍 |
 |---|---|---|
+| [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) |  | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google… |
 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) |  | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file |
+| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) |  | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) |  | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. |
+| [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) |  | Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task |
 | [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) |  | The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, anot… |
 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) |  | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 |
 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax) |  | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM |
-| [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) |  | Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task |
 | [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper) |  | A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupt… |
-| [ConnorAILaurent/PawMuse](https://github.com/ConnorAILaurent/PawMuse) |  | 🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 &amp; 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私） |
+| [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) |  | The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. |
 | [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) |  | GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 |
 | [OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot) |  | Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. |
-| [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) |  | The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. |
-| [danielwh2/dormer](https://github.com/danielwh2/dormer) |  | A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. |
 | [cscsearching/ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator) |  | 中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录… |
-| [realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp) |  | Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token… |
-| [oy-ai/konyok](https://github.com/oy-ai/konyok) |  | Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batc… |
-| [mergedataold/synapse-audio-dune-4](https://github.com/mergedataold/synapse-audio-dune-4) |  | Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4. |
-| [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) |  | ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。 |
+| [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) |  | Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier mod… |
 | [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) |  | Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native. |
+| [shoulburn-jpg/illegal-soccer-script](https://github.com/shoulburn-jpg/illegal-soccer-script) |  | Bend shots, spot open teammates, and automate saves with Illegal Soccer Script. |
+| [tazobettas/dress-to-impress-script](https://github.com/tazobettas/dress-to-impress-script) |  | Auto-farm rewards, mark Style Showdown rivals with ESP, and automate vote prompts. |
+| [hiteshsahu5246-lang/volleyball-legends-script](https://github.com/hiteshsahu5246-lang/volleyball-legends-script) |  | Volleyball Legends Script times auto spikes and draws ball landing spots |
+| [Joeabisamra/untitled-boxing-game-script](https://github.com/Joeabisamra/untitled-boxing-game-script) |  | Auto Parry reads incoming punches and times parries in Untitled Boxing Game. |
+| [promise55-sys/roburbia-script](https://github.com/promise55-sys/roburbia-script) |  | Roburbia Script applies configured parameters logs Windows results. |
+| [yassin21267dc/roblox-game-copier](https://github.com/yassin21267dc/roblox-game-copier) |  | Copy a Roblox game in one command and keep assets organized. |
+| [areejtariq41-design/bedwars-script](https://github.com/areejtariq41-design/bedwars-script) |  | Show live TNT countdowns above primed explosives to time pushes and retreats. |
+| [natenoftell660-coder/anime-crusaders-x-script](https://github.com/natenoftell660-coder/anime-crusaders-x-script) |  | Place units, upgrade damage dealers, reveal item and boss markers in Anime Crusaders X Script. |
+| [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) |  | Security scanner and linter for the Blood programming language (blood-lang). Static analysis checks Blood packages and projects for supply chain risks: committ… |
 | [Barrierpacut/vibe-audit](https://github.com/Barrierpacut/vibe-audit) |  | Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor &am… |
 | [UNKNOWNkile/hunt-showdown-menu](https://github.com/UNKNOWNkile/hunt-showdown-menu) |  | Mark enemies, monsters, loot, and extracts through walls—tune aim assist and RageBot snap. |
+| [HHAKOBIAN/claudus](https://github.com/HHAKOBIAN/claudus) |  | A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once |
 | [madewithcue/cuedesign](https://github.com/madewithcue/cuedesign) |  | 75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue |
 | [resarytrew/bookworm](https://github.com/resarytrew/bookworm) |  | Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf. |
 | [haskaomni/mawari](https://github.com/haskaomni/mawari) |  | Mawari (回り) — Pure-frontend 360° 3D character creation studio &amp; Web3D collectible showcase (BYOK, EN/ZH/JA) |
 | [0xBreadguy/found](https://github.com/0xBreadguy/found) |  | Publish your family's history without publishing your family. A privacy-by-construction family archive engine and research viewer. |
 | [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze) |  | Logs attackers out of your website without telling them, then leads them into a made-up company. Free middleware for Next.js, Express, Node, Cloudflare Workers… |
 | [mmmmiss/DeskSill](https://github.com/mmmmiss/DeskSill) |  | ✨ 免费开源的本地 4K 沉浸自习室 &amp; 模块化桌面工作台｜纯音乐白噪音 · 勿扰静音 · 番茄钟 · 双链笔记 · 思维导图 · 流程图 · 支持 AI 60 秒造插件（Win / Mac 开箱即用） |
-| [leofrichudde/Devroft](https://github.com/leofrichudde/Devroft) |  | A Windows workspace for local projects, npm services, Git, GitHub and Docker. Built with Rust, Tauri and React. Formerly DevNest. |
-| [david-pigent/self-improving-ai-tools](https://github.com/david-pigent/self-improving-ai-tools) |  | Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. |
-| [MateuszJuszczyk/t3-openbot](https://github.com/MateuszJuszczyk/t3-openbot) |  | Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions. |
-| [jeanxcrj/good-rag](https://github.com/jeanxcrj/good-rag) |  | Good Rag is a typesetting tool for print and web. |
+| [cypherstead/self-improving-ai-tools](https://github.com/cypherstead/self-improving-ai-tools) |  | Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain. |
 | [EynaExp/reva](https://github.com/EynaExp/reva) |  | REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain. |
 | [boracomet/gocker](https://github.com/boracomet/gocker) |  | Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD. |
-| [nkieswetter/ashen-engine](https://github.com/nkieswetter/ashen-engine) |  | Make 3D films with your AI on a Windows PC. Start with an eight-second flight through Ashen Bridge, then direct your own shot. |
-| [andreaskruszakin/Bonker](https://github.com/andreaskruszakin/Bonker) |  | Fastest browser tests for AI agents. Runs your Playwright files unchanged in Chromium, WebKit and Firefox, and films animations frame by frame. |
+| [Vib0/lux-tty](https://github.com/Vib0/lux-tty) |  | SSH terminal and session manager with SFTP, RDP, VNC and X11 built in. For Windows, macOS and Linux. |
 | [codesiddhant/3d-animator-lite](https://github.com/codesiddhant/3d-animator-lite) |  | 3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no c… |
+| [andreaskruszakin/Bonker](https://github.com/andreaskruszakin/Bonker) |  | Fastest browser tests for AI agents. Runs your Playwright files unchanged in Chromium, WebKit and Firefox, and films animations frame by frame. |
+| [eedali/Rust3D](https://github.com/eedali/Rust3D) |  | A 3D and 2D studio in Rust: modelling, sculpting, materials, animation, path tracing, compositing and video. Every action is a command, for scripts and AI agen… |
 | [hamedsaadaoui181-cmd/illustrator-rasalen](https://github.com/hamedsaadaoui181-cmd/illustrator-rasalen) |  | Illustrator Rasalen resizes, duplicates, and reorganizes artboards in one pass with ExtendScript. |
 | [cosasdelacasa1999/asana-pro-cli](https://github.com/cosasdelacasa1999/asana-pro-cli) |  | Asana Pro Cli moves Kanban cards to shift Gantt schedules — log task hours |
 | [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) |  | Git for local data &amp; AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search &amp; WASM, built in Blood. |
