@@ -6,6 +6,7 @@
 
 | 日付 | スロット | 取得日時（UTC） | 新着 1 位（7 日） | 今週 1 位 | 今月 1 位 | 今年 1 位 | スナップショット |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-31T14:57:32Z | DeadInternetStudios/wet-pixels (3,458/日) | stablyai/orca (2,627/日) | stablyai/orca (2,666/日) | deepseek-ai/deepseek-harness (2,165/日) | [2026-12-31/pt-0000](2026-12-31/pt-0000/rankings.ja.md) · [json](2026-12-31/pt-0000/stats.json) |
 | 2026-12-30 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-30T14:46:01Z | andrew-babo/gflow4ai (1,754/日) | stablyai/orca (2,646/日) | stablyai/orca (2,642/日) | deepseek-ai/deepseek-harness (2,177/日) | [2026-12-30/pt-0000](2026-12-30/pt-0000/rankings.ja.md) · [json](2026-12-30/pt-0000/stats.json) |
 | 2026-12-29 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-29T15:29:27Z | andrew-babo/gflow4ai (1,835/日) | stablyai/orca (2,629/日) | stablyai/orca (2,605/日) | deepseek-ai/deepseek-harness (2,188/日) | [2026-12-29/pt-0000](2026-12-29/pt-0000/rankings.ja.md) · [json](2026-12-29/pt-0000/stats.json) |
 | 2026-12-28 | ロサンゼルス時間 00:00 (`pt-0000`) | 2026-12-28T17:19:54Z | context-dot-dev/blood-browser (1,455/日) | stablyai/orca (2,634/日) | stablyai/orca (2,547/日) | deepseek-ai/deepseek-harness (2,200/日) | [2026-12-28/pt-0000](2026-12-28/pt-0000/rankings.ja.md) · [json](2026-12-28/pt-0000/stats.json) |

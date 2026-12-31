@@ -6,6 +6,7 @@
 
 | 날짜 | 슬롯 | 가져온 시각(UTC) | 신규 1위(7일) | 이번 주 1위 | 이번 달 1위 | 올해 1위 | 스냅샷 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-31T14:57:32Z | DeadInternetStudios/wet-pixels (3,458/일) | stablyai/orca (2,627/일) | stablyai/orca (2,666/일) | deepseek-ai/deepseek-harness (2,165/일) | [2026-12-31/pt-0000](2026-12-31/pt-0000/rankings.ko.md) · [json](2026-12-31/pt-0000/stats.json) |
 | 2026-12-30 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-30T14:46:01Z | andrew-babo/gflow4ai (1,754/일) | stablyai/orca (2,646/일) | stablyai/orca (2,642/일) | deepseek-ai/deepseek-harness (2,177/일) | [2026-12-30/pt-0000](2026-12-30/pt-0000/rankings.ko.md) · [json](2026-12-30/pt-0000/stats.json) |
 | 2026-12-29 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-29T15:29:27Z | andrew-babo/gflow4ai (1,835/일) | stablyai/orca (2,629/일) | stablyai/orca (2,605/일) | deepseek-ai/deepseek-harness (2,188/일) | [2026-12-29/pt-0000](2026-12-29/pt-0000/rankings.ko.md) · [json](2026-12-29/pt-0000/stats.json) |
 | 2026-12-28 | 로스앤젤레스 00:00 (`pt-0000`) | 2026-12-28T17:19:54Z | context-dot-dev/blood-browser (1,455/일) | stablyai/orca (2,634/일) | stablyai/orca (2,547/일) | deepseek-ai/deepseek-harness (2,200/일) | [2026-12-28/pt-0000](2026-12-28/pt-0000/rankings.ko.md) · [json](2026-12-28/pt-0000/stats.json) |

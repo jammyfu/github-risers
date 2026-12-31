@@ -6,6 +6,7 @@
 
 | 日期 | 时段 | 获取时间（UTC） | 新仓库第 1 名（7 天） | 本周第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-31T14:57:32Z | DeadInternetStudios/wet-pixels (3,458/天) | stablyai/orca (2,627/天) | stablyai/orca (2,666/天) | deepseek-ai/deepseek-harness (2,165/天) | [2026-12-31/pt-0000](2026-12-31/pt-0000/rankings.zh-Hans.md) · [json](2026-12-31/pt-0000/stats.json) |
 | 2026-12-30 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-30T14:46:01Z | andrew-babo/gflow4ai (1,754/天) | stablyai/orca (2,646/天) | stablyai/orca (2,642/天) | deepseek-ai/deepseek-harness (2,177/天) | [2026-12-30/pt-0000](2026-12-30/pt-0000/rankings.zh-Hans.md) · [json](2026-12-30/pt-0000/stats.json) |
 | 2026-12-29 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-29T15:29:27Z | andrew-babo/gflow4ai (1,835/天) | stablyai/orca (2,629/天) | stablyai/orca (2,605/天) | deepseek-ai/deepseek-harness (2,188/天) | [2026-12-29/pt-0000](2026-12-29/pt-0000/rankings.zh-Hans.md) · [json](2026-12-29/pt-0000/stats.json) |
 | 2026-12-28 | 洛杉矶时间 00:00 (`pt-0000`) | 2026-12-28T17:19:54Z | context-dot-dev/blood-browser (1,455/天) | stablyai/orca (2,634/天) | stablyai/orca (2,547/天) | deepseek-ai/deepseek-harness (2,200/天) | [2026-12-28/pt-0000](2026-12-28/pt-0000/rankings.zh-Hans.md) · [json](2026-12-28/pt-0000/stats.json) |
