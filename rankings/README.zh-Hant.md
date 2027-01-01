@@ -6,6 +6,7 @@
 
 | 日期 | 時段 | 取得時間（UTC） | 新儲存庫第 1 名（7 天） | 本週第 1 名 | 本月第 1 名 | 今年第 1 名 | 快照 |
 |---|---|---|---|---|---|---|---|
+| 2027-01-01 | 洛杉磯時間 00:00 (`pt-0000`) | 2027-01-01T15:26:59Z | DeadInternetStudios/wet-pixels (2,542/天) | stablyai/orca (2,456/天) | stablyai/orca (2,652/天) | deepseek-ai/deepseek-harness (2,152/天) | [2027-01-01/pt-0000](2027-01-01/pt-0000/rankings.zh-Hant.md) · [json](2027-01-01/pt-0000/stats.json) |
 | 2026-12-31 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-31T14:57:32Z | DeadInternetStudios/wet-pixels (3,458/天) | stablyai/orca (2,627/天) | stablyai/orca (2,666/天) | deepseek-ai/deepseek-harness (2,165/天) | [2026-12-31/pt-0000](2026-12-31/pt-0000/rankings.zh-Hant.md) · [json](2026-12-31/pt-0000/stats.json) |
 | 2026-12-30 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-30T14:46:01Z | andrew-babo/gflow4ai (1,754/天) | stablyai/orca (2,646/天) | stablyai/orca (2,642/天) | deepseek-ai/deepseek-harness (2,177/天) | [2026-12-30/pt-0000](2026-12-30/pt-0000/rankings.zh-Hant.md) · [json](2026-12-30/pt-0000/stats.json) |
 | 2026-12-29 | 洛杉磯時間 00:00 (`pt-0000`) | 2026-12-29T15:29:27Z | andrew-babo/gflow4ai (1,835/天) | stablyai/orca (2,629/天) | stablyai/orca (2,605/天) | deepseek-ai/deepseek-harness (2,188/天) | [2026-12-29/pt-0000](2026-12-29/pt-0000/rankings.zh-Hant.md) · [json](2026-12-29/pt-0000/stats.json) |

@@ -6,6 +6,7 @@ Latest: [`latest/rankings.md`](../latest/rankings.md) · [`latest/stats.json`](.
 
 | Date | Slot | Fetched (UTC) | #1 new (7 days) | #1 this week | #1 this month | #1 this year | Snapshot |
 |---|---|---|---|---|---|---|---|
+| 2027-01-01 | Los Angeles 00:00 (`pt-0000`) | 2027-01-01T15:26:59Z | DeadInternetStudios/wet-pixels (2,542/day) | stablyai/orca (2,456/day) | stablyai/orca (2,652/day) | deepseek-ai/deepseek-harness (2,152/day) | [2027-01-01/pt-0000](2027-01-01/pt-0000/rankings.md) · [json](2027-01-01/pt-0000/stats.json) |
 | 2026-12-31 | Los Angeles 00:00 (`pt-0000`) | 2026-12-31T14:57:32Z | DeadInternetStudios/wet-pixels (3,458/day) | stablyai/orca (2,627/day) | stablyai/orca (2,666/day) | deepseek-ai/deepseek-harness (2,165/day) | [2026-12-31/pt-0000](2026-12-31/pt-0000/rankings.md) · [json](2026-12-31/pt-0000/stats.json) |
 | 2026-12-30 | Los Angeles 00:00 (`pt-0000`) | 2026-12-30T14:46:01Z | andrew-babo/gflow4ai (1,754/day) | stablyai/orca (2,646/day) | stablyai/orca (2,642/day) | deepseek-ai/deepseek-harness (2,177/day) | [2026-12-30/pt-0000](2026-12-30/pt-0000/rankings.md) · [json](2026-12-30/pt-0000/stats.json) |
 | 2026-12-29 | Los Angeles 00:00 (`pt-0000`) | 2026-12-29T15:29:27Z | andrew-babo/gflow4ai (1,835/day) | stablyai/orca (2,629/day) | stablyai/orca (2,605/day) | deepseek-ai/deepseek-harness (2,188/day) | [2026-12-29/pt-0000](2026-12-29/pt-0000/rankings.md) · [json](2026-12-29/pt-0000/stats.json) |
